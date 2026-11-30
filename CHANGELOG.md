@@ -699,3 +699,12 @@ Release v1.0.1:
 Release v1.0.0 (Tauri 2.0 native macOS build)
 
 ---
+
+## [v6.0.0] - 2026-11-30
+
+### What's New in Gradaly v6.0.0
+- **Grading Archives & Pairwise Comparison (Gradaly Pro)**: Save lightweight, named snapshots of your questions, rubrics, and gradings without duplicating PDFs, restore any archive safely (with optional automatic backup and defensive handling of added/removed copies), and compare one or more AI models against each other or benchmark a manual teacher grading against an AI grading with Pearson r, Spearman ρ, MAE, RMSE, bias, Cohen's κ per criterion, interactive scatter/difference plots, and standalone HTML report export (with Anonymous Mode).
+- **Share & Import Grading Archives**: Optionally include grading archives (`snapshots/`) in `.gradaly` local exports and encrypted Cloud shares, with non-destructive collision-safe merging on import.
+- **Graded Question Protection Warnings**: Added an in-place warning banner and explicit confirmation dialogs in the Questions & Rubric editor before deleting questions, deleting criteria, or overwriting a rubric that already has graded copies.
+- **Complete 10-Language Localization**: Updated all 10 UI languages (`fr`, `en`, `nl`, `de`, `es`, `it`, `tr`, `zh`, `ja`, `ko`) with 100% coverage for the new Archives & Comparison view and recent UI improvements.
+

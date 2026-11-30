@@ -285,4 +285,11 @@ window.GRADALY_SITE_I18N.es = {
     legal_p6_title: "6. Límite de responsabilidad, indemnización y legislación aplicable",
     legal_p6_text: "EN NINGÚN CASO EL AUTOR O EL EDITOR SERÁN RESPONSABLES DE DAÑOS INDIRECTOS, INCIDENTALES, ESPECIALES, CONSECUENTES O PUNITIVOS. CUANDO LA RESPONSABILIDAD NO PUEDA EXCLUIRSE LEGALMENTE EN SU TOTALIDAD, LA RESPONSABILIDAD ACUMULADA TOTAL NO SUPERARÁ EL IMPORTE EFECTIVAMENTE ABONADO POR EL USUARIO POR SU LICENCIA GRADALY PRO EN LOS 12 MESES ANTERIORES (O 0 USD / 0 EUR PARA LA VERSIÓN GRATUITA). El usuario acepta defender, indemnizar y mantener indemne al editor frente a cualquier reclamación de terceros (incluidos estudiantes, familias o instituciones). Regido por la legislación belga y de la UE bajo la jurisdicción exclusiva de los tribunales de Bélgica, con renuncia expresa a demandas colectivas (class actions) y juicios con jurado.",
     uclouvain_offer: "¿Personal docente de UCLouvain? Solicite su licencia gratuita →",
+    snapshots_banner_badge: "Archivos y Comparación • Gradaly Pro",
+    snapshots_banner_title: "Archivos de Corrección, Restauración Segura y Comparación Pareada",
+    snapshots_banner_desc: "Guarde instantáneas ligeras de sus preguntas, rúbricas y correcciones (sin duplicar los PDF), restaure cualquier versión con copia de seguridad automática y compare dos correcciones (humana vs. IA o dos modelos) con Pearson r, Spearman ρ, MAE, sesgo, κ de Cohen por criterio, gráficos interactivos e informe HTML independiente.",
+    plan_pro_f9: "Archivos de corrección y Comparación pareada (humana vs. IA o multimodelo, κ de Cohen, informes HTML)",
+    carousel_slide10_badge: "Modo Examen • Paso 8: Archivos y Comparación (Gradaly Pro)",
+    carousel_slide10_title: "Archive, Restaure y Compare Dos Correcciones Lado a Lado (PRO)",
+    carousel_slide10_desc: "Exclusivo de Gradaly Pro: guarde instantáneas ligeras de sus rúbricas y correcciones (sin duplicar PDF), restaure con copia automática y compare humana vs. IA o dos modelos (Pearson r, Spearman ρ, κ de Cohen, dispersión, histograma de diferencias e informe HTML independiente).",
 };

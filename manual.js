@@ -3,12 +3,12 @@ const manualTranslations = {
         badge_manual: "User Manual (2-in-1)",
         back_home: "Back to Website",
         download_btn: "Download Gradaly",
-        hero_pill: "2-in-1 Desktop Application • Complete User Manual v5.0.2",
+        hero_pill: "2-in-1 Desktop Application • Complete User Manual v6.0.0",
         hero_title: "Gradaly User Manual",
         hero_subtitle: "Grade Smarter, not Harder. Gradaly is a 2-in-1 application offering two independent workflows: (1) Exam Grading by the teacher for scanned student booklets, and (2) Practice QR Self-Assessment by the student on smartphone. Select the guide matching your workflow below:",
         search_placeholder: "Search across all guides (e.g. exam, practice QR, rubric, OCR, API key, FAQ)...",
         card_exam_badge: "Product 1 • Teacher Grading",
-        card_exam_chapters: "Chapters E1–E9",
+        card_exam_chapters: "Chapters E1–E10",
         card_exam_title: "Manual 1: Exam Mode (By the Teacher)",
         card_exam_desc: "For official exams, midterms, and written assessments: scan student booklets, match identities 100% offline via OCR, grade manually or with AI/team collaboration, and return annotated copies.",
         card_practice_badge: "Product 2 • Student Self-Assessment",
@@ -16,7 +16,7 @@ const manualTranslations = {
         card_practice_title: "Manual 2: Practice & Self-Assessment QR Mode (By the Student)",
         card_practice_desc: "For problem sets, tutorials, and self-paced worksheets: stamp QR codes onto your exercise PDF so students solve on paper, scan with their smartphone, and get instant formative AI feedback using their own Gemini API key.",
         filter_label: "Display:",
-        filter_exam: "1. Exam Guide (E1–E9)",
+        filter_exam: "1. Exam Guide (E1–E10)",
         filter_practice: "2. Practice QR Guide (P1–P5)",
         filter_all: "Show All Chapters",
         filter_hint: "Each guide is 100% self-contained — no need to read both!",
@@ -279,11 +279,43 @@ const manualTranslations = {
                 ]
             },
             {
-                id: "exam-analytics-and-exports",
+                id: "exam-snapshots-comparison",
                 guide: "exam",
                 stepNumber: "E7",
                 partColor: "indigo",
-                tag: "Exam Mode • Step 7 — Statistics & Restitution",
+                tag: "Exam Mode • Step 7 — Grading Archives & Comparison (Gradaly Pro)",
+                badge: "Archives & Pairwise Comparison • PRO",
+                shortTitle: "Archives & Comparison (PRO)",
+                title: "Grading Archives, Safe Restore & Pairwise Comparison (Gradaly Pro)",
+                subtitle: "Save lightweight snapshots of your rubrics and gradings, restore any version safely, and statistically compare two grading runs (human vs. AI or two LLMs) — exclusive to Gradaly Pro.",
+                paragraphs: [
+                    "Available exclusively with <strong>Gradaly Pro</strong>, the <strong>Archives &amp; Comparison</strong> tab is specifically designed to <strong>compare one or more AI models against each other</strong> (e.g. Gemini vs. OpenAI vs. Claude, or two prompt/rubric versions) as well as to <strong>compare a manual human grading against an AI grading</strong> (or even two human graders for inter-rater reliability). You can capture named snapshots of your current questions, rubric (<code>config.json</code>), AI prompt settings, and gradings (<code>gradings/</code>) in a lightweight <code>snapshots/</code> folder — <strong>without duplicating any student PDF copies</strong>.",
+                    "<strong>Safe Restore with Automatic Backup:</strong> Clicking the restore icon (↺) on any archive restores its questions, rubric, and gradings into your workspace while <strong>never touching your PDF copies, student roster, or OCR matching</strong>. An automatic backup of your current state is created by default before restoring. Defensive handling ensures that newly imported PDFs stay cleanly ungraded (<em>To grade</em>), while archived gradings for deleted PDFs are safely skipped.",
+                    "<strong>Pairwise Statistical Comparison (A vs B) &amp; HTML Report:</strong> Select any two grading runs (two archives or an archive vs. the live state) to automatically detect whether their rubrics are strictly identical, partially modified, or structurally different. Gradaly computes <strong>Pearson <em>r</em>, Spearman <em>ρ</em>, MAE, RMSE, mean bias (B − A), ±0.5 pt agreement</strong>, and per-criterion <strong>Cohen's <em>κ</em></strong>, alongside interactive scatter plots, difference histograms, a side-by-side student inspector, and a <strong>standalone HTML report export</strong> (with Anonymous Mode). You can also optionally include grading archives when sharing or importing <code>.gradaly</code> project files (with collision-safe non-destructive merging)."
+                ],
+                screenshots: [
+                    {
+                        filePrefix: "16_snapshots_comparison",
+                        caption: "Archives & Comparison Tab (Gradaly Pro): Named grading archives, safe restore, KPI metrics (Pearson r, Spearman ρ, Bias, MAE, ±0.5 agreement), scatter plot, difference histogram, and per-question breakdown"
+                    }
+                ],
+                callouts: [
+                    {
+                        title: "Gradaly Pro Exclusive • 100% Local",
+                        desc: "Archives, restoration, pairwise statistics, and HTML reports run 100% offline on your machine and require an active Gradaly Pro license."
+                    },
+                    {
+                        title: "Defensive & Shareable",
+                        desc: "Supports partially graded batches (Complete Copies vs. Common Questions modes), automatic pre-restore backups, and optional inclusion in .gradaly team shares."
+                    }
+                ]
+            },
+            {
+                id: "exam-analytics-and-exports",
+                guide: "exam",
+                stepNumber: "E8",
+                partColor: "indigo",
+                tag: "Exam Mode • Step 8 — Statistics & Restitution",
                 badge: "Excel • Moodle CSV • Annotated PDFs • Web Portal",
                 shortTitle: "Statistics, Moodle, PDF & Web Portal",
                 title: "Cohort Analytics, Moodle Export, Annotated PDFs & Student Consultation Portal",
@@ -316,7 +348,7 @@ const manualTranslations = {
             {
                 id: "exam-ai-settings",
                 guide: "exam",
-                stepNumber: "E8",
+                stepNumber: "E9",
                 partColor: "indigo",
                 tag: "Exam Mode • Step 8 — AI Configuration (Optional)",
                 badge: "OpenRouter • Gemini • GPT • Claude • Local",
@@ -722,12 +754,12 @@ const manualTranslations = {
         badge_manual: "Manuel Utilisateur (2-en-1)",
         back_home: "Retour au site",
         download_btn: "Télécharger Gradaly",
-        hero_pill: "Logiciel Desktop 2-en-1 • Manuel Utilisateur Complet v5.0.2",
+        hero_pill: "Logiciel Desktop 2-en-1 • Manuel Utilisateur Complet v6.0.0",
         hero_title: "Manuel Utilisateur Gradaly",
         hero_subtitle: "Mieux corriger, pour mieux former. Gradaly est un produit 2-en-1 réunissant deux outils complémentaires : (1) le Mode Examen pour l'évaluation de copies scannées par l'enseignant, et (2) le Mode Entraînement QR pour l'auto-évaluation autonome par l'étudiant sur smartphone. Choisissez ci-dessous le manuel correspondant à votre besoin :",
         search_placeholder: "Rechercher dans les manuels (ex: examen, entraînement QR, barème, OCR, clé API, FAQ)...",
         card_exam_badge: "Produit 1 • Correction Enseignant",
-        card_exam_chapters: "Chapitres E1 à E9",
+        card_exam_chapters: "Chapitres E1 à E10",
         card_exam_title: "Manuel 1 : Mode Examen (Par l'Enseignant)",
         card_exam_desc: "Pour vos examens finaux, partiels et interrogations écrites : scannez les copies des étudiants, associez-les hors-ligne par OCR, corrigez (100 % humain, IA ou en équipe) et restituez un feedback détaillé.",
         card_practice_badge: "Produit 2 • Auto-Évaluation Étudiant",
@@ -735,7 +767,7 @@ const manualTranslations = {
         card_practice_title: "Manuel 2 : Mode Entraînement QR (Auto-évaluation par l'Étudiant)",
         card_practice_desc: "Pour vos TD, devoirs et fiches d'exercices : incrustez des QR codes sur votre sujet PDF pour que l'étudiant rédige sur papier, scanne avec son smartphone et reçoive un feedback IA immédiat avec sa propre clé API Gemini.",
         filter_label: "Afficher :",
-        filter_exam: "1. Manuel Examen (E1–E9)",
+        filter_exam: "1. Manuel Examen (E1–E10)",
         filter_practice: "2. Manuel Entraînement QR (P1–P5)",
         filter_all: "Tout afficher",
         filter_hint: "Chaque manuel est 100 % autonome — inutile de lire les deux !",
@@ -998,11 +1030,43 @@ const manualTranslations = {
                 ]
             },
             {
-                id: "exam-analytics-and-exports",
+                id: "exam-snapshots-comparison",
                 guide: "exam",
                 stepNumber: "E7",
                 partColor: "indigo",
-                tag: "Mode Examen • Étape 7 — Statistiques & Restitution",
+                tag: "Mode Examen • Étape 7 — Archives & Comparaison (Gradaly Pro)",
+                badge: "Archives & Comparaison • PRO",
+                shortTitle: "Archives & Comparaison (PRO)",
+                title: "Archives de Correction, Restauration Sécurisée & Comparaison Deux à Deux (Gradaly Pro)",
+                subtitle: "Enregistrez des instantanés légers de vos barèmes et corrections, restaurez une archive en un clic et comparez statistiquement deux corrections (humain vs IA ou deux modèles IA) — fonctionnalité Gradaly Pro.",
+                paragraphs: [
+                    "Disponible exclusivement avec <strong>Gradaly Pro</strong>, l'onglet <strong>Archives &amp; Comparaison</strong> est spécialement conçu pour <strong>comparer un ou plusieurs modèles IA entre eux</strong> (ex. Gemini vs OpenAI vs Claude, ou deux versions de consignes/barème) mais aussi pour <strong>comparer une correction manuelle de l'enseignant avec une correction IA</strong> (ou même deux correcteurs humains en double correction). Il enregistre des instantanés nommés de vos questions, barèmes (<code>config.json</code>), consignes IA et corrections (<code>gradings/</code>) dans un dossier léger <code>snapshots/</code> — <strong>sans jamais dupliquer les copies PDF</strong>.",
+                    "<strong>Restauration sécurisée avec sauvegarde automatique :</strong> Cliquer sur l'icône de restauration (↺) d'une archive recharge ses questions, son barème et ses notes dans votre espace courant <strong>sans jamais modifier vos copies PDF, votre liste d'étudiants ni vos appariements OCR</strong>. Une archive de sauvegarde automatique de l'état courant est créée par défaut avant toute restauration. Les copies PDF ajoutées depuis l'archive restent proprement en attente (<em>À corriger</em>) et les copies supprimées sont ignorées sans erreur.",
+                    "<strong>Comparaison statistique deux à deux (A vs B) &amp; Rapport HTML :</strong> Sélectionnez deux corrections (deux archives ou une archive face à l'état courant) : Gradaly détecte automatiquement si les barèmes sont strictement identiques, partiellement modifiés ou de structure différente. Il calcule la <strong>corrélation de Pearson <em>r</em>, Spearman <em>ρ</em>, MAE, RMSE, biais moyen (B − A), accord ±0,5 pt</strong> et le <strong>Kappa de Cohen <em>κ</em></strong> par critère, avec nuage de points interactif, histogramme des écarts, inspection côte à côte par étudiant et <strong>export en rapport HTML autonome</strong> (compatible Mode Anonyme). Vous pouvez également inclure vos archives de correction lors d'un partage ou d'un import/fusion <code>.gradaly</code> (sans jamais écraser d'archive locale existante)."
+                ],
+                screenshots: [
+                    {
+                        filePrefix: "16_snapshots_comparison",
+                        caption: "Onglet Archives & Comparaison (Gradaly Pro) : Archives nommées, restauration sécurisée, indicateurs statistiques (Pearson r, Spearman ρ, biais, MAE, accord ±0,5), nuage de points, histogramme des écarts et détail par question"
+                    }
+                ],
+                callouts: [
+                    {
+                        title: "Fonctionnalité Gradaly Pro • 100 % Locale",
+                        desc: "L'archivage, la restauration, les statistiques comparatives et l'export HTML s'exécutent 100 % hors-ligne sur votre machine et nécessitent une licence Gradaly Pro active."
+                    },
+                    {
+                        title: "Programmation Défensive & Partageable",
+                        desc: "Gère les lots partiellement corrigés (modes Copies complètes / Questions communes), la sauvegarde automatique pré-restauration et l'inclusion optionnelle dans les partages .gradaly."
+                    }
+                ]
+            },
+            {
+                id: "exam-analytics-and-exports",
+                guide: "exam",
+                stepNumber: "E8",
+                partColor: "indigo",
+                tag: "Mode Examen • Étape 8 — Statistiques & Restitution",
                 badge: "Excel • CSV Moodle • PDF Annotés • Portail Web",
                 shortTitle: "Statistiques, Moodle, PDF & Portail",
                 title: "Statistiques de Promotion, Export Moodle, PDF Annotés & Portail Web de Consultation",
@@ -1035,7 +1099,7 @@ const manualTranslations = {
             {
                 id: "exam-ai-settings",
                 guide: "exam",
-                stepNumber: "E8",
+                stepNumber: "E9",
                 partColor: "indigo",
                 tag: "Mode Examen • Étape 8 — Configuration IA (Optionnel)",
                 badge: "OpenRouter • Gemini • GPT • Claude • Local",

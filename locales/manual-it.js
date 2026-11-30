@@ -3,12 +3,12 @@ window.GRADALY_MANUAL_I18N.it = {
     badge_manual: "Manuale Utente (2-in-1)",
     back_home: "Torna al Sito",
     download_btn: "Scarica Gradaly",
-    hero_pill: "Applicazione Desktop 2-in-1 • Manuale Utente Completo v5.0.2",
+    hero_pill: "Applicazione Desktop 2-in-1 • Manuale Utente Completo v6.0.0",
     hero_title: "Manuale Utente Gradaly",
     hero_subtitle: "Valutare meglio, per formare meglio. Gradaly è un'applicazione 2-in-1 che offre due flussi di lavoro indipendenti: (1) la Modalità Esame per la valutazione di elaborati scansionati da parte del docente, e (2) la Modalità Esercitazione e Autovalutazione QR per lo studente su smartphone. Seleziona qui sotto la guida corrispondente al tuo flusso di lavoro:",
     search_placeholder: "Cerca in entrambe le guide (es. esame, esercitazione QR, griglia, OCR, chiave API, FAQ)...",
     card_exam_badge: "Strumento 1 • Valutazione del Docente",
-    card_exam_chapters: "Capitoli E1–E9",
+    card_exam_chapters: "Capitoli E1–E10",
     card_exam_title: "Manuale 1: Modalità Esame (Per il Docente)",
     card_exam_desc: "Per appelli d'esame ufficiali, prove intermedie e verifiche scritte: scansiona gli elaborati degli studenti, abbina le identità al 100% offline tramite OCR, valuta manualmente, con l'IA o in commissione, e restituisci gli elaborati annotati.",
     card_practice_badge: "Strumento 2 • Autovalutazione dello Studente",
@@ -16,7 +16,7 @@ window.GRADALY_MANUAL_I18N.it = {
     card_practice_title: "Manuale 2: Modalità Esercitazione e Autovalutazione QR (Per lo Studente)",
     card_practice_desc: "Per esercitazioni, fogli di problemi e schede di studio autonomo: integra codici QR sul tuo PDF di esercizi affinché gli studenti lavorino su carta, scansionino con lo smartphone e ricevano un feedback formativo IA immediato.",
     filter_label: "Mostra:",
-    filter_exam: "1. Guida Esame (E1–E9)",
+    filter_exam: "1. Guida Esame (E1–E10)",
     filter_practice: "2. Guida Esercitazione QR (P1–P5)",
     filter_all: "Mostra Tutti i Capitoli",
     filter_hint: "Ogni manuale è completo e autonomo al 100% — non è necessario leggerli entrambi!",
@@ -279,9 +279,41 @@ window.GRADALY_MANUAL_I18N.it = {
             ]
         },
         {
+            "id": "exam-snapshots-comparison",
+            "guide": "exam",
+            "stepNumber": "E7",
+            "partColor": "indigo",
+            "tag": "Modalità Esame • Passo 7 — Archivi & Confronto (Gradaly Pro)",
+            "badge": "Archivi & Confronto a Coppie • PRO",
+            "shortTitle": "Archivi & Confronto (PRO)",
+            "title": "Archivi di Correzione, Ripristino Sicuro e Confronto a Coppie (Gradaly Pro)",
+            "subtitle": "Salva istantanee leggere di griglie e correzioni, ripristina qualsiasi versione in sicurezza e confronta statisticamente due correzioni (umana vs IA o due LLM) — esclusiva Gradaly Pro.",
+            "paragraphs": [
+                "Disponibile esclusivamente con <strong>Gradaly Pro</strong>, la scheda <strong>Archivi &amp; Confronto</strong> cattura istantanee con nome di domande, griglia (<code>config.json</code>), impostazioni IA e correzioni (<code>gradings/</code>) in una cartella leggera <code>snapshots/</code> — <strong>senza duplicare i PDF degli elaborati</strong>.",
+                "<strong>Ripristino sicuro con backup automatico:</strong> Clicca sull'icona di ripristino (↺) per ricaricare domande, griglia e voti <strong>senza mai toccare i PDF, l'elenco studenti o gli abbinamenti OCR</strong>. Un backup automatico dello stato corrente viene creato di default prima del ripristino.",
+                "<strong>Confronto statistico a coppie (A vs B) e report HTML:</strong> Confronta due correzioni con rilevamento automatico della compatibilità delle griglie, <strong>Pearson <em>r</em>, Spearman <em>ρ</em>, MAE, RMSE, bias medio (B − A), accordo ±0,5 pt</strong> e <strong>Kappa di Cohen <em>κ</em></strong> per criterio, grafici interattivi, ispezione affiancata per studente ed <strong>esportazione di un report HTML autonomo</strong> (con Modalità Anonima). Gli archivi possono anche essere inclusi nelle condivisioni <code>.gradaly</code>."
+            ],
+            "screenshots": [
+            {
+                "filePrefix": "16_snapshots_comparison",
+                "caption": "Scheda Archivi & Confronto (Gradaly Pro): Archivi con nome, ripristino sicuro, metriche (Pearson r, Spearman ρ, bias, MAE, accordo ±0,5), grafico a dispersione, istogramma delle differenze e dettaglio per domanda"
+            }
+        ],
+            "callouts": [
+                {
+                    "title": "Esclusiva Gradaly Pro • 100% Locale",
+                    "desc": "Archivi, ripristino, statistiche comparative e report HTML girano al 100% offline sul tuo computer e richiedono una licenza Gradaly Pro attiva."
+                },
+                {
+                    "title": "Difensivo e Condivisibile",
+                    "desc": "Gestisce lotti parzialmente corretti, backup automatici pre-ripristino e inclusione opzionale negli archivi .gradaly."
+                }
+            ]
+        },
+        {
             id: "exam-analytics-and-exports",
             guide: "exam",
-            stepNumber: "E7",
+            stepNumber: "E8",
             partColor: "indigo",
             tag: "Modalità Esame • Fase 7 — Statistiche e Restituzione",
             badge: "Excel • CSV Moodle • PDF Annotati • Portale Web",
@@ -316,7 +348,7 @@ window.GRADALY_MANUAL_I18N.it = {
         {
             id: "exam-ai-settings",
             guide: "exam",
-            stepNumber: "E8",
+            stepNumber: "E9",
             partColor: "indigo",
             tag: "Modalità Esame • Fase 8 — Configurazione IA (Facoltativa)",
             badge: "OpenRouter • Gemini • GPT • Claude • Locale",

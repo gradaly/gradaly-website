@@ -3,12 +3,12 @@ window.GRADALY_MANUAL_I18N.zh = {
     badge_manual: "用户手册（二合一）",
     back_home: "返回官网首页",
     download_btn: "下载 Gradaly",
-    hero_pill: "二合一桌面应用程序 • 完整用户手册 v5.0.2",
+    hero_pill: "二合一桌面应用程序 • 完整用户手册 v6.0.0",
     hero_title: "Gradaly 用户手册",
     hero_subtitle: "精于评阅，重在育人。Gradaly 是一款集两大独立教学工作流于一体的二合一桌面软件：（1）面向教师的“考试评阅模式”，用于评阅扫描版学生纸质答卷；（2）面向学生的智能手机端“二维码自主练习与自评模式”。请在下方选择与您的教学场景对应的指南：",
     search_placeholder: "在全部手册中搜索（例如：考试、二维码练习、评分细则、OCR、API 密钥、常见问题）……",
     card_exam_badge: "产品 1 • 教师端答卷评阅",
-    card_exam_chapters: "章节 E1–E9",
+    card_exam_chapters: "章节 E1–E10",
     card_exam_title: "手册 1：考试模式（教师使用）",
     card_exam_desc: "适用于期末正式考试、期中考核与随堂书面测验：扫描学生答卷、通过本地 OCR 100% 离线匹配学生身份、支持人工/AI 辅助/助教团队协作评阅，并向学生归还带详细批注的答卷。",
     card_practice_badge: "产品 2 • 学生端自主自评",
@@ -16,7 +16,7 @@ window.GRADALY_MANUAL_I18N.zh = {
     card_practice_title: "手册 2：二维码自主练习与自评模式（学生使用）",
     card_practice_desc: "适用于习题课、课后作业与自主复习讲义：在 PDF 习题讲义上嵌入二维码，让学生在纸面上作答后用智能手机扫码拍照，立即获取过程性 AI 诊断反馈（在 portal.gradaly.io 上无需密钥，亦可使用个人 Gemini API 密钥）。",
     filter_label: "显示内容：",
-    filter_exam: "1. 考试评阅指南（E1–E9）",
+    filter_exam: "1. 考试评阅指南（E1–E10）",
     filter_practice: "2. 二维码练习指南（P1–P5）",
     filter_all: "显示全部章节",
     filter_hint: "每份手册均 100% 独立完整——按需阅读对应手册即可！",
@@ -279,9 +279,41 @@ window.GRADALY_MANUAL_I18N.zh = {
             ]
         },
         {
+            "id": "exam-snapshots-comparison",
+            "guide": "exam",
+            "stepNumber": "E7",
+            "partColor": "indigo",
+            "tag": "考试模式 • 第 7 步 — 批改归档与对比 (Gradaly Pro)",
+            "badge": "归档与两两对比 • PRO",
+            "shortTitle": "归档与对比 (PRO)",
+            "title": "批改归档、安全恢复与两两对比 (Gradaly Pro)",
+            "subtitle": "保存评分标准与批改结果的轻量快照，安全恢复任意历史版本，并对两次批改（人工 vs AI 或两个 LLM）进行统计对比 — Gradaly Pro 专属功能。",
+            "paragraphs": [
+                "<strong>Gradaly Pro</strong> 专属的<strong>归档与对比</strong>标签页可将当前题目、评分标准（<code>config.json</code>）、AI 提示设置和批改记录（<code>gradings/</code>）以命名快照形式保存在轻量级 <code>snapshots/</code> 文件夹中，<strong>绝不复制任何学生 PDF 试卷</strong>。",
+                "<strong>带自动备份的安全恢复：</strong>点击任意归档的恢复图标（↺）即可恢复题目、评分标准与分数，<strong>绝不触碰您的 PDF 试卷、学生名单或 OCR 匹配记录</strong>。恢复前默认自动创建当前状态的备份，新增试卷保持未批改状态，已删除试卷自动跳过。",
+                "<strong>两两统计对比（A vs B）与独立 HTML 报告：</strong>自动检测两次批改的评分标准兼容性，计算<strong>皮尔逊 <em>r</em>、斯皮尔曼 <em>ρ</em>、MAE、RMSE、平均偏差（B − A）、±0.5 分一致率</strong>以及逐项 <strong>Cohen's <em>κ</em></strong>，提供交互式散点图、分差分布直方图、学生逐项并排对比及<strong>独立 HTML 报告导出</strong>（支持匿名模式）。归档还可在 <code>.gradaly</code> 团队分享与导入合并时选择性包含。"
+            ],
+            "screenshots": [
+            {
+                "filePrefix": "16_snapshots_comparison",
+                "caption": "归档与对比标签页 (Gradaly Pro)：命名归档、安全恢复、统计指标（皮尔逊 r、斯皮尔曼 ρ、偏差、MAE、±0.5 一致率）、散点图、分差直方图与分题明细"
+            }
+        ],
+            "callouts": [
+                {
+                    "title": "Gradaly Pro 专属 • 100% 本地运行",
+                    "desc": "归档、恢复、统计对比与 HTML 报告均在本地 100% 离线运行，需要有效的 Gradaly Pro 许可证。"
+                },
+                {
+                    "title": "防御式设计 • 支持团队分享",
+                    "desc": "支持部分批改试卷对比、恢复前自动备份以及 .gradaly 归档非破坏性合并。"
+                }
+            ]
+        },
+        {
             id: "exam-analytics-and-exports",
             guide: "exam",
-            stepNumber: "E7",
+            stepNumber: "E8",
             partColor: "indigo",
             tag: "考试模式 • 第 7 步 — 统计分析与成绩反馈归还",
             badge: "Excel • Moodle CSV • 批注版 PDF • 在线门户",
@@ -316,7 +348,7 @@ window.GRADALY_MANUAL_I18N.zh = {
         {
             id: "exam-ai-settings",
             guide: "exam",
-            stepNumber: "E8",
+            stepNumber: "E9",
             partColor: "indigo",
             tag: "考试模式 • 第 8 步 — AI 模型与密钥配置（可选）",
             badge: "OpenRouter • Gemini • GPT • Claude • 本地部署",

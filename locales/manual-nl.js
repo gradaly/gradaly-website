@@ -3,12 +3,12 @@ window.GRADALY_MANUAL_I18N.nl = {
     badge_manual: "Gebruikershandleiding (2-in-1)",
     back_home: "Terug naar de website",
     download_btn: "Download Gradaly",
-    hero_pill: "2-in-1 Desktopapplicatie • Volledige Gebruikershandleiding v5.0.2",
+    hero_pill: "2-in-1 Desktopapplicatie • Volledige Gebruikershandleiding v6.0.0",
     hero_title: "Gradaly Gebruikershandleiding",
     hero_subtitle: "Beter beoordelen, om beter op te leiden. Gradaly is een 2-in-1 applicatie met twee onafhankelijke werkwijzen: (1) Examenbeoordeling door de docent van gescande studentenkopieën, en (2) QR-Zelfevaluatie door de student op de smartphone. Kies hieronder de handleiding die bij uw werkwijze past:",
     search_placeholder: "Zoek in alle handleidingen (bijv. examen, QR-oefening, beoordelingsrubriek, OCR, API-sleutel, FAQ)...",
     card_exam_badge: "Product 1 • Beoordeling door Docent",
-    card_exam_chapters: "Hoofdstukken E1–E9",
+    card_exam_chapters: "Hoofdstukken E1–E10",
     card_exam_title: "Handleiding 1: Examenmodus (Door de Docent)",
     card_exam_desc: "Voor officiële examens, deeltentamens en schriftelijke toetsen: scan examenkopieën, koppel identiteiten 100% offline via OCR, beoordeel handmatig of met AI/teambeoordeling en geef geannoteerde kopieën terug.",
     card_practice_badge: "Product 2 • Zelfevaluatie door Student",
@@ -16,7 +16,7 @@ window.GRADALY_MANUAL_I18N.nl = {
     card_practice_title: "Handleiding 2: QR-Oefen- & Zelfevaluatiemodus (Door de Student)",
     card_practice_desc: "Voor werkcolleges, oefeningenreeksen en zelfstudiebladen: plaats QR-codes op uw oefeningen-pdf zodat studenten op papier werken, scannen met hun smartphone en onmiddellijk formatieve AI-feedback ontvangen.",
     filter_label: "Weergave:",
-    filter_exam: "1. Examenhandleiding (E1–E9)",
+    filter_exam: "1. Examenhandleiding (E1–E10)",
     filter_practice: "2. QR-Oefenhandleiding (P1–P5)",
     filter_all: "Toon alle hoofdstukken",
     filter_hint: "Elke handleiding is 100% zelfstandig leesbaar — u hoeft ze niet beide te lezen!",
@@ -279,9 +279,41 @@ window.GRADALY_MANUAL_I18N.nl = {
             ]
         },
         {
+            "id": "exam-snapshots-comparison",
+            "guide": "exam",
+            "stepNumber": "E7",
+            "partColor": "indigo",
+            "tag": "Examenmodus • Stap 7 — Archieven & Vergelijking (Gradaly Pro)",
+            "badge": "Archieven & Paarsgewijze Vergelijking • PRO",
+            "shortTitle": "Archieven & Vergelijking (PRO)",
+            "title": "Beoordelingsarchieven, Veilig Herstellen & Paarsgewijze Vergelijking (Gradaly Pro)",
+            "subtitle": "Sla lichtgewicht momentopnamen op van uw beoordelingsschalen en correcties, herstel elke versie veilig en vergelijk twee beoordelingen statistisch (mens vs. AI of twee LLM's) — exclusief voor Gradaly Pro.",
+            "paragraphs": [
+                "Exclusief beschikbaar met <strong>Gradaly Pro</strong>: het tabblad <strong>Archieven &amp; Vergelijking</strong> legt benoemde momentopnamen vast van uw vragen, beoordelingsschaal (<code>config.json</code>), AI-prompts en beoordelingen (<code>gradings/</code>) in een lichtgewicht map <code>snapshots/</code> — <strong>zonder PDF-kopieën te dupliceren</strong>.",
+                "<strong>Veilig herstellen met automatische back-up:</strong> Klik op het herstelpictogram (↺) om vragen, schaal en beoordelingen te herstellen <strong>zonder ooit uw PDF-kopieën, studentenlijst of OCR-koppelingen aan te raken</strong>. Vóór elk herstel wordt standaard automatisch een back-up van de huidige status aangemaakt.",
+                "<strong>Paarsgewijze statistische vergelijking (A vs B) &amp; HTML-rapport:</strong> Vergelijk twee beoordelingen en bekijk automatisch de schaalcompatibiliteit, <strong>Pearson <em>r</em>, Spearman <em>ρ</em>, MAE, RMSE, gemiddelde bias (B − A), ±0,5 pt overeenstemming</strong> en <strong>Cohen's <em>κ</em></strong> per criterium, met interactieve grafieken, zij-aan-zij inspectie en <strong>export als zelfstandig HTML-rapport</strong> (met anonieme modus). Archieven kunnen ook optioneel worden meegestuurd in <code>.gradaly</code>-exports en teamdeling."
+            ],
+            "screenshots": [
+            {
+                "filePrefix": "16_snapshots_comparison",
+                "caption": "Tabblad Archieven & Vergelijking (Gradaly Pro): Benoemde archieven, veilig herstellen, statistieken (Pearson r, Spearman ρ, bias, MAE, overeenstemming ±0,5), spreidingsdiagram, verschilhistogram en overzicht per vraag"
+            }
+        ],
+            "callouts": [
+                {
+                    "title": "Exclusief Gradaly Pro • 100% Lokaal",
+                    "desc": "Archieven, herstel, vergelijkingsstatistieken en HTML-rapporten draaien 100% offline op uw machine en vereisen een actieve Gradaly Pro-licentie."
+                },
+                {
+                    "title": "Defensief & Deelbaar",
+                    "desc": "Ondersteunt gedeeltelijk beoordeelde kopieën, automatische back-ups vóór herstel en optionele opname in .gradaly-teamexports."
+                }
+            ]
+        },
+        {
             id: "exam-analytics-and-exports",
             guide: "exam",
-            stepNumber: "E7",
+            stepNumber: "E8",
             partColor: "indigo",
             tag: "Examenmodus • Stap 7 — Statistieken & Terugkoppeling",
             badge: "Excel • Moodle-CSV • Geannoteerde PDF's • Webportaal",
@@ -316,7 +348,7 @@ window.GRADALY_MANUAL_I18N.nl = {
         {
             id: "exam-ai-settings",
             guide: "exam",
-            stepNumber: "E8",
+            stepNumber: "E9",
             partColor: "indigo",
             tag: "Examenmodus • Stap 8 — AI-configuratie (Optioneel)",
             badge: "OpenRouter • Gemini • GPT • Claude • Lokaal",

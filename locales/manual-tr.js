@@ -3,12 +3,12 @@ window.GRADALY_MANUAL_I18N.tr = {
     badge_manual: "Kullanım Kılavuzu (2'si 1 Arada)",
     back_home: "Web Sitesine Dön",
     download_btn: "Gradaly'yi İndir",
-    hero_pill: "2'si 1 Arada Masaüstü Uygulaması • Kapsamlı Kullanım Kılavuzu v5.0.2",
+    hero_pill: "2'si 1 Arada Masaüstü Uygulaması • Kapsamlı Kullanım Kılavuzu v6.0.0",
     hero_title: "Gradaly Kullanım Kılavuzu",
     hero_subtitle: "Daha İyi Değerlendirin, Daha İyi Yetiştirin. Gradaly iki bağımsız iş akışı sunan 2'si 1 arada bir uygulamadır: (1) öğretim elemanı tarafından taranmış yazılı sınav kâğıtlarının değerlendirilmesi için Sınav Modu ve (2) öğrencinin akıllı telefonunda gerçekleştirdiği QR Öz Değerlendirme Alıştırması. Aşağıdan iş akışınıza uygun kılavuzu seçin:",
     search_placeholder: "Tüm kılavuzlarda arayın (örn. sınav, QR alıştırma, değerlendirme ölçeği, OCR, API anahtarı, SSS)...",
     card_exam_badge: "Ürün 1 • Öğretim Elemanı Değerlendirmesi",
-    card_exam_chapters: "Bölüm E1–E9",
+    card_exam_chapters: "Bölüm E1–E10",
     card_exam_title: "Kılavuz 1: Sınav Modu (Öğretim Elemanı Tarafından)",
     card_exam_desc: "Resmî sınavlar, ara sınavlar ve yazılı değerlendirmeler için: öğrenci kitapçıklarını tarayın, OCR ile %100 çevrimdışı kimlik eşleştirmesi yapın, manuel veya yapay zekâ/ekip iş birliğiyle değerlendirin ve açıklamalı sınav kâğıtlarını paylaşın.",
     card_practice_badge: "Ürün 2 • Öğrenci Öz Değerlendirmesi",
@@ -16,7 +16,7 @@ window.GRADALY_MANUAL_I18N.tr = {
     card_practice_title: "Kılavuz 2: QR Alıştırma ve Öz Değerlendirme Modu (Öğrenci Tarafından)",
     card_practice_desc: "Problem setleri, uygulama dersleri ve bireysel çalışma yaprakları için: öğrencilerin kâğıt üzerinde çözüp akıllı telefonlarıyla okutarak anında biçimlendirici yapay zekâ geri bildirimi alabilmesi amacıyla alıştırma PDF'inize QR kodları yerleştirin.",
     filter_label: "Görünüm:",
-    filter_exam: "1. Sınav Kılavuzu (E1–E9)",
+    filter_exam: "1. Sınav Kılavuzu (E1–E10)",
     filter_practice: "2. QR Alıştırma Kılavuzu (P1–P5)",
     filter_all: "Tüm Bölümleri Göster",
     filter_hint: "Her kılavuz %100 kendi içinde bütünlüklüdür — ikisini birden okumanıza gerek yoktur!",
@@ -279,9 +279,41 @@ window.GRADALY_MANUAL_I18N.tr = {
             ]
         },
         {
+            "id": "exam-snapshots-comparison",
+            "guide": "exam",
+            "stepNumber": "E7",
+            "partColor": "indigo",
+            "tag": "Sınav Modu • Adım 7 — Arşivler ve Karşılaştırma (Gradaly Pro)",
+            "badge": "Arşivler ve İkili Karşılaştırma • PRO",
+            "shortTitle": "Arşivler ve Karşılaştırma (PRO)",
+            "title": "Değerlendirme Arşivleri, Güvenli Geri Yükleme ve İkili Karşılaştırma (Gradaly Pro)",
+            "subtitle": "Ölçek ve değerlendirmelerinizin hafif anlık görüntülerini kaydedin, güvenle geri yükleyin ve iki değerlendirmeyi (insan vs YZ veya iki LLM) istatistiksel olarak karşılaştırın — Gradaly Pro'ya özel.",
+            "paragraphs": [
+                "Yalnızca <strong>Gradaly Pro</strong> ile sunulan <strong>Arşivler ve Karşılaştırma</strong> sekmesi, sorularınızın, ölçeğinizin (<code>config.json</code>), YZ ayarlarınızın ve puanlarınızın (<code>gradings/</code>) adlandırılmış anlık görüntülerini <strong>hiçbir öğrenci PDF'sini çoğaltmadan</strong> hafif <code>snapshots/</code> klasöründe saklar.",
+                "<strong>Otomatik yedeklemeli güvenli geri yükleme:</strong> Herhangi bir arşivin geri yükleme simgesine (↺) tıklamak, <strong>PDF kağıtlarınıza, öğrenci listenize veya OCR eşleştirmelerinize hiç dokunmadan</strong> soruları, ölçeği ve notları geri yükler. Geri yükleme öncesi mevcut durumun otomatik yedeği alınır.",
+                "<strong>İkili istatistiksel karşılaştırma (A vs B) ve HTML raporu:</strong> İki değerlendirmeyi karşılaştırarak ölçek uyumluluğunu otomatik algılayın; <strong>Pearson <em>r</em>, Spearman <em>ρ</em>, MAE, RMSE, ortalama yanlılık (B − A), ±0,5 puan uyumu</strong> ve kriter bazında <strong>Cohen's <em>κ</em></strong> değerlerini, etkileşimli grafikleri, yan yana öğrenci incelemesini ve <strong>bağımsız HTML rapor dışa aktarımını</strong> (Anonim Mod ile) kullanın. Arşivler ayrıca <code>.gradaly</code> proje paylaşımlarına da isteğe bağlı olarak dahil edilebilir."
+            ],
+            "screenshots": [
+            {
+                "filePrefix": "16_snapshots_comparison",
+                "caption": "Arşivler ve Karşılaştırma Sekmesi (Gradaly Pro): Adlandırılmış arşivler, güvenli geri yükleme, istatistikler (Pearson r, Spearman ρ, yanlılık, MAE, ±0,5 uyum), dağılım grafiği, fark histogramı ve soru bazlı döküm"
+            }
+        ],
+            "callouts": [
+                {
+                    "title": "Gradaly Pro'ya Özel • %100 Yerel",
+                    "desc": "Arşivleme, geri yükleme, karşılaştırma istatistikleri ve HTML raporları bilgisayarınızda %100 çevrimdışı çalışır ve aktif bir Gradaly Pro lisansı gerektirir."
+                },
+                {
+                    "title": "Güvenli ve Paylaşılabilir",
+                    "desc": "Kısmen değerlendirilmiş grupları, geri yükleme öncesi otomatik yedeklemeyi ve .gradaly ekip paylaşımlarına eklemeyi destekler."
+                }
+            ]
+        },
+        {
             id: "exam-analytics-and-exports",
             guide: "exam",
-            stepNumber: "E7",
+            stepNumber: "E8",
             partColor: "indigo",
             tag: "Sınav Modu • Adım 7 — İstatistikler ve Sonuç Paylaşımı",
             badge: "Excel • Moodle CSV • Açıklamalı PDF'ler • Web Portalı",
@@ -316,7 +348,7 @@ window.GRADALY_MANUAL_I18N.tr = {
         {
             id: "exam-ai-settings",
             guide: "exam",
-            stepNumber: "E8",
+            stepNumber: "E9",
             partColor: "indigo",
             tag: "Sınav Modu • Adım 8 — Yapay Zekâ Yapılandırması (İsteğe Bağlı)",
             badge: "OpenRouter • Gemini • GPT • Claude • Yerel",

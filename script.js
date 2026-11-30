@@ -90,6 +90,10 @@ const translations = {
         carousel_slide7_title: "Export to Moodle, Excel, Annotated PDFs, Web Portal or QR Slips",
         carousel_slide7_desc: "Export official Excel gradebooks, Moodle CSVs (Gradebook or Assignment worksheet with embedded consultation links), annotated student PDFs, or publish encrypted copies to the Student Web Portal.",
 
+        carousel_slide10_badge: "Exam Mode • Step 8: Archives & Comparison (Gradaly Pro)",
+        carousel_slide10_title: "Archive Gradings, Restore Safely & Compare Two Runs Side-by-Side (PRO)",
+        carousel_slide10_desc: "Exclusive to Gradaly Pro: save lightweight snapshots of your rubrics and gradings without duplicating PDFs, restore any version with automatic backup, and compare human vs. AI or two AI models with Pearson r, Spearman ρ, Cohen's κ, scatter plots, difference histograms, and standalone HTML reports.",
+
         // Practice Carousel slides (4 slides)
         carousel_p1_badge: "Practice QR Mode • Step 1: Worksheet & Criteria",
         carousel_p1_title: "Import Exercise PDF, Reference Solution & Formative Rubric",
@@ -133,7 +137,11 @@ const translations = {
 
         collab_banner_badge: "Team Grading (Gradaly Pro)",
         collab_banner_title: "Collaborative Share & Selective Per-Question Merge",
-        collab_banner_desc: "Co-grade exams with colleagues or TAs via .gradaly archives or AES-256-GCM encrypted Cloud links, and merge rubrics or gradings question-by-question with automatic backups.",
+        collab_banner_desc: "Co-grade exams with colleagues or TAs via .gradaly archives or AES-256-GCM encrypted Cloud links (optionally including grading archives), and merge rubrics or gradings question-by-question with automatic backups.",
+
+        snapshots_banner_badge: "Archives & Comparison • Gradaly Pro",
+        snapshots_banner_title: "Grading Archives, Safe Restore & Pairwise Comparison",
+        snapshots_banner_desc: "Designed to compare one or more AI models against each other (e.g. Gemini vs. OpenAI vs. Claude) or to benchmark a manual teacher grading against an AI grading: save lightweight named snapshots without duplicating PDFs, restore any version safely with automatic backup, and analyze Pearson r, Spearman ρ, MAE, bias, per-criterion Cohen's κ, interactive charts, and standalone HTML reports.",
 
         guide_step8_tag: "Analytics & Exports",
         guide_step8_title: "Cohort Histograms, Moodle CSV, Multi-Sheet Excel & Annotated PDFs",
@@ -246,7 +254,7 @@ const translations = {
         nav_pricing: "Pricing",
         pricing_tag: "Transparent Pricing",
         pricing_title: "Start Free, Upgrade to Pro for Web Portals & Full Exports",
-        pricing_subtitle: "Grade your exams and design your Practice QR PDF worksheets for free. Upgrade to Gradaly Pro to unlock the publication of the Practice QR Student Website (hosted on portal.gradaly.io or standalone .zip), the Exam Consultation Portal, Collaborative Team Sharing, and full-cohort Excel/PDF exports.",
+        pricing_subtitle: "Grade your exams and design your Practice QR PDF worksheets for free. Upgrade to Gradaly Pro to unlock the publication of the Practice QR Student Website (hosted on portal.gradaly.io or standalone .zip), the Exam Consultation Portal, Collaborative Team Sharing, Grading Archives & Pairwise Comparison, and full-cohort Excel/PDF exports.",
         plan_free_name: "Gradaly Community",
         plan_free_badge: "Free Forever",
         plan_free_period: "/ free",
@@ -263,6 +271,7 @@ const translations = {
         plan_pro_period: "/ year",
         plan_pro_f1: "Zero-Knowledge Exam Student Web Portal (full class, hosted or ZIP)",
         plan_pro_f7: "Collaborative Team Grading (.gradaly & encrypted Cloud links) + selective merge",
+        plan_pro_f9: "Grading Archives & Pairwise Comparison (human vs. AI or multi-model stats, Cohen's κ, HTML reports)",
         plan_pro_f8: "Publication of the Practice QR Student Website (portal.gradaly.io or standalone .zip)",
         plan_pro_f2: "Unlimited Multi-Sheet Excel & Moodle CSV Export (with online copy links)",
         plan_pro_f3: "Individual Annotated Student PDFs (ZIP Archive)",
@@ -377,6 +386,10 @@ const translations = {
         carousel_slide7_title: "Export Moodle, Excel, PDF annotés, Portail Web ou Coupons QR",
         carousel_slide7_desc: "Exportez le tableur Excel officiel, le fichier CSV pour Moodle (Carnet de notes ou Feuille de Devoir avec liens de consultation), les copies PDF annotées, ou publiez sur le Portail Web.",
 
+        carousel_slide10_badge: "Mode Examen • Étape 8 : Archives & Comparaison (Gradaly Pro)",
+        carousel_slide10_title: "Archivez, Restaurez & Comparez Deux Corrections Côte à Côte (PRO)",
+        carousel_slide10_desc: "Exclusivité Gradaly Pro : capturez des instantanés légers de vos barèmes et corrections (sans dupliquer les PDFs), restaurez une archive avec sauvegarde automatique et comparez humain vs IA ou deux modèles IA (Pearson r, Spearman ρ, κ de Cohen, nuage de points, histogramme des écarts et rapport HTML autonome).",
+
         // Practice Carousel slides (4 slides)
         carousel_p1_badge: "Mode Entraînement QR • Étape 1 : Sujet & Critères",
         carousel_p1_title: "Importer le PDF d'exercices, le Solutionnaire & le Barème Formatif",
@@ -420,7 +433,11 @@ const translations = {
 
         collab_banner_badge: "Travail en Équipe (Gradaly Pro)",
         collab_banner_title: "Partage Collaboratif & Fusion Sélective par Question",
-        collab_banner_desc: "Corrigez à plusieurs entre collègues ou assistants via des archives .gradaly ou des liens Cloud chiffrés en AES-256-GCM, et fusionnez barèmes ou corrections question par question avec sauvegarde automatique.",
+        collab_banner_desc: "Corrigez à plusieurs entre collègues ou assistants via des archives .gradaly ou des liens Cloud chiffrés en AES-256-GCM (en incluant si besoin vos archives de correction), et fusionnez barèmes ou corrections question par question avec sauvegarde automatique.",
+
+        snapshots_banner_badge: "Archives & Comparaison • Gradaly Pro",
+        snapshots_banner_title: "Archives de Correction, Restauration & Comparaison Deux à Deux",
+        snapshots_banner_desc: "Conçu pour comparer un ou plusieurs modèles IA entre eux (ex. Gemini vs OpenAI vs Claude) ou pour confronter une correction manuelle de l'enseignant à une correction IA : enregistrez des instantanés légers sans dupliquer les PDFs, restaurez une archive avec sauvegarde automatique et analysez corrélation de Pearson r, Spearman ρ, MAE, biais, κ de Cohen par critère, graphiques interactifs et rapport HTML autonome.",
 
         guide_step8_tag: "Statistiques & Exports",
         guide_step8_title: "Histogrammes [a, b[, Export Moodle CSV, Tableur Excel & PDF Annotés",
@@ -533,7 +550,7 @@ const translations = {
         nav_pricing: "Tarifs",
         pricing_tag: "Tarification Claire",
         pricing_title: "Commencez gratuitement, passez à Pro pour les Portails Web et Exports Complets",
-        pricing_subtitle: "Corrigez vos examens et créez le design de vos sujets PDF d'Entraînement QR gratuitement. Passez à Gradaly Pro pour débloquer la publication du site web d'Entraînement QR pour vos étudiants (en ligne sur portal.gradaly.io ou en .zip), le Portail Web d'Examen, le Partage Collaboratif et les exports Excel/PDF complets.",
+        pricing_subtitle: "Corrigez vos examens et créez le design de vos sujets PDF d'Entraînement QR gratuitement. Passez à Gradaly Pro pour débloquer la publication du site web d'Entraînement QR pour vos étudiants (en ligne sur portal.gradaly.io ou en .zip), le Portail Web d'Examen, le Partage Collaboratif, les Archives & Comparaisons de corrections et les exports Excel/PDF complets.",
         plan_free_name: "Gradaly Gratuit",
         plan_free_badge: "Gratuit à vie",
         plan_free_period: "/ gratuit",
@@ -550,6 +567,7 @@ const translations = {
         plan_pro_period: "/ an (TTC)",
         plan_pro_f1: "Portail Web de Consultation d'Examen Zéro-Knowledge (toute la classe, en ligne ou ZIP)",
         plan_pro_f7: "Correction collaborative (.gradaly & lien Cloud chiffré) + fusion sélective",
+        plan_pro_f9: "Archives de correction & Comparaison deux à deux (humain vs IA ou multi-modèles, κ de Cohen, rapports HTML)",
         plan_pro_f8: "Publication du site web d'Entraînement QR pour les étudiants (portal.gradaly.io ou .zip autonome)",
         plan_pro_f2: "Exportation Excel multi-feuilles & CSV Moodle illimitée (avec liens de consultation)",
         plan_pro_f3: "Archive ZIP de toutes les copies PDF annotées",

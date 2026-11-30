@@ -3,12 +3,12 @@ window.GRADALY_MANUAL_I18N.ko = {
     badge_manual: "사용자 매뉴얼 (2-in-1)",
     back_home: "웹사이트로 돌아가기",
     download_btn: "Gradaly 다운로드",
-    hero_pill: "2-in-1 데스크톱 애플리케이션 • 전체 사용자 매뉴얼 v5.0.2",
+    hero_pill: "2-in-1 데스크톱 애플리케이션 • 전체 사용자 매뉴얼 v6.0.0",
     hero_title: "Gradaly 사용자 매뉴얼",
     hero_subtitle: "더 정교한 채점으로, 더 깊이 있는 배움을. Gradaly는 두 가지 독립적인 교육 워크플로를 제공하는 2-in-1 애플리케이션입니다. (1) 교수자가 스캔된 학생 답안지를 채점하는 시험 모드, (2) 학생이 스마트폰으로 수행하는 QR 자율 연습 및 자기평가. 아래에서 목적에 맞는 매뉴얼을 선택하세요:",
     search_placeholder: "전체 가이드 검색 (예: 시험, QR 연습, 채점 기준표, 루브릭, OCR, API 키, FAQ)...",
     card_exam_badge: "제품 1 • 교수자 채점용",
-    card_exam_chapters: "챕터 E1–E9",
+    card_exam_chapters: "챕터 E1–E10",
     card_exam_title: "매뉴얼 1: 시험 모드 (교수자용)",
     card_exam_desc: "정규 중간·기말고사 및 지필 평가용: 학생 답안지를 스캔하고, 100% 오프라인 OCR로 학번·성명을 매칭하며, 수동 또는 AI·팀 협업으로 채점한 뒤 주석 포함 답안지를 반환합니다.",
     card_practice_badge: "제품 2 • 학생 자기평가용",
@@ -16,7 +16,7 @@ window.GRADALY_MANUAL_I18N.ko = {
     card_practice_title: "매뉴얼 2: QR 자율 연습 및 자기평가 모드 (학생용)",
     card_practice_desc: "연습문제집, 튜토리얼 및 자율 학습지용: 연습문제 PDF에 QR 코드를 배치하여 학생이 종이에 직접 푼 뒤 스마트폰으로 스캔하고 즉각적인 형성적 AI 피드백을 받을 수 있도록 지원합니다.",
     filter_label: "표시 범위:",
-    filter_exam: "1. 시험 가이드 (E1–E9)",
+    filter_exam: "1. 시험 가이드 (E1–E10)",
     filter_practice: "2. QR 연습 가이드 (P1–P5)",
     filter_all: "전체 챕터 보기",
     filter_hint: "각 가이드는 100% 독립적으로 구성되어 있으므로 필요한 가이드만 읽으셔도 충분합니다!",
@@ -279,9 +279,41 @@ window.GRADALY_MANUAL_I18N.ko = {
             ]
         },
         {
+            "id": "exam-snapshots-comparison",
+            "guide": "exam",
+            "stepNumber": "E7",
+            "partColor": "indigo",
+            "tag": "시험 모드 • 7단계 — 채점 아카이브 및 비교 (Gradaly Pro)",
+            "badge": "아카이브 및 쌍대 비교 • PRO",
+            "shortTitle": "아카이브 및 비교 (PRO)",
+            "title": "채점 아카이브, 안전한 복원 및 쌍대 비교 (Gradaly Pro)",
+            "subtitle": "채점 기준과 결과의 가벼운 스냅샷을 저장하고 안전하게 복원하며 두 채점(교사 vs AI 또는 두 LLM)을 통계적으로 비교하세요 — Gradaly Pro 전용 기능.",
+            "paragraphs": [
+                "<strong>Gradaly Pro</strong> 전용 <strong>아카이브 및 비교</strong> 탭을 사용하면 <strong>학생 PDF 답안지를 복제하지 않고</strong> 현재 문항, 채점 기준(<code>config.json</code>), AI 프롬프트 설정 및 채점 결과(<code>gradings/</code>)를 가벼운 <code>snapshots/</code> 폴더에 이름 지정 스냅샷으로 저장할 수 있습니다.",
+                "<strong>자동 백업이 포함된 안전한 복원:</strong> 아카이브의 복원 아이콘(↺)을 클릭하면 <strong>PDF 답안지, 학생 명단, OCR 매칭 정보를 전혀 건드리지 않고</strong> 문항·기준·점수만 복원합니다. 복원 전 현재 상태가 자동 백업되며, 추가되거나 삭제된 PDF도 안전하게 처리됩니다.",
+                "<strong>쌍대 통계 비교(A vs B) 및 HTML 보고서:</strong> 두 채점의 기준 호환성을 자동 감지하고 <strong>피어슨 <em>r</em>, 스피어만 <em>ρ</em>, MAE, RMSE, 평균 편향(B − A), ±0.5점 일치율</strong> 및 기준별 <strong>Cohen's <em>κ</em></strong>를 계산합니다. 대화형 산점도, 차이 히스토그램, 학생별 나란히 비교 및 <strong>독립형 HTML 보고서 내보내기</strong>(익명 모드 지원)를 제공하며, <code>.gradaly</code> 팀 공유 및 비파괴 병합도 지원합니다."
+            ],
+            "screenshots": [
+            {
+                "filePrefix": "16_snapshots_comparison",
+                "caption": "아카이브 및 비교 탭 (Gradaly Pro): 이름 지정 아카이브, 안전한 복원, 통계 지표(피어슨 r, 스피어만 ρ, 편향, MAE, ±0.5 일치율), 산점도, 차이 히스토그램 및 문항별 분석"
+            }
+        ],
+            "callouts": [
+                {
+                    "title": "Gradaly Pro 전용 • 100% 로컬",
+                    "desc": "아카이브, 복원, 통계 비교 및 HTML 보고서는 100% 오프라인으로 작동하며 활성 Gradaly Pro 라이선스가 필요합니다."
+                },
+                {
+                    "title": "방어적 설계 및 공유 지원",
+                    "desc": "부분 채점 비교, 복원 전 자동 백업 및 .gradaly 프로젝트 공유 포함을 지원합니다."
+                }
+            ]
+        },
+        {
             id: "exam-analytics-and-exports",
             guide: "exam",
-            stepNumber: "E7",
+            stepNumber: "E8",
             partColor: "indigo",
             tag: "시험 모드 • 7단계 — 통계 분석 및 결과 반환",
             badge: "Excel • Moodle CSV • 주석 PDF • 웹 포털",
@@ -316,7 +348,7 @@ window.GRADALY_MANUAL_I18N.ko = {
         {
             id: "exam-ai-settings",
             guide: "exam",
-            stepNumber: "E8",
+            stepNumber: "E9",
             partColor: "indigo",
             tag: "시험 모드 • 8단계 — AI 환경 설정 (선택 사항)",
             badge: "OpenRouter • Gemini • GPT • Claude • 로컬 서버",

@@ -285,4 +285,11 @@ window.GRADALY_SITE_I18N.zh = {
     legal_p6_title: "6. 赔偿责任上限、免责补偿（Hold Harmless）与适用法律",
     legal_p6_text: "在任何情况下，作者或发布方均不对任何间接、附带、特殊、后果性或惩罚性损害承担责任。在法律不允许完全免除责任的情形下，发布方的累计赔偿责任总额严格以用户在索赔事件发生前 12 个月内实际支付的 GRADALY PRO 许可费用为上限（免费版用户上限为 $0 / 0 €）。用户同意就因其使用本软件而引发的任何第三方索赔（包括来自学生、家长或院校的索赔）为发布方提供抗辩、赔偿并使其免受损害。本条款受比利时及欧盟法律管辖，任何争议均由比利时有管辖权的法院专属管辖，且用户明确放弃集体诉讼（Class Action）及陪审团审判权利。",
     uclouvain_offer: "鲁汶大学（UCLouvain）教职员工？点击申领免费许可证 →",
+    snapshots_banner_badge: "归档与对比 • Gradaly Pro",
+    snapshots_banner_title: "批改归档、安全恢复与两两对比",
+    snapshots_banner_desc: "无需复制 PDF 即可保存题目、评分标准和批改结果的轻量快照，通过自动备份安全恢复任意版本，并支持两次批改（人工 vs AI 或双模型）的统计对比：皮尔逊 r、斯皮尔曼 ρ、MAE、偏差、逐项 Cohen's κ、交互式图表与独立 HTML 报告。",
+    plan_pro_f9: "批改归档与两两对比（人工 vs AI 或多模型统计、Cohen's κ、独立 HTML 报告）",
+    carousel_slide10_badge: "考试模式 • 第 8 步：归档与对比 (Gradaly Pro)",
+    carousel_slide10_title: "归档、安全恢复并并排对比两次批改 (PRO)",
+    carousel_slide10_desc: "Gradaly Pro 专属：无需复制 PDF 即可保存评分标准和批改快照，带自动备份安全恢复，并对比人工 vs AI 或两个模型（皮尔逊 r、斯皮尔曼 ρ、Cohen's κ、散点图、分差直方图与独立 HTML 报告）。",
 };

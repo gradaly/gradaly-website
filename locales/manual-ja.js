@@ -3,7 +3,7 @@ window.GRADALY_MANUAL_I18N.ja = {
     badge_manual: "ユーザーマニュアル（2-in-1）",
     back_home: "Webサイトに戻る",
     download_btn: "Gradaly をダウンロード",
-    hero_pill: "2-in-1 デスクトップアプリケーション • 完全ユーザーマニュアル v5.0.2",
+    hero_pill: "2-in-1 デスクトップアプリケーション • 完全ユーザーマニュアル v6.0.0",
     hero_title: "Gradaly ユーザーマニュアル",
     hero_subtitle: "より深い採点で、より確かな学びを。Gradalyは2つの独立した教育ワークフローを備えた 2-in-1 アプリケーションです：(1) 教員によるスキャン済み答案冊子の「試験採点モード」、および (2) 学生がスマートフォンで行う「QR自己評価・演習モード」。ご利用目的に合ったガイドを以下からお選びください：",
     search_placeholder: "すべてのガイドを検索（例：試験、QR演習、採点基準、OCR、APIキー、FAQ）...",
@@ -279,9 +279,41 @@ window.GRADALY_MANUAL_I18N.ja = {
             ]
         },
         {
+            "id": "exam-snapshots-comparison",
+            "guide": "exam",
+            "stepNumber": "E7",
+            "partColor": "indigo",
+            "tag": "試験モード • ステップ 7 — 採点アーカイブと比較 (Gradaly Pro)",
+            "badge": "アーカイブ＆ペア比較 • PRO",
+            "shortTitle": "アーカイブと比較 (PRO)",
+            "title": "採点アーカイブ、安全な復元＆ペア比較 (Gradaly Pro)",
+            "subtitle": "採点基準と採点結果の軽量スナップショットを保存し、安全に復元して2つの採点（人間 vs AI または2つの LLM）を統計比較 — Gradaly Pro 限定機能。",
+            "paragraphs": [
+                "<strong>Gradaly Pro</strong> 限定の<strong>アーカイブと比較</strong>タブでは、設問・採点基準（<code>config.json</code>）・AI プロンプト設定・採点結果（<code>gradings/</code>）を、<strong>答案 PDF を一切複製せず</strong>に軽量な <code>snapshots/</code> フォルダへ名前付きで保存できます。",
+                "<strong>自動バックアップ付きの安全な復元：</strong>アーカイブの復元アイコン（↺）をクリックすると、<strong>答案 PDF・学生名簿・OCR 照合データに一切触れず</strong>に設問・基準・点数を復元します。復元前に現在の状態が自動バックアップされ、追加・削除された PDF にも安全に対応します。",
+                "<strong>ペア統計比較（A vs B）と HTML レポート：</strong>2つの採点の基準互換性を自動判定し、<strong>ピアソン <em>r</em>、スピアマン <em>ρ</em>、MAE、RMSE、平均バイアス（B − A）、±0.5 点一致率</strong>および基準別 <strong>Cohen's <em>κ</em></strong> を算出。散布図・差分ヒストグラム・学生別並列比較・<strong>スタンドアロン HTML レポート出力</strong>（匿名モード対応）を備え、<code>.gradaly</code> 共有ファイルへの同梱・非破壊マージにも対応します。"
+            ],
+            "screenshots": [
+            {
+                "filePrefix": "16_snapshots_comparison",
+                "caption": "アーカイブと比較タブ (Gradaly Pro)：名前付きアーカイブ、安全な復元、統計指標（ピアソン r、スピアマン ρ、バイアス、MAE、±0.5 一致率）、散布図、差分ヒストグラム、設問別内訳"
+            }
+        ],
+            "callouts": [
+                {
+                    "title": "Gradaly Pro 限定 • 100% ローカル",
+                    "desc": "アーカイブ、復元、統計比較、HTML レポートは 100% オフラインで動作し、有効な Gradaly Pro ライセンスが必要です。"
+                },
+                {
+                    "title": "防御的設計＆共有対応",
+                    "desc": "部分採点の比較、復元前自動バックアップ、.gradaly チーム共有での安全なマージに対応します。"
+                }
+            ]
+        },
+        {
             id: "exam-analytics-and-exports",
             guide: "exam",
-            stepNumber: "E7",
+            stepNumber: "E8",
             partColor: "indigo",
             tag: "試験モード • ステップ 7 — 統計分析と答案返却",
             badge: "Excel • Moodle CSV • 注釈付きPDF • Webポータル",
@@ -316,7 +348,7 @@ window.GRADALY_MANUAL_I18N.ja = {
         {
             id: "exam-ai-settings",
             guide: "exam",
-            stepNumber: "E8",
+            stepNumber: "E9",
             partColor: "indigo",
             tag: "試験モード • ステップ 8 — AI設定（任意）",
             badge: "OpenRouter • Gemini • GPT • Claude • ローカル",

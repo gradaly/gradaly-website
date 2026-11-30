@@ -285,4 +285,11 @@ window.GRADALY_SITE_I18N.nl = {
     legal_p6_title: "6. Aansprakelijkheidsplafond, Vrijwaring (Hold Harmless) & Toepasselijk Recht",
     legal_p6_text: "IN GEEN GEVAL ZAL DE AUTEUR OF UITGEVER AANSPRAKELIJK ZIJN VOOR INDIRECTE, INCIDENTELE, BIJZONDERE, GEVOLG- OF STRAFSCHADE. WAAR AANSPRAKELIJKHEID WETTELIJK NIET VOLLEDIG KAN WORDEN UITGESLOTEN, BEDRAAGT DE TOTALE CUMULATIEVE AANSPRAKELIJKHEID MAXIMAAL HET BEDRAG DAT DAADWERKELIJK DOOR DE GEBRUIKER IS BETAALD VOOR DIENS GRADALY PRO-LICENTIE IN DE VOORAFGAANDE 12 MAANDEN (OF 0 € / $0 VOOR DE GRATIS VERSIE). Gebruikers stemmen ermee in de uitgever te verdedigen, schadeloos te stellen en te vrijwaren tegen aanspraken van derden (waaronder studenten, ouders of instellingen). Beheerst door Belgisch/EU-recht onder de exclusieve bevoegdheid van de Belgische rechtbanken, met uitdrukkelijke afstand van groepsvorderingen (class actions) en juryrechtspraak.",
     uclouvain_offer: "UCLouvain-docent? Vraag hier uw gratis licentie aan →",
+    snapshots_banner_badge: "Archieven & Vergelijking • Gradaly Pro",
+    snapshots_banner_title: "Beoordelingsarchieven, Veilig Herstellen & Paarsgewijze Vergelijking",
+    snapshots_banner_desc: "Sla lichtgewicht momentopnamen op van uw vragen, beoordelingsschalen en correcties (zonder PDF's te dupliceren), herstel elke versie veilig met automatische back-up en vergelijk twee beoordelingen (mens vs. AI of twee modellen) met Pearson r, Spearman ρ, MAE, bias, Cohen's κ per criterium, interactieve grafieken en zelfstandig HTML-rapport.",
+    plan_pro_f9: "Beoordelingsarchieven & Paarsgewijze vergelijking (mens vs. AI of multi-model, Cohen's κ, HTML-rapporten)",
+    carousel_slide10_badge: "Examenmodus • Stap 8: Archieven & Vergelijking (Gradaly Pro)",
+    carousel_slide10_title: "Archiveer, Herstel & Vergelijk Twee Beoordelingen Naast Elkaar (PRO)",
+    carousel_slide10_desc: "Exclusief in Gradaly Pro: sla lichtgewicht momentopnamen op van uw beoordelingsschalen en correcties (zonder PDF's te dupliceren), herstel met automatische back-up en vergelijk mens vs. AI of twee modellen (Pearson r, Spearman ρ, Cohen's κ, spreidingsdiagram, verschilhistogram en zelfstandig HTML-rapport).",
 };

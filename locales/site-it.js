@@ -285,4 +285,11 @@ window.GRADALY_SITE_I18N.it = {
     legal_p6_title: "6. Limite di responsabilità, Manleva (Hold Harmless) e Legge applicabile",
     legal_p6_text: "IN NESSUN CASO L'AUTORE O L'EDITORE SARÀ RESPONSABILE PER DANNI INDIRETTI, INCIDENTALI, SPECIALI, CONSEQUENZIALI O PUNITIVI. OVE LA RESPONSABILITÀ NON POSSA ESSERE ESCLUSA PER INTERO DALLA LEGGE, LA RESPONSABILITÀ COMPLESSIVA CUMULATA NON SUPERERÀ L'IMPORTO EFFETTIVAMENTE PAGATO DALL'UTENTE PER LA LICENZA GRADALY PRO NEI 12 MESI PRECEDENTI (O 0 € / 0 $ PER LA VERSIONE GRATUITA). L'utente accetta di manlevare e tenere indenne l'editore da qualsiasi pretesa di terzi (studenti, genitori o istituti). Regolato dal diritto belga/UE con competenza esclusiva dei tribunali del Belgio e rinuncia espressa ad azioni collettive e processi con giuria.",
     uclouvain_offer: "Docente UCLouvain? Richiedi la tua licenza gratuita →",
+    snapshots_banner_badge: "Archivi & Confronto • Gradaly Pro",
+    snapshots_banner_title: "Archivi di Correzione, Ripristino Sicuro e Confronto a Coppie",
+    snapshots_banner_desc: "Salva istantanee leggere di domande, griglie e correzioni (senza duplicare i PDF), ripristina qualsiasi versione in sicurezza con backup automatico e confronta due correzioni (umana vs IA o due modelli) con Pearson r, Spearman ρ, MAE, bias, κ di Cohen per criterio, grafici interattivi e report HTML autonomo.",
+    plan_pro_f9: "Archivi di correzione e Confronto a coppie (umana vs IA o multi-modello, κ di Cohen, report HTML)",
+    carousel_slide10_badge: "Modalità Esame • Passo 8: Archivi & Confronto (Gradaly Pro)",
+    carousel_slide10_title: "Archivia, Ripristina e Confronta Due Correzioni Affiancate (PRO)",
+    carousel_slide10_desc: "Esclusiva Gradaly Pro: salva istantanee leggere di griglie e correzioni (senza duplicare i PDF), ripristina con backup automatico e confronta umana vs IA o due modelli (Pearson r, Spearman ρ, κ di Cohen, dispersione, istogramma delle differenze e report HTML autonomo).",
 };

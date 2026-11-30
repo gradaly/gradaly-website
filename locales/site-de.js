@@ -285,4 +285,11 @@ window.GRADALY_SITE_I18N.de = {
     legal_p6_title: "6. Haftungshöchstgrenze, Freistellung (Hold Harmless) & anwendbares Recht",
     legal_p6_text: "IN KEINEM FALL HAFTEN AUTOR ODER HERAUSGEBER FÜR INDIREKTE, ZUFÄLLIGE, BESONDERE, FOLGE- ODER STRAFSCHÄDEN. SOWEIT EINE HAFTUNG GESETZLICH NICHT VOLLSTÄNDIG AUSGESCHLOSSEN WERDEN KANN, IST DIE GESAMTHAFTUNG AUF DEN BETRAG BEGRENZT, DEN DIE NUTZENDE PERSON IN DEN VORANGEGANGENEN 12 MONATEN TATSÄCHLICH FÜR IHRE GRADALY-PRO-LIZENZ GEZAHLT HAT (BZW. 0 € / 0 USD BEI DER KOSTENLOSEN VERSION). Nutzende verpflichten sich, den Herausgeber von sämtlichen Ansprüchen Dritter (einschließlich Ansprüchen von Studierenden, Eltern oder Bildungseinrichtungen) freizustellen. Es gilt belgisches und EU-Recht unter ausschließlicher Zuständigkeit der belgischen Gerichte, unter ausdrücklichem Verzicht auf Sammelklagen (Class Actions) und Geschworenenverfahren.",
     uclouvain_offer: "Lehrende an der UCLouvain? Kostenlose Lizenz anfordern →",
+    snapshots_banner_badge: "Archive & Vergleich • Gradaly Pro",
+    snapshots_banner_title: "Bewertungsarchive, Sichere Wiederherstellung & Paarweiser Vergleich",
+    snapshots_banner_desc: "Speichern Sie schlanke Schnappschüsse Ihrer Fragen, Bewertungsschemata und Korrekturen (ohne PDFs zu duplizieren), stellen Sie jede Version sicher mit automatischer Sicherung wieder her und vergleichen Sie zwei Bewertungen (Mensch vs. KI oder zwei Modelle) mit Pearson r, Spearman ρ, MAE, Bias, Cohens κ pro Kriterium, interaktiven Diagrammen und eigenständigem HTML-Bericht.",
+    plan_pro_f9: "Bewertungsarchive & Paarweiser Vergleich (Mensch vs. KI oder Multi-Modell, Cohens κ, HTML-Berichte)",
+    carousel_slide10_badge: "Prüfungsmodus • Schritt 8: Archive & Vergleich (Gradaly Pro)",
+    carousel_slide10_title: "Bewertungen Archivieren, Wiederherstellen & Direkt Vergleichen (PRO)",
+    carousel_slide10_desc: "Exklusiv in Gradaly Pro: Speichern Sie schlanke Schnappschüsse Ihrer Schemata und Bewertungen (ohne PDFs zu duplizieren), stellen Sie sie mit automatischer Sicherung wieder her und vergleichen Sie Mensch vs. KI oder zwei Modelle (Pearson r, Spearman ρ, Cohens κ, Streudiagramm, Differenzhistogramm und HTML-Bericht).",
 };

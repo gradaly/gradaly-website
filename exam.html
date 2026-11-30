@@ -49,7 +49,7 @@
                 <a :href="'index.html?lang=' + lang" class="flex-shrink-0 flex items-center gap-2.5">
                     <div class="w-7 h-7 bg-indigo-600 rounded-md flex items-center justify-center text-white font-semibold text-sm">G</div>
                     <span class="font-semibold text-lg tracking-tight text-slate-900">Gradaly<span class="text-indigo-600">.io</span></span>
-                    <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-medium font-mono bg-slate-100 text-slate-600 border border-slate-200/80">v5.0.2</span>
+                    <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-medium font-mono bg-slate-100 text-slate-600 border border-slate-200/80">v6.0.0</span>
                 </a>
                 <div class="flex items-center space-x-4 sm:space-x-5">
                     <a :href="'index.html?lang=' + lang" class="hidden md:inline-flex text-[13px] font-medium text-slate-600 hover:text-slate-900 transition" x-text="t.nav_home"></a>
@@ -105,11 +105,11 @@
         </div>
     </nav>
 
-    <!-- Editorial Header & Single-Mode 7-Slide Exam Carousel -->
+    <!-- Editorial Header & Single-Mode 8-Slide Exam Carousel -->
     <div class="pt-36 md:pt-28 pb-16 sm:pb-20 bg-gradient-to-b from-indigo-50/40 via-white to-white"
          x-data="{
             examSlide: 0,
-            examTotal: 7,
+            examTotal: 8,
             timer: null,
             next() {
                 this.examSlide = (this.examSlide + 1) % this.examTotal;
@@ -222,6 +222,15 @@
                                 <p class="text-slate-500 text-xs sm:text-sm mt-1 leading-relaxed pr-24" x-text="t.carousel_slide7_desc"></p>
                             </div>
                         </div>
+
+                        <div x-show="examSlide === 7" x-cloak x-transition.opacity.duration.400ms class="flex flex-col" style="grid-area: 1 / 1;">
+                            <img :src="lang === 'fr' ? 'manual-assets/16_snapshots_comparison_fr.png' : 'manual-assets/16_snapshots_comparison_en.png'" alt="Archives de correction et comparaison deux à deux (Gradaly Pro)" class="rounded-xl w-full border border-slate-100">
+                            <div class="px-5 sm:px-7 py-5 bg-white border-t border-slate-100 text-left">
+                                <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-600" x-text="t.carousel_slide10_badge"></span>
+                                <h3 class="text-base sm:text-lg font-semibold text-slate-900 mt-0.5" x-text="t.carousel_slide10_title"></h3>
+                                <p class="text-slate-500 text-xs sm:text-sm mt-1 leading-relaxed pr-24" x-text="t.carousel_slide10_desc"></p>
+                            </div>
+                        </div>
                     </div>
 
                     <!-- Navigation Arrows -->
@@ -234,7 +243,7 @@
 
                     <!-- Indigo Dot Indicators -->
                     <div class="absolute bottom-5 right-6 flex items-center space-x-1.5 z-20 bg-slate-50 px-2.5 py-1.5 rounded-full border border-slate-200/80">
-                        <template x-for="i in 7" :key="'ex-' + i">
+                        <template x-for="i in 8" :key="'ex-' + i">
                             <button @click="goTo(i - 1)"
                                     :class="{'w-5 bg-indigo-600': examSlide === (i - 1), 'w-1.5 bg-slate-300 hover:bg-slate-400': examSlide !== (i - 1)}"
                                     class="h-1.5 rounded-full transition-all duration-300 cursor-pointer"></button>
@@ -311,6 +320,17 @@
                 <div class="bg-white rounded-2xl p-6 border border-slate-200/80">
                     <div class="flex items-start gap-3.5 mb-3">
                         <div class="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-700 border border-indigo-100 font-semibold text-xs flex items-center justify-center shrink-0">E6</div>
+                        <div>
+                            <span class="text-[11px] font-medium uppercase tracking-wider text-amber-600" x-text="t.snapshots_banner_badge"></span>
+                            <h3 class="text-base font-semibold text-slate-900" x-text="t.snapshots_banner_title"></h3>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-500 leading-relaxed" x-text="t.snapshots_banner_desc"></p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 border border-slate-200/80 md:col-span-2">
+                    <div class="flex items-start gap-3.5 mb-3">
+                        <div class="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-700 border border-indigo-100 font-semibold text-xs flex items-center justify-center shrink-0">E7</div>
                         <div>
                             <span class="text-[11px] font-medium uppercase tracking-wider text-indigo-600/90" x-text="t.guide_step8_tag"></span>
                             <h3 class="text-base font-semibold text-slate-900" x-text="t.guide_step8_title"></h3>
@@ -390,7 +410,7 @@
                 <div>
                     <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 text-slate-600 border border-slate-200/80 mb-3">
                         <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-                        <span class="font-mono font-semibold text-slate-800">v5.0.2</span>
+                        <span class="font-mono font-semibold text-slate-800">v6.0.0</span>
                         <span>·</span>
                         <span>macOS · Windows · Linux</span>
                     </div>
@@ -461,14 +481,14 @@
         </div>
     </footer>
 
-    <script src="locales/site-nl.js?v=5.0.2"></script>
-    <script src="locales/site-de.js?v=5.0.2"></script>
-    <script src="locales/site-es.js?v=5.0.2"></script>
-    <script src="locales/site-it.js?v=5.0.2"></script>
-    <script src="locales/site-tr.js?v=5.0.2"></script>
-    <script src="locales/site-zh.js?v=5.0.2"></script>
-    <script src="locales/site-ja.js?v=5.0.2"></script>
-    <script src="locales/site-ko.js?v=5.0.2"></script>
-    <script src="script.js?v=5.0.2"></script>
+    <script src="locales/site-nl.js?v=6.0.0"></script>
+    <script src="locales/site-de.js?v=6.0.0"></script>
+    <script src="locales/site-es.js?v=6.0.0"></script>
+    <script src="locales/site-it.js?v=6.0.0"></script>
+    <script src="locales/site-tr.js?v=6.0.0"></script>
+    <script src="locales/site-zh.js?v=6.0.0"></script>
+    <script src="locales/site-ja.js?v=6.0.0"></script>
+    <script src="locales/site-ko.js?v=6.0.0"></script>
+    <script src="script.js?v=6.0.0"></script>
 </body>
 </html>

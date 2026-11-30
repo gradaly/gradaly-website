@@ -285,4 +285,11 @@ window.GRADALY_SITE_I18N.ko = {
     legal_p6_title: "6. 배상 책임 한도, 면책(Hold Harmless) 및 준거법",
     legal_p6_text: "어떠한 경우에도 저작자나 배포자는 간접적, 부수적, 특별, 결과적 또는 징벌적 손해에 대해 책임을 지지 않습니다. 법적으로 책임을 완전히 배제할 수 없는 경우에도 누적 총배상 책임은 직전 12개월 동안 사용자가 GRADALY PRO 라이선스를 위해 실제 지불한 금액(무료 버전의 경우 USD $0 / EUR 0 €)을 초과하지 않습니다. 사용자는 학생, 학부모, 교육기관 등 제3자의 청구로부터 배포자를 방어하고 면책시키는 데 동의합니다. 본 약관은 벨기에 및 EU 법률의 적용을 받으며 벨기에 법원을 전속 관할로 하고, 집단 소송(class action) 및 배심원 재판에 대한 권리를 명시적으로 포기합니다.",
     uclouvain_offer: "UCLouvain 교원이신가요? 무료 라이선스 신청하기 →",
+    snapshots_banner_badge: "아카이브 및 비교 • Gradaly Pro",
+    snapshots_banner_title: "채점 아카이브, 안전한 복원 및 쌍대 비교",
+    snapshots_banner_desc: "PDF를 복제하지 않고 문항, 채점 기준 및 채점 결과의 가벼운 스냅샷을 저장하고 자동 백업으로 안전하게 복원하며, 두 채점(교사 vs AI 또는 두 모델)을 피어슨 r, 스피어만 ρ, MAE, 편향, 기준별 Cohen's κ, 대화형 차트 및 독립형 HTML 보고서로 비교하세요.",
+    plan_pro_f9: "채점 아카이브 및 쌍대 비교 (교사 vs AI 또는 멀티 모델 통계, Cohen's κ, HTML 보고서)",
+    carousel_slide10_badge: "시험 모드 • 8단계: 아카이브 및 비교 (Gradaly Pro)",
+    carousel_slide10_title: "채점 아카이브, 안전한 복원 및 나란히 비교 (PRO)",
+    carousel_slide10_desc: "Gradaly Pro 전용: PDF를 복제하지 않고 채점 기준과 결과 스냅샷을 저장하고 자동 백업으로 복원하며, 교사 vs AI 또는 두 모델을 통계 비교하세요(피어슨 r, 스피어만 ρ, Cohen's κ, 산점도, 차이 히스토그램, 독립형 HTML 보고서).",
 };
