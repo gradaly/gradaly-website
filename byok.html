@@ -118,15 +118,12 @@
 
             <!-- Provider Quick Jump Pills -->
             <div class="flex flex-wrap justify-center gap-2 text-xs font-semibold">
-                <a href="#provider-gemini" class="px-3 py-1.5 rounded-lg bg-indigo-600 text-white hover:bg-indigo-700 transition inline-flex items-center gap-1.5 shadow-2xs">
-                    <i class="fas fa-star text-[10px] text-amber-300"></i>
-                    <span>Google Gemini</span>
-                </a>
+                <a href="#provider-gemini" class="px-3 py-1.5 rounded-lg bg-white text-slate-700 hover:text-indigo-700 border border-slate-200 hover:border-indigo-200 transition">Google Gemini</a>
                 <a href="#provider-openai" class="px-3 py-1.5 rounded-lg bg-white text-slate-700 hover:text-indigo-700 border border-slate-200 hover:border-indigo-200 transition">OpenAI</a>
                 <a href="#provider-claude" class="px-3 py-1.5 rounded-lg bg-white text-slate-700 hover:text-indigo-700 border border-slate-200 hover:border-indigo-200 transition">Anthropic Claude</a>
                 <a href="#provider-openrouter" class="px-3 py-1.5 rounded-lg bg-white text-slate-700 hover:text-indigo-700 border border-slate-200 hover:border-indigo-200 transition">OpenRouter</a>
-                <a href="#provider-ollama" class="px-3 py-1.5 rounded-lg bg-emerald-50 text-emerald-800 hover:bg-emerald-100 border border-emerald-200 transition inline-flex items-center gap-1.5">
-                    <i class="fas fa-server text-[10px]"></i>
+                <a href="#provider-ollama" class="px-3 py-1.5 rounded-lg bg-white text-slate-700 hover:text-indigo-700 border border-slate-200 hover:border-indigo-200 transition inline-flex items-center gap-1.5">
+                    <i class="fas fa-server text-[10px] text-slate-400"></i>
                     <span>Ollama / OpenAI-Compatible</span>
                 </a>
             </div>
@@ -139,7 +136,7 @@
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <div class="p-6 rounded-2xl bg-emerald-50/40 border border-emerald-200/80">
                     <div class="w-9 h-9 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center text-sm mb-3.5">
-                        <i class="fas fa-gas-pump"></i>
+                        <i class="fas fa-mobile-alt"></i>
                     </div>
                     <h2 class="text-base font-semibold text-slate-900 mb-2" x-text="b.pillar1_title"></h2>
                     <p class="text-sm text-slate-600 leading-relaxed" x-text="b.pillar1_desc"></p>
@@ -223,20 +220,19 @@
             </div>
 
             <!-- 1. Google Gemini -->
-            <article id="provider-gemini" class="scroll-mt-24 bg-white rounded-2xl border-2 border-indigo-200 shadow-2xs overflow-hidden">
-                <div class="px-6 py-4 bg-indigo-50/60 border-b border-indigo-100 flex flex-wrap items-center justify-between gap-3">
+            <article id="provider-gemini" class="scroll-mt-24 bg-white rounded-2xl border border-slate-200/90 shadow-2xs overflow-hidden">
+                <div class="px-6 py-4 bg-slate-50/80 border-b border-slate-200/80 flex flex-wrap items-center justify-between gap-3">
                     <div class="flex items-center gap-3">
-                        <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-bold text-sm">1</div>
+                        <div class="w-9 h-9 rounded-xl bg-slate-900 text-white flex items-center justify-center font-bold text-sm">1</div>
                         <div>
                             <div class="flex items-center gap-2 flex-wrap">
                                 <h3 class="text-base sm:text-lg font-bold text-slate-900">Google Gemini (Google AI Studio)</h3>
-                                <span class="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800 border border-emerald-200" x-text="b.badge_recommended"></span>
                                 <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-100 text-indigo-800">Batch -50%</span>
                             </div>
                             <p class="text-xs text-slate-500 mt-0.5" x-text="b.gemini_tagline"></p>
                         </div>
                     </div>
-                    <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold transition shadow-2xs">
+                    <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition">
                         <span x-text="b.btn_open_gemini"></span>
                         <i class="fas fa-external-link-alt text-[10px]"></i>
                     </a>
@@ -444,8 +440,8 @@
             en: {
                 hero_pill: "Bring Your Own Key (BYOK) • 0% AI Markup • Full Control",
                 hero_title: "Bring Your Own Key (BYOK): How It Works & How to Get Your API Key",
-                hero_subtitle: "Gradaly fights against opaque \"AI credit\" platforms that mark up AI tokens inside expensive monthly subscriptions. Like owning a car and choosing your own gas station, you connect your own AI provider directly into Gradaly, pay your provider at cost (0% markup), and keep 100% control.",
-                pillar1_title: "Like a Fuel Card — 0% AI Markup",
+                hero_subtitle: "Gradaly fights against opaque \"AI credit\" platforms that mark up AI tokens inside expensive monthly subscriptions. Like an unlocked smartphone where you choose your own mobile carrier, you connect your own AI provider directly into Gradaly, pay your provider at cost (0% markup), and keep 100% control.",
+                pillar1_title: "Like an Unlocked Smartphone — 0% AI Markup",
                 pillar1_desc: "Gradaly charges only a small annual fee for the desktop software (0 € Free / 29.99 € Pro). For AI grading, you pay Google, OpenAI, Anthropic, or OpenRouter directly at their official token price — for example ~$5–$7 to grade 400 multi-page exams in Gemini Batch mode, or $0 with local Ollama.",
                 pillar2_title: "No \"AI Credits\", No Vendor Lock-In",
                 pillar2_desc: "Whenever a better or cheaper AI model launches, you can switch in 10 seconds — and even compare two AI models (or human vs. AI) side-by-side in Gradaly Pro's Archives & Comparison tab.",
@@ -472,7 +468,7 @@
                 btn_open_claude: "Open Anthropic Console",
                 btn_open_openrouter: "Open OpenRouter",
                 btn_open_ollama: "Download Ollama",
-                gemini_tagline: "Best quality-to-price ratio for handwritten math, diagrams, and multi-page exams. Supports asynchronous Batch mode (-50% cost).",
+                gemini_tagline: "Multimodal models suited for handwritten math, diagrams, and multi-page exams. Supports asynchronous Batch mode (-50% cost).",
                 gemini_s1: "Go to <strong>Google AI Studio</strong> (<code>aistudio.google.com/apikey</code>) and sign in with your Google account.",
                 gemini_s2: "Click <strong>Create API key</strong> (select or create a Google Cloud project if prompted) and copy the key starting with <code>AIza...</code>.",
                 gemini_s3: "<strong>Recommended for real exams:</strong> Click <em>Set up billing</em> on your Google Cloud project to enable the Pay-as-you-go tier. This unlocks high rate limits, <strong>-50% Batch mode</strong>, and Google's paid-tier privacy commitment (your data is not used to train models).",
@@ -514,8 +510,8 @@
             fr: {
                 hero_pill: "Modèle BYOK (Votre propre clé IA) • 0 % de marge IA • Contrôle total",
                 hero_title: "Bring Your Own Key (BYOK) : comment ça marche et comment obtenir votre clé API",
-                hero_subtitle: "Gradaly lutte contre le modèle opaque des « crédits IA » utilisé par les plateformes de correction en ligne pour prendre une marge sur les tokens IA. Comme avec une carte essence, vous branchez librement votre propre fournisseur d'IA dans Gradaly, vous le payez directement à prix coûtant (0 % de marge) et vous gardez 100 % du contrôle.",
-                pillar1_title: "Comme une carte essence — 0 % de marge IA",
+                hero_subtitle: "Gradaly lutte contre le modèle opaque des « crédits IA » utilisé par les plateformes de correction en ligne pour prendre une marge sur les tokens IA. Comme un smartphone débloqué dans lequel vous mettez l'opérateur de votre choix, vous branchez librement votre propre fournisseur d'IA dans Gradaly, vous le payez directement à prix coûtant (0 % de marge) et vous gardez 100 % du contrôle.",
+                pillar1_title: "Comme un smartphone débloqué — 0 % de marge IA",
                 pillar1_desc: "Gradaly ne facture que le logiciel (0 € Gratuit / 29,99 € Pro par an). Pour la correction IA, vous payez directement Google, OpenAI, Anthropic ou OpenRouter au tarif officiel du token — par exemple ~5 à 7 $ pour corriger 400 examens de 6–7 pages en mode Batch Gemini, ou 0 € avec Ollama local.",
                 pillar2_title: "Zéro « crédits IA », zéro verrouillage",
                 pillar2_desc: "Dès qu'un modèle plus performant ou moins cher sort, vous pouvez en changer en 10 secondes — et même comparer deux modèles IA (ou correction manuelle vs IA) côte à côte dans l'onglet Archives & Comparaison de Gradaly Pro.",
@@ -542,7 +538,7 @@
                 btn_open_claude: "Ouvrir Anthropic Console",
                 btn_open_openrouter: "Ouvrir OpenRouter",
                 btn_open_ollama: "Télécharger Ollama",
-                gemini_tagline: "Meilleur rapport qualité/prix pour les maths manuscrites, schémas et copies multi-pages. Supporte le mode Batch asynchrone (-50 %).",
+                gemini_tagline: "Modèles multimodaux adaptés aux maths manuscrites, schémas et copies multi-pages. Supporte le mode Batch asynchrone (-50 %).",
                 gemini_s1: "Rendez-vous sur <strong>Google AI Studio</strong> (<code>aistudio.google.com/apikey</code>) et connectez-vous avec votre compte Google.",
                 gemini_s2: "Cliquez sur <strong>Create API key</strong> (créez ou sélectionnez un projet Google Cloud si demandé) puis copiez la clé commençant par <code>AIza...</code>.",
                 gemini_s3: "<strong>Recommandé pour de vrais examens :</strong> cliquez sur <em>Set up billing</em> (facturation à l'usage) sur votre projet Google Cloud. Cela débloque des quotas élevés, le <strong>mode Batch à -50 %</strong>, et la garantie de confidentialité Google (vos données ne servent pas à entraîner les modèles).",

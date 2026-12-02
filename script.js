@@ -60,7 +60,7 @@ const translations = {
         adv1_title: "Native Desktop Experience",
         adv1_text: "Ultra-fast, lightweight, and responsive. Operates directly on your machine (macOS, Windows, Linux) with high-performance PDF rendering and zero browser lag.",
         adv_cost_title: "Your Own AI Provider (BYOK) — 0% Markup",
-        adv_cost_text: "BYOK (\"Bring Your Own Key\") works just like owning a car and choosing your own gas station: Gradaly is the software, and you plug in your own AI provider (Google Gemini, OpenAI, Anthropic Claude, OpenRouter, or free local Ollama). Unlike cloud grading SaaS platforms with expensive monthly subscriptions, you choose which AI you want and Gradaly takes 0% markup on your AI usage (~$5–$7 for 400 exams in batch mode), with zero vendor lock-in.",
+        adv_cost_text: "BYOK (\"Bring Your Own Key\") works just like an unlocked smartphone where you choose your own carrier: Gradaly is the software, and you plug in your own AI provider (Google Gemini, OpenAI, Anthropic Claude, OpenRouter, or any OpenAI-compatible server). Unlike cloud grading SaaS platforms with expensive monthly subscriptions, you choose which AI you want and Gradaly takes 0% markup on your AI usage (~$5–$7 for 400 exams in batch mode), with zero vendor lock-in.",
 
         // Exam Carousel slides (7 slides)
         carousel_slide1_badge: "Exam Mode • Step 1: Import Canvas",
@@ -255,7 +255,7 @@ const translations = {
         nav_pricing: "Pricing",
         pricing_tag: "Transparent BYOK Pricing • 0% AI Markup",
         pricing_title: "Pay Only for the Software — Never for Overpriced AI Subscriptions",
-        pricing_subtitle: "Other cloud AI grading platforms force you to buy \"AI credits\" or expensive monthly plans — a hidden way to mark up AI tokens. Gradaly takes the opposite stance: full control and total transparency. Like choosing your own gas station (BYOK — Bring Your Own Key), you connect your own AI provider (Gemini, OpenAI, Claude, OpenRouter, or free local Ollama), pay them directly at cost with 0% markup, and only pay a tiny annual license for the Gradaly Pro software.",
+        pricing_subtitle: "Other cloud AI grading platforms force you to buy \"AI credits\" or expensive monthly plans — a hidden way to mark up AI tokens. Gradaly takes the opposite stance: full control and total transparency. Like an unlocked smartphone where you pick your own carrier (BYOK — Bring Your Own Key), you connect your own AI provider (Gemini, OpenAI, Claude, OpenRouter, or any OpenAI-compatible server), pay them directly at cost with 0% markup, and only pay a tiny annual license for the Gradaly Pro software.",
         byok_box_title: "Why is Gradaly Pro €29.99/year instead of €300+/year?",
         byok_saas_title: "Cloud AI Grading Platforms (\"AI Credits\" Model)",
         byok_saas_1: "Expensive monthly subscriptions or mandatory \"AI credit\" packs",
@@ -369,7 +369,7 @@ const translations = {
         adv1_title: "Application de Bureau Fluide",
         adv1_text: "Ultra-rapide, légère et réactive. S'exécute directement sur votre ordinateur (macOS, Windows, Linux) avec un affichage PDF haute performance, sans lenteur de navigateur ni distraction.",
         adv_cost_title: "Votre propre fournisseur IA (BYOK) — 0 % de marge",
-        adv_cost_text: "Le modèle BYOK (« Bring Your Own Key ») fonctionne comme une carte essence : Gradaly est le logiciel, et vous choisissez librement votre propre fournisseur d'IA (Google Gemini, OpenAI, Anthropic Claude, OpenRouter ou Ollama local gratuit). Contrairement aux plateformes de correction cloud à abonnements mensuels coûteux, vous payez directement votre fournisseur à prix coûtant et Gradaly ne prend aucune marge sur votre consommation IA (~5–7 $ pour 400 examens en mode Batch).",
+        adv_cost_text: "Le modèle BYOK (« Bring Your Own Key ») fonctionne comme un smartphone débloqué : Gradaly est le logiciel, et vous choisissez librement votre propre fournisseur d'IA (Google Gemini, OpenAI, Anthropic Claude, OpenRouter ou tout serveur compatible OpenAI). Contrairement aux plateformes de correction cloud à abonnements mensuels coûteux, vous payez directement votre fournisseur à prix coûtant et Gradaly ne prend aucune marge sur votre consommation IA (~5–7 $ pour 400 examens en mode Batch).",
 
         // Exam Carousel slides (7 slides)
         carousel_slide1_badge: "Mode Examen • Étape 1 : Canevas & Zone ID",
@@ -564,7 +564,7 @@ const translations = {
         nav_pricing: "Tarifs",
         pricing_tag: "Tarification BYOK Transparente • 0 % de marge IA",
         pricing_title: "Payez Uniquement le Logiciel — Jamais d'Abonnement IA Surfacturé",
-        pricing_subtitle: "Les plateformes de correction IA en ligne vous imposent d'acheter des « crédits IA » ou de coûteux abonnements — une manière opaque de prendre une marge sur les tokens IA. Gradaly lutte contre ce modèle : transparence totale et contrôle absolu à l'enseignant. Comme avec une carte essence (modèle BYOK — Bring Your Own Key), vous choisissez librement votre fournisseur IA (Gemini, OpenAI, Claude, OpenRouter ou Ollama local gratuit), vous le payez à prix coûtant (0 % de marge) et vous ne payez qu'une petite licence annuelle pour le logiciel Gradaly Pro.",
+        pricing_subtitle: "Les plateformes de correction IA en ligne vous imposent d'acheter des « crédits IA » ou de coûteux abonnements — une manière opaque de prendre une marge sur les tokens IA. Gradaly lutte contre ce modèle : transparence totale et contrôle absolu à l'enseignant. Comme un smartphone débloqué avec l'opérateur de votre choix (modèle BYOK — Bring Your Own Key), vous choisissez librement votre fournisseur IA (Gemini, OpenAI, Claude, OpenRouter ou serveur compatible OpenAI), vous le payez à prix coûtant (0 % de marge) et vous ne payez qu'une petite licence annuelle pour le logiciel Gradaly Pro.",
         byok_box_title: "Pourquoi Gradaly Pro coûte-t-il 29,99 €/an au lieu de 300+ €/an ?",
         byok_saas_title: "Plateformes de Correction IA à « Crédits IA »",
         byok_saas_1: "Abonnements mensuels coûteux ou achat obligatoire de « crédits IA »",

@@ -59,7 +59,7 @@ window.GRADALY_SITE_I18N.it = {
     adv1_title: "Applicazione Desktop Nativa",
     adv1_text: "Fluida, leggera e reattiva. Funziona direttamente sul tuo computer (macOS, Windows, Linux) con rendering PDF ad alte prestazioni e senza rallentamenti del browser.",
     adv_cost_title: "Il tuo provider IA (BYOK) — 0% margine",
-    adv_cost_text: "BYOK (\"Bring Your Own Key\") funziona come una carta carburante: Gradaly è il software e tu scegli liberamente il tuo provider IA (Google Gemini, OpenAI, Claude, OpenRouter o Ollama locale gratuito). A differenza delle piattaforme di correzione cloud con abbonamenti costosi, Gradaly non applica alcun margine (0%) sul tuo consumo IA (~5–7 $ per 400 esami).",
+    adv_cost_text: "BYOK (\"Bring Your Own Key\") funziona come uno smartphone sbloccato con l'operatore che preferisci: Gradaly è il software e tu scegli liberamente il tuo provider IA (Google Gemini, OpenAI, Claude, OpenRouter o Ollama locale gratuito). A differenza delle piattaforme di correzione cloud con abbonamenti costosi, Gradaly non applica alcun margine (0%) sul tuo consumo IA (~5–7 $ per 400 esami).",
 
     // Exam Carousel slides (7 slides)
     carousel_slide1_badge: "Modalità Esame • Fase 1: Modello e Area ID",
@@ -246,7 +246,7 @@ window.GRADALY_SITE_I18N.it = {
     nav_pricing: "Prezzi",
     pricing_tag: "Prezzi BYOK Trasparenti • 0% margine IA",
     pricing_title: "Paga Solo il Software — Mai Abbonamenti IA Gonfiati",
-    pricing_subtitle: "Altre piattaforme di correzione IA cloud impongono l'acquisto di \"crediti IA\" o abbonamenti costosi per applicare un margine sui token IA. Gradaly si oppone a questo modello offrendo massima trasparenza e controllo: come una carta carburante (BYOK), scegli il tuo provider IA, paghi al costo (0% margine) e versi solo una piccola licenza annuale per il software Gradaly Pro.",
+    pricing_subtitle: "Altre piattaforme di correzione IA cloud impongono l'acquisto di \"crediti IA\" o abbonamenti costosi per applicare un margine sui token IA. Gradaly si oppone a questo modello offrendo massima trasparenza e controllo: come uno smartphone sbloccato con l'operatore che preferisci (BYOK), scegli il tuo provider IA, paghi al costo (0% margine) e versi solo una piccola licenza annuale per il software Gradaly Pro.",
     plan_free_name: "Gradaly Community",
     plan_free_badge: "Gratuito per Sempre",
     plan_free_period: "/ gratuito",

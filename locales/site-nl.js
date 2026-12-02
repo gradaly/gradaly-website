@@ -59,7 +59,7 @@ window.GRADALY_SITE_I18N.nl = {
     adv1_title: "Vloeiende Native Desktopervaring",
     adv1_text: "Razendsnel, lichtgewicht en responsief. Draait rechtstreeks op uw computer (macOS, Windows, Linux) met hoogwaardige pdf-weergave en zonder browservertraging.",
     adv_cost_title: "Uw eigen AI-aanbieder (BYOK) — 0% marge",
-    adv_cost_text: "BYOK (\"Bring Your Own Key\") werkt zoals een eigen tankkaart: Gradaly is de software en u kiest vrij uw eigen AI-aanbieder (Google Gemini, OpenAI, Claude, OpenRouter of gratis lokale Ollama). In tegenstelling tot dure cloud-beoordelingsplatforms neemt Gradaly 0% marge op uw AI-verbruik (~$5–$7 voor 400 examens).",
+    adv_cost_text: "BYOK (\"Bring Your Own Key\") werkt zoals een simlockvrije smartphone met uw eigen provider: Gradaly is de software en u kiest vrij uw eigen AI-aanbieder (Google Gemini, OpenAI, Claude, OpenRouter of gratis lokale Ollama). In tegenstelling tot dure cloud-beoordelingsplatforms neemt Gradaly 0% marge op uw AI-verbruik (~$5–$7 voor 400 examens).",
 
     // Exam Carousel slides (7 slides)
     carousel_slide1_badge: "Examenmodus • Stap 1: Canvas importeren",
@@ -246,7 +246,7 @@ window.GRADALY_SITE_I18N.nl = {
     nav_pricing: "Tarieven",
     pricing_tag: "Transparante BYOK-prijzen • 0% AI-marge",
     pricing_title: "Betaal Alleen voor de Software — Nooit voor Dure AI-Abonnementen",
-    pricing_subtitle: "Andere cloud-beoordelingsplatforms verplichten u om \"AI-credits\" of dure abonnementen te kopen — een manier om marge te nemen op AI-tokens. Gradaly kiest bewust voor volledige transparantie en controle: zoals bij een eigen tankkaart (BYOK) kiest u vrij uw AI-aanbieder, betaalt u rechtstreeks tegen kostprijs (0% marge) en betaalt u enkel een kleine jaarlijkse licentie voor de Gradaly Pro-software.",
+    pricing_subtitle: "Andere cloud-beoordelingsplatforms verplichten u om \"AI-credits\" of dure abonnementen te kopen — een manier om marge te nemen op AI-tokens. Gradaly kiest bewust voor volledige transparantie en controle: zoals bij een simlockvrije smartphone met uw eigen provider (BYOK) kiest u vrij uw AI-aanbieder, betaalt u rechtstreeks tegen kostprijs (0% marge) en betaalt u enkel een kleine jaarlijkse licentie voor de Gradaly Pro-software.",
     plan_free_name: "Gradaly Community",
     plan_free_badge: "Altijd Gratis",
     plan_free_period: "/ gratis",

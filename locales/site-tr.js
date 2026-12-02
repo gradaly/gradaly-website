@@ -59,7 +59,7 @@ window.GRADALY_SITE_I18N.tr = {
     adv1_title: "Yerel Masaüstü Deneyimi",
     adv1_text: "Ultra hızlı, hafif ve akıcı. Yüksek performanslı PDF görüntüleme ve sıfır tarayıcı gecikmesiyle doğrudan bilgisayarınızda (macOS, Windows, Linux) çalışır.",
     adv_cost_title: "Kendi YZ Sağlayıcınız (BYOK) — %0 Komisyon",
-    adv_cost_text: "BYOK (\"Kendi Anahtarını Getir\") kendi yakıt kartınız gibi çalışır: Gradaly yazılımdır, siz de kendi YZ sağlayıcınızı (Google Gemini, OpenAI, Claude, OpenRouter veya ücretsiz yerel Ollama) özgürce seçersiniz. Pahalı bulut değerlendirme platformlarının aksine Gradaly YZ kullanımınızdan %0 komisyon alır (400 sınav ~5–7 $).",
+    adv_cost_text: "BYOK (\"Kendi Anahtarını Getir\") istediğiniz operatörü seçtiğiniz kilitsiz bir akıllı telefon gibi çalışır: Gradaly yazılımdır, siz de kendi YZ sağlayıcınızı (Google Gemini, OpenAI, Claude, OpenRouter veya ücretsiz yerel Ollama) özgürce seçersiniz. Pahalı bulut değerlendirme platformlarının aksine Gradaly YZ kullanımınızdan %0 komisyon alır (400 sınav ~5–7 $).",
 
     // Exam Carousel slides (7 slides)
     carousel_slide1_badge: "Sınav Modu • Adım 1: Şablonu İçe Aktarma",
@@ -246,7 +246,7 @@ window.GRADALY_SITE_I18N.tr = {
     nav_pricing: "Fiyatlandırma",
     pricing_tag: "Şeffaf BYOK Fiyatlandırma • %0 YZ Komisyonu",
     pricing_title: "Yalnızca Yazılım İçin Ödeyin — Pahalı YZ Aboneliklerine Değil",
-    pricing_subtitle: "Diğer bulut YZ değerlendirme platformları, YZ tokenları üzerinden kâr marjı almak için \"YZ kredisi\" veya pahalı abonelikler satar. Gradaly bu modele karşı şeffaflık ve tam kontrol sunar: kendi yakıt kartınız gibi (BYOK), YZ sağlayıcınızı özgürce seçer, maliyetine (%0 komisyon) öder ve yalnızca Gradaly Pro yazılımı için küçük bir yıllık lisans ödersiniz.",
+    pricing_subtitle: "Diğer bulut YZ değerlendirme platformları, YZ tokenları üzerinden kâr marjı almak için \"YZ kredisi\" veya pahalı abonelikler satar. Gradaly bu modele karşı şeffaflık ve tam kontrol sunar: istediğiniz operatörü seçtiğiniz kilitsiz bir akıllı telefon gibi (BYOK), YZ sağlayıcınızı özgürce seçer, maliyetine (%0 komisyon) öder ve yalnızca Gradaly Pro yazılımı için küçük bir yıllık lisans ödersiniz.",
     plan_free_name: "Gradaly Topluluk",
     plan_free_badge: "Sonsuza Dek Ücretsiz",
     plan_free_period: "/ ücretsiz",

@@ -59,7 +59,7 @@ window.GRADALY_SITE_I18N.ko = {
     adv1_title: "쾌적한 네이티브 데스크톱 환경",
     adv1_text: "초고속 반응성과 가벼운 실행 환경을 자랑합니다. 브라우저 지연 없이 컴퓨터(macOS, Windows, Linux)에서 직접 고성능 PDF 렌더링을 수행합니다.",
     adv_cost_title: "직접 선택한 AI 제공사 (BYOK) — 마진 0%",
-    adv_cost_text: "BYOK(Bring Your Own Key)는 자동차를 사고 원하는 주유소를 직접 고르는 것과 같습니다. Gradaly는 소프트웨어이며, AI 제공사(Google Gemini, OpenAI, Claude, OpenRouter 또는 무료 로컬 Ollama)는 직접 선택하고 Gradaly는 AI 사용료에 마진을 전혀 붙이지 않습니다(0%, 400부 약 $5–$7).",
+    adv_cost_text: "BYOK(Bring Your Own Key)는 자급제 스마트폰에서 원하는 통신사를 직접 고르는 것과 같습니다. Gradaly는 소프트웨어이며, AI 제공사(Google Gemini, OpenAI, Claude, OpenRouter 또는 무료 로컬 Ollama)는 직접 선택하고 Gradaly는 AI 사용료에 마진을 전혀 붙이지 않습니다(0%, 400부 약 $5–$7).",
 
     // Exam Carousel slides (7 slides)
     carousel_slide1_badge: "시험 모드 • 1단계: 캔버스 불러오기",

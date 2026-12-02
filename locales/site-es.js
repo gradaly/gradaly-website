@@ -59,7 +59,7 @@ window.GRADALY_SITE_I18N.es = {
     adv1_title: "Aplicación nativa de escritorio",
     adv1_text: "Ultrarrápida, ligera y fluida. Funciona directamente en su equipo (macOS, Windows, Linux) con renderizado PDF de alto rendimiento y sin latencia de navegador.",
     adv_cost_title: "Tu propio proveedor de IA (BYOK) — 0 % de margen",
-    adv_cost_text: "BYOK (\"Bring Your Own Key\") funciona como una tarjeta de combustible: Gradaly es el software y tú eliges libremente tu propio proveedor de IA (Google Gemini, OpenAI, Claude, OpenRouter u Ollama local gratuito). A diferencia de las plataformas de corrección en la nube con suscripciones caras, Gradaly no añade ningún margen (0 %) a tu consumo de IA (~5–7 $ por 400 exámenes).",
+    adv_cost_text: "BYOK (\"Bring Your Own Key\") funciona como un smartphone libre con el operador de tu elección: Gradaly es el software y tú eliges libremente tu propio proveedor de IA (Google Gemini, OpenAI, Claude, OpenRouter u Ollama local gratuito). A diferencia de las plataformas de corrección en la nube con suscripciones caras, Gradaly no añade ningún margen (0 %) a tu consumo de IA (~5–7 $ por 400 exámenes).",
 
     // Exam Carousel slides (7 slides)
     carousel_slide1_badge: "Modo Examen • Paso 1: Importar plantilla",
@@ -246,7 +246,7 @@ window.GRADALY_SITE_I18N.es = {
     nav_pricing: "Precios",
     pricing_tag: "Precios BYOK Transparentes • 0 % de margen IA",
     pricing_title: "Paga Solo por el Software — Nunca por Suscripciones de IA Infladas",
-    pricing_subtitle: "Otras plataformas de corrección IA en la nube obligan a comprar \"créditos IA\" o suscripciones caras para añadir un margen oculto sobre los tokens. Gradaly rechaza ese modelo y apuesta por la transparencia total y el control del docente: como una tarjeta de combustible (BYOK), eliges tu proveedor IA, pagas a precio de coste (0 % margen) y solo pagas una pequeña licencia anual por el software Gradaly Pro.",
+    pricing_subtitle: "Otras plataformas de corrección IA en la nube obligan a comprar \"créditos IA\" o suscripciones caras para añadir un margen oculto sobre los tokens. Gradaly rechaza ese modelo y apuesta por la transparencia total y el control del docente: como un smartphone libre con el operador de tu elección (BYOK), eliges tu proveedor IA, pagas a precio de coste (0 % margen) y solo pagas una pequeña licencia anual por el software Gradaly Pro.",
     plan_free_name: "Gradaly Community",
     plan_free_badge: "Gratis para siempre",
     plan_free_period: "/ gratis",

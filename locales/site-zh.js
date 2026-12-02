@@ -59,7 +59,7 @@ window.GRADALY_SITE_I18N.zh = {
     adv1_title: "原生桌面级流畅体验",
     adv1_text: "轻量、高速、响应迅捷。直接运行于您的本地计算机（macOS、Windows、Linux），提供高性能 PDF 渲染，彻底告别网页端卡顿。",
     adv_cost_title: "自选 AI 服务商 (BYOK) — 0% 加价",
-    adv_cost_text: "BYOK（自带密钥）就像买车后自由选择加油站：Gradaly 是软件本身，您可以自由接入自己的 AI 服务商（Google Gemini、OpenAI、Claude、OpenRouter 或免费本地 Ollama）。不同于昂贵的云端阅卷平台，Gradaly 对您的 AI 用量不收取任何差价（0% 加价，400 份试卷约 $5–$7）。",
+    adv_cost_text: "BYOK（自带密钥）就像使用无锁智能手机并自由选择运营商：Gradaly 是软件本身，您可以自由接入自己的 AI 服务商（Google Gemini、OpenAI、Claude、OpenRouter 或免费本地 Ollama）。不同于昂贵的云端阅卷平台，Gradaly 对您的 AI 用量不收取任何差价（0% 加价，400 份试卷约 $5–$7）。",
 
     // Exam Carousel slides (7 slides)
     carousel_slide1_badge: "考试模式 • 第 1 步：导入试卷模板",
@@ -246,7 +246,7 @@ window.GRADALY_SITE_I18N.zh = {
     nav_pricing: "版本与定价",
     pricing_tag: "透明 BYOK 定价 • 0% AI 加价",
     pricing_title: "只为软件付费 — 拒绝昂贵的 AI 订阅溢价",
-    pricing_subtitle: "其他云端 AI 阅卷平台往往要求购买“AI 积分”或昂贵月费——本质是在 AI Token 上赚取隐性差价。Gradaly 坚决反对这种模式，把完全的控制权与透明度还给教师：就像自选加油站（BYOK），自由接入您的 AI 服务商，按原价直付（0% 加价），仅需极低年费即可使用 Gradaly Pro 软件。",
+    pricing_subtitle: "其他云端 AI 阅卷平台往往要求购买“AI 积分”或昂贵月费——本质是在 AI Token 上赚取隐性差价。Gradaly 坚决反对这种模式，把完全的控制权与透明度还给教师：就像无锁手机自选运营商（BYOK），自由接入您的 AI 服务商，按原价直付（0% 加价），仅需极低年费即可使用 Gradaly Pro 软件。",
     plan_free_name: "Gradaly 社区版",
     plan_free_badge: "永久免费",
     plan_free_period: "/ 免费",

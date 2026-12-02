@@ -59,7 +59,7 @@ window.GRADALY_SITE_I18N.de = {
     adv1_title: "Native Desktop-Anwendung",
     adv1_text: "Ultraschnell, ressourcenschonend und reaktionsschnell. Läuft direkt auf Ihrem Rechner (macOS, Windows, Linux) mit hochperformanter PDF-Darstellung und ohne Browser-Verzögerungen.",
     adv_cost_title: "Ihr eigener KI-Anbieter (BYOK) — 0 % Aufschlag",
-    adv_cost_text: "BYOK (\"Bring Your Own Key\") funktioniert wie eine eigene Tankkarte: Gradaly ist die Software, und Sie wählen frei Ihren eigenen KI-Anbieter (Google Gemini, OpenAI, Claude, OpenRouter oder kostenloses lokales Ollama). Anders als teure Cloud-Korrekturplattformen erhebt Gradaly 0 % Aufschlag auf Ihren KI-Verbrauch (~5–7 $ für 400 Klausuren).",
+    adv_cost_text: "BYOK (\"Bring Your Own Key\") funktioniert wie ein SIM-Lock-freies Smartphone mit Ihrem eigenen Anbieter: Gradaly ist die Software, und Sie wählen frei Ihren eigenen KI-Anbieter (Google Gemini, OpenAI, Claude, OpenRouter oder kostenloses lokales Ollama). Anders als teure Cloud-Korrekturplattformen erhebt Gradaly 0 % Aufschlag auf Ihren KI-Verbrauch (~5–7 $ für 400 Klausuren).",
 
     // Exam Carousel slides (7 slides)
     carousel_slide1_badge: "Prüfungsmodus • Schritt 1: Vorlage importieren",
@@ -246,7 +246,7 @@ window.GRADALY_SITE_I18N.de = {
     nav_pricing: "Preise",
     pricing_tag: "Transparente BYOK-Preise • 0 % KI-Aufschlag",
     pricing_title: "Zahlen Sie nur für die Software — Nie für überteuerte KI-Abos",
-    pricing_subtitle: "Andere Cloud-Korrekturplattformen verkaufen \"KI-Credits\" oder teure Monatsabos — eine verdeckte Marge auf KI-Tokens. Gradaly stellt sich bewusst gegen dieses Modell: volle Transparenz und Kontrolle. Wie bei einer eigenen Tankkarte (BYOK) wählen Sie Ihren KI-Anbieter frei, zahlen direkt zum Selbstkostenpreis (0 % Aufschlag) und zahlen nur eine kleine Jahreslizenz für die Gradaly Pro-Software.",
+    pricing_subtitle: "Andere Cloud-Korrekturplattformen verkaufen \"KI-Credits\" oder teure Monatsabos — eine verdeckte Marge auf KI-Tokens. Gradaly stellt sich bewusst gegen dieses Modell: volle Transparenz und Kontrolle. Wie bei einem SIM-Lock-freien Smartphone mit eigenem Anbieter (BYOK) wählen Sie Ihren KI-Anbieter frei, zahlen direkt zum Selbstkostenpreis (0 % Aufschlag) und zahlen nur eine kleine Jahreslizenz für die Gradaly Pro-Software.",
     plan_free_name: "Gradaly Community",
     plan_free_badge: "Dauerhaft kostenlos",
     plan_free_period: "/ kostenlos",

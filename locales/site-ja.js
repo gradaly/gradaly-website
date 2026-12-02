@@ -59,7 +59,7 @@ window.GRADALY_SITE_I18N.ja = {
     adv1_title: "軽快なネイティブ・デスクトップ体験",
     adv1_text: "高速・軽量で優れた応答性。お使いのPC（macOS、Windows、Linux）上で直接動作し、ブラウザ特有の遅延なく高精細なPDF描画を実現します。",
     adv_cost_title: "ご自身の AI プロバイダー (BYOK) — 上乗せ 0%",
-    adv_cost_text: "BYOK（Bring Your Own Key）は、車を買って好きなガソリンスタンドを選ぶのと同じ仕組みです。Gradaly はソフトウェア本体であり、AI プロバイダー（Google Gemini、OpenAI、Claude、OpenRouter、または無料のローカル Ollama）はご自身で自由に選べ、Gradaly は AI 利用料に一切上乗せ（0%）しません（400 枚で約 $5–$7）。",
+    adv_cost_text: "BYOK（Bring Your Own Key）は、SIMフリーのスマートフォンで好きな通信キャリアを選ぶのと同じ仕組みです。Gradaly はソフトウェア本体であり、AI プロバイダー（Google Gemini、OpenAI、Claude、OpenRouter、または無料のローカル Ollama）はご自身で自由に選べ、Gradaly は AI 利用料に一切上乗せ（0%）しません（400 枚で約 $5–$7）。",
 
     // Exam Carousel slides (7 slides)
     carousel_slide1_badge: "試験モード • ステップ 1：テンプレートの読み込み",
