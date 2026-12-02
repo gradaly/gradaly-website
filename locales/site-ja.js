@@ -58,8 +58,8 @@ window.GRADALY_SITE_I18N.ja = {
     adv_privacy_text: "学生の氏名があなたのコンピュータの外へ送信されることは一切ありません。履修者名簿（CSV）、氏名欄の読み取り、答案照合は100%オフラインのローカル環境で実行され、AIには切り出された匿名の解答領域のみが送信されます。",
     adv1_title: "軽快なネイティブ・デスクトップ体験",
     adv1_text: "高速・軽量で優れた応答性。お使いのPC（macOS、Windows、Linux）上で直接動作し、ブラウザ特有の遅延なく高精細なPDF描画を実現します。",
-    adv_cost_title: "手数料ゼロ＆マルチAIプロバイダ対応",
-    adv_cost_text: "ご自身のAPIキー（Google Gemini、OpenAI、Anthropic Claude、OpenRouter）やOllamaローカルモデルを上乗せ手数料ゼロで利用でき、ローカルのAIトークン使用履歴と日別・月別グラフ、$/1M単価設定で消費量を把握できます。QR演習モードでは学生もキー不要で利用可能です。",
+    adv_cost_title: "ご自身の AI プロバイダー (BYOK) — 上乗せ 0%",
+    adv_cost_text: "BYOK（Bring Your Own Key）は、車を買って好きなガソリンスタンドを選ぶのと同じ仕組みです。Gradaly はソフトウェア本体であり、AI プロバイダー（Google Gemini、OpenAI、Claude、OpenRouter、または無料のローカル Ollama）はご自身で自由に選べ、Gradaly は AI 利用料に一切上乗せ（0%）しません（400 枚で約 $5–$7）。",
 
     // Exam Carousel slides (7 slides)
     carousel_slide1_badge: "試験モード • ステップ 1：テンプレートの読み込み",
@@ -244,9 +244,9 @@ window.GRADALY_SITE_I18N.ja = {
 
     // Pricing
     nav_pricing: "料金プラン",
-    pricing_tag: "明確で透明な料金体系",
-    pricing_title: "まずは無料で開始、Webポータル公開や一括出力にはProへ",
-    pricing_subtitle: "試験の採点やQR演習用PDFシートの設計は無料でご利用いただけます。Gradaly Proにアップグレードすると、QR演習学生用Webサイトの公開（portal.gradaly.io または単体 .zip）、試験答案閲覧ポータル、チーム共同採点・マージ、およびクラス全体のExcel/PDF一括エクスポートがすべて解放されます。",
+    pricing_tag: "透明な BYOK 料金 • AI 上乗せ 0%",
+    pricing_title: "ソフトウェア代のみ — 高額な AI サブスクは不要",
+    pricing_subtitle: "他のクラウド AI 採点サービスは「AI クレジット」の購入や高額な月額課金によって AI トークンにマージンを上乗せします。Gradaly はこのビジネスモデルに反対し、完全な透明性と主導権を教員に提供します（BYOK）：好きな AI プロバイダーを選び原価で直払い（手数料 0%）、お支払いはわずかな Gradaly Pro 年額ソフトウェア代のみです。",
     plan_free_name: "Gradaly Community",
     plan_free_badge: "永久無料",
     plan_free_period: "/ 無料",
@@ -292,4 +292,17 @@ window.GRADALY_SITE_I18N.ja = {
     carousel_slide10_badge: "試験モード • ステップ 8：アーカイブと比較 (Gradaly Pro)",
     carousel_slide10_title: "採点をアーカイブ・安全に復元＆並列比較 (PRO)",
     carousel_slide10_desc: "Gradaly Pro 限定：PDF を複製せずに基準と採点のスナップショットを保存、自動バックアップ付きで復元し、人間 vs AI または2モデルを統計比較（ピアソン r、スピアマン ρ、Cohen's κ、散布図、差分ヒストグラム、独立 HTML レポート）。",
+    hero_byok_pill: "ご自身の AI プロバイダー (BYOK) · 手数料 0%",
+    byok_box_title: "なぜ Gradaly Pro は年額 300+ € ではなく 29.99 €/年なのか？",
+    byok_saas_title: "「AI クレジット」制クラウド採点プラットフォーム",
+    byok_saas_1: "高額な月額課金または「AI クレジット」購入が必須",
+    byok_saas_2: "AI トークンへの不透明な上乗せと厳しい枚数制限",
+    byok_saas_3: "単一のブラックボックス AI モデルに固定",
+    byok_saas_4: "学生氏名や答案が外部サーバーへアップロードされる",
+    byok_gradaly_title: "Gradaly — ご自身の AI プロバイダー (BYOK)",
+    byok_gradaly_1: "0 € 無料 または 29.99 € / 年 — ソフトウェア代のみ",
+    byok_gradaly_2: "AI 上乗せ 0%：プロバイダー原価直払い（400 枚で約 $5–$7、Ollama なら $0）",
+    byok_gradaly_3: "モデル自由選択：Gemini / OpenAI / Claude / OpenRouter / Ollama & モデル比較",
+    byok_gradaly_4: "学生名簿・OCR・ファイルはすべてお使いの PC 内に 100% ローカル保存",
+    byok_learn_more: "BYOK の仕組みと API キーの取得方法",
 };

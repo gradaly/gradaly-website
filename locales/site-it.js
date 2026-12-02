@@ -58,8 +58,8 @@ window.GRADALY_SITE_I18N.it = {
     adv_privacy_text: "Il nome dello studente non lascia mai il tuo computer. L'elenco degli iscritti (CSV), la lettura delle intestazioni e l'abbinamento degli elaborati avvengono al 100% offline in locale. Solo ritagli anonimi delle risposte vengono analizzati dall'IA.",
     adv1_title: "Applicazione Desktop Nativa",
     adv1_text: "Fluida, leggera e reattiva. Funziona direttamente sul tuo computer (macOS, Windows, Linux) con rendering PDF ad alte prestazioni e senza rallentamenti del browser.",
-    adv_cost_title: "100% Diretto e Multi-Fornitore",
-    adv_cost_text: "Usa la tua chiave API (Google Gemini, OpenAI, Anthropic Claude, OpenRouter) o modelli locali tramite Ollama senza alcun ricarico, monitora ogni token nel registro locale di utilizzo e costi IA (grafici giornalieri/mensili e tariffe $/1M personalizzate) — e in modalità Esercitazione QR gli studenti si autovalutano su portal.gradaly.io senza chiave API.",
+    adv_cost_title: "Il tuo provider IA (BYOK) — 0% margine",
+    adv_cost_text: "BYOK (\"Bring Your Own Key\") funziona come una carta carburante: Gradaly è il software e tu scegli liberamente il tuo provider IA (Google Gemini, OpenAI, Claude, OpenRouter o Ollama locale gratuito). A differenza delle piattaforme di correzione cloud con abbonamenti costosi, Gradaly non applica alcun margine (0%) sul tuo consumo IA (~5–7 $ per 400 esami).",
 
     // Exam Carousel slides (7 slides)
     carousel_slide1_badge: "Modalità Esame • Fase 1: Modello e Area ID",
@@ -244,9 +244,9 @@ window.GRADALY_SITE_I18N.it = {
 
     // Pricing
     nav_pricing: "Prezzi",
-    pricing_tag: "Prezzi Trasparenti",
-    pricing_title: "Inizia Gratuitamente, Passa a Pro per i Portali Web e le Esportazioni Complete",
-    pricing_subtitle: "Valuta i tuoi esami e progetta gratuitamente le schede PDF di Esercitazione QR. Passa a Gradaly Pro per sbloccare la pubblicazione del Portale Web di Esercitazione QR per gli studenti (su portal.gradaly.io o archivio .zip autonomo), il Portale di Consultazione Esami, la Condivisione Collaborativa in Commissione e le esportazioni Excel/PDF per l'intero corso.",
+    pricing_tag: "Prezzi BYOK Trasparenti • 0% margine IA",
+    pricing_title: "Paga Solo il Software — Mai Abbonamenti IA Gonfiati",
+    pricing_subtitle: "Altre piattaforme di correzione IA cloud impongono l'acquisto di \"crediti IA\" o abbonamenti costosi per applicare un margine sui token IA. Gradaly si oppone a questo modello offrendo massima trasparenza e controllo: come una carta carburante (BYOK), scegli il tuo provider IA, paghi al costo (0% margine) e versi solo una piccola licenza annuale per il software Gradaly Pro.",
     plan_free_name: "Gradaly Community",
     plan_free_badge: "Gratuito per Sempre",
     plan_free_period: "/ gratuito",
@@ -292,4 +292,17 @@ window.GRADALY_SITE_I18N.it = {
     carousel_slide10_badge: "Modalità Esame • Passo 8: Archivi & Confronto (Gradaly Pro)",
     carousel_slide10_title: "Archivia, Ripristina e Confronta Due Correzioni Affiancate (PRO)",
     carousel_slide10_desc: "Esclusiva Gradaly Pro: salva istantanee leggere di griglie e correzioni (senza duplicare i PDF), ripristina con backup automatico e confronta umana vs IA o due modelli (Pearson r, Spearman ρ, κ di Cohen, dispersione, istogramma delle differenze e report HTML autonomo).",
+    hero_byok_pill: "Il tuo provider IA (BYOK) · 0% margine IA",
+    byok_box_title: "Perché Gradaly Pro costa 29,99 €/anno invece di 300+ €/anno?",
+    byok_saas_title: "Piattaforme di Correzione IA a \"Crediti IA\"",
+    byok_saas_1: "Abbonamenti mensili costosi o acquisto obbligatorio di \"crediti IA\"",
+    byok_saas_2: "Margine nascosto sui token IA e quote restrittive di pagine/elaborati",
+    byok_saas_3: "Vincolato a un singolo modello IA scatola nera",
+    byok_saas_4: "Nomi degli studenti ed elaborati caricati su server esterni",
+    byok_gradaly_title: "Gradaly — Il tuo provider IA (BYOK)",
+    byok_gradaly_1: "0 € Gratis o 29,99 € / anno — paghi solo il software",
+    byok_gradaly_2: "0% margine IA: tariffa diretta provider (~5–7 $ per 400 esami, o 0 $ con Ollama)",
+    byok_gradaly_3: "Libertà totale: Gemini, OpenAI, Claude, OpenRouter, Ollama — e confronto tra modelli",
+    byok_gradaly_4: "Elenco studenti, OCR e file al 100% locali sul tuo computer",
+    byok_learn_more: "Come funziona BYOK e come ottenere la tua chiave API",
 };

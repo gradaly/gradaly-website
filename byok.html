@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5EW5CBP0QL"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-5EW5CBP0QL');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradaly — Bring Your Own Key (BYOK) & API Key Setup Guide</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4F46E5',
+                        secondary: '#0D9488',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        [x-cloak] { display: none !important; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "PingFang SC", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Apple SD Gothic Neo", "Malgun Gothic", "Microsoft YaHei", "Noto Sans SC", "Noto Sans JP", "Noto Sans KR", sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-800 antialiased selection:bg-indigo-600 selection:text-white" x-data="byokPage()">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <a :href="'index.html?lang=' + lang" class="flex-shrink-0 flex items-center gap-2.5">
+                    <div class="w-7 h-7 bg-indigo-600 rounded-md flex items-center justify-center text-white font-semibold text-sm">G</div>
+                    <span class="font-semibold text-lg tracking-tight text-slate-900">Gradaly<span class="text-indigo-600">.io</span></span>
+                    <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-medium font-mono bg-slate-100 text-slate-600 border border-slate-200/80">v6.0.0</span>
+                </a>
+                <div class="flex items-center space-x-4 sm:space-x-5">
+                    <a :href="'index.html?lang=' + lang" class="hidden md:inline-flex text-[13px] font-medium text-slate-600 hover:text-slate-900 transition" x-text="t.nav_home"></a>
+                    <a :href="'exam.html?lang=' + lang" class="hidden md:inline-flex text-[13px] font-medium text-slate-600 hover:text-indigo-700 transition items-center gap-1.5">
+                        <span class="w-1.5 h-1.5 rounded-full bg-indigo-600"></span>
+                        <span x-text="t.nav_exam_mode"></span>
+                    </a>
+                    <a :href="'practice.html?lang=' + lang" class="hidden md:inline-flex text-[13px] font-medium text-slate-600 hover:text-teal-700 transition items-center gap-1.5">
+                        <span class="w-1.5 h-1.5 rounded-full bg-teal-600"></span>
+                        <span x-text="t.nav_practice_mode"></span>
+                    </a>
+                    <a href="#" class="hidden md:inline-flex px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200 text-[13px] font-semibold items-center gap-1.5">
+                        <i class="fas fa-key text-[10px]"></i>
+                        <span>BYOK</span>
+                    </a>
+                    <a :href="'manual.html?lang=' + lang" class="hidden md:inline-flex text-[13px] font-medium text-slate-600 hover:text-slate-900 transition" x-text="t.nav_manual"></a>
+                    <a :href="'index.html?lang=' + lang + '#pricing'" class="text-[13px] font-medium text-slate-600 hover:text-slate-900 transition" x-text="t.nav_pricing"></a>
+                    <div class="relative" @click.outside="langMenuOpen = false">
+                        <button type="button"
+                                @click="langMenuOpen = !langMenuOpen"
+                                class="px-2.5 py-1.5 rounded-lg bg-white hover:bg-slate-50 transition text-xs font-medium text-slate-700 border border-slate-200 cursor-pointer inline-flex items-center gap-1.5">
+                            <span x-text="currentLangObj.flag"></span>
+                            <span class="hidden lg:inline" x-text="currentLangObj.label"></span>
+                            <span class="lg:hidden uppercase" x-text="currentLangObj.code"></span>
+                            <i class="fas fa-chevron-down text-[9px] text-slate-400 transition-transform duration-150" :class="{'rotate-180': langMenuOpen}"></i>
+                        </button>
+                        <div x-show="langMenuOpen"
+                             x-cloak
+                             x-transition.opacity.duration.150ms
+                             class="absolute right-0 mt-2 w-44 rounded-xl bg-white border border-slate-200 shadow-lg py-1.5 z-50">
+                            <template x-for="item in supportedLanguages" :key="item.code">
+                                <button type="button"
+                                        @click="setLang(item.code)"
+                                        :class="lang === item.code ? 'bg-indigo-50 text-indigo-700 font-semibold' : 'text-slate-700 hover:bg-slate-50 font-medium'"
+                                        class="w-full px-3.5 py-2 text-left text-xs flex items-center justify-between transition cursor-pointer">
+                                    <span class="flex items-center gap-2">
+                                        <span x-text="item.flag"></span>
+                                        <span x-text="item.label"></span>
+                                    </span>
+                                    <i x-show="lang === item.code" class="fas fa-check text-[10px] text-indigo-600"></i>
+                                </button>
+                            </template>
+                        </div>
+                    </div>
+                    <a :href="'index.html?lang=' + lang + '#download'" class="hidden sm:inline-flex items-center justify-center px-3.5 py-1.5 rounded-lg text-xs font-semibold text-white bg-indigo-600 hover:bg-indigo-700 transition" x-text="t.nav_download"></a>
+                </div>
+            </div>
+        </div>
+        <!-- Compact Mobile Sub-Navigation -->
+        <div class="md:hidden border-t border-slate-100 bg-white/95 px-4 py-1.5 flex items-center justify-center gap-4 text-xs">
+            <a :href="'index.html?lang=' + lang" class="font-medium text-slate-600 hover:text-slate-900" x-text="t.nav_home"></a>
+            <a :href="'exam.html?lang=' + lang" class="font-medium text-slate-600 hover:text-indigo-700" x-text="t.nav_exam_mode"></a>
+            <a :href="'manual.html?lang=' + lang" class="font-medium text-slate-600 hover:text-slate-900" x-text="t.nav_manual"></a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="pt-36 md:pt-28 pb-14 bg-gradient-to-b from-emerald-50/50 via-white to-white border-b border-slate-200/70">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200/90 mb-5">
+                <i class="fas fa-key text-[11px]"></i>
+                <span x-text="b.hero_pill"></span>
+            </div>
+            <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 leading-tight mb-4" x-text="b.hero_title"></h1>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed max-w-3xl mx-auto mb-8" x-text="b.hero_subtitle"></p>
+
+            <!-- Provider Quick Jump Pills -->
+            <div class="flex flex-wrap justify-center gap-2 text-xs font-semibold">
+                <a href="#provider-gemini" class="px-3 py-1.5 rounded-lg bg-indigo-600 text-white hover:bg-indigo-700 transition inline-flex items-center gap-1.5 shadow-2xs">
+                    <i class="fas fa-star text-[10px] text-amber-300"></i>
+                    <span>Google Gemini</span>
+                </a>
+                <a href="#provider-openai" class="px-3 py-1.5 rounded-lg bg-white text-slate-700 hover:text-indigo-700 border border-slate-200 hover:border-indigo-200 transition">OpenAI</a>
+                <a href="#provider-claude" class="px-3 py-1.5 rounded-lg bg-white text-slate-700 hover:text-indigo-700 border border-slate-200 hover:border-indigo-200 transition">Anthropic Claude</a>
+                <a href="#provider-openrouter" class="px-3 py-1.5 rounded-lg bg-white text-slate-700 hover:text-indigo-700 border border-slate-200 hover:border-indigo-200 transition">OpenRouter</a>
+                <a href="#provider-ollama" class="px-3 py-1.5 rounded-lg bg-emerald-50 text-emerald-800 hover:bg-emerald-100 border border-emerald-200 transition inline-flex items-center gap-1.5">
+                    <i class="fas fa-server text-[10px]"></i>
+                    <span>Ollama / OpenAI-Compatible</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Why BYOK? (3 Pillars) -->
+    <section class="py-14 bg-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-6 rounded-2xl bg-emerald-50/40 border border-emerald-200/80">
+                    <div class="w-9 h-9 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center text-sm mb-3.5">
+                        <i class="fas fa-gas-pump"></i>
+                    </div>
+                    <h2 class="text-base font-semibold text-slate-900 mb-2" x-text="b.pillar1_title"></h2>
+                    <p class="text-sm text-slate-600 leading-relaxed" x-text="b.pillar1_desc"></p>
+                </div>
+                <div class="p-6 rounded-2xl bg-slate-50/70 border border-slate-200/80">
+                    <div class="w-9 h-9 rounded-lg bg-indigo-100 text-indigo-700 flex items-center justify-center text-sm mb-3.5">
+                        <i class="fas fa-ban"></i>
+                    </div>
+                    <h2 class="text-base font-semibold text-slate-900 mb-2" x-text="b.pillar2_title"></h2>
+                    <p class="text-sm text-slate-600 leading-relaxed" x-text="b.pillar2_desc"></p>
+                </div>
+                <div class="p-6 rounded-2xl bg-slate-50/70 border border-slate-200/80">
+                    <div class="w-9 h-9 rounded-lg bg-teal-100 text-teal-700 flex items-center justify-center text-sm mb-3.5">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h2 class="text-base font-semibold text-slate-900 mb-2" x-text="b.pillar3_title"></h2>
+                    <p class="text-sm text-slate-600 leading-relaxed" x-text="b.pillar3_desc"></p>
+                </div>
+            </div>
+
+            <!-- Important Note: ChatGPT Plus != API Key -->
+            <div class="mt-8 p-4 sm:p-5 rounded-2xl bg-amber-50/70 border border-amber-200/90 flex items-start gap-3.5">
+                <i class="fas fa-lightbulb text-amber-600 mt-0.5 shrink-0"></i>
+                <div class="text-xs sm:text-sm text-amber-950 leading-relaxed">
+                    <strong x-text="b.callout_api_vs_sub_title"></strong>
+                    <span x-text="b.callout_api_vs_sub_text"></span>
+                </div>
+            </div>
+
+            <!-- Pedagogical Box: How AI Billing Works (kWh -> Million Tokens) -->
+            <div class="mt-8 rounded-2xl bg-gradient-to-br from-indigo-50/60 via-white to-teal-50/40 border border-indigo-200/80 p-6 sm:p-7">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center text-sm shrink-0">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <div>
+                            <span class="text-[11px] font-semibold uppercase tracking-wider text-indigo-600" x-text="b.billing_kicker"></span>
+                            <h2 class="text-base sm:text-lg font-bold text-slate-900" x-text="b.billing_title"></h2>
+                        </div>
+                    </div>
+                    <span class="px-2.5 py-1 rounded-full text-[11px] font-semibold bg-white text-indigo-700 border border-indigo-200 font-mono">$/1M tokens ≈ €/kWh</span>
+                </div>
+
+                <p class="text-sm text-slate-600 leading-relaxed mb-5" x-html="b.billing_intro"></p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="p-4 rounded-xl bg-white border border-slate-200/80">
+                        <div class="text-xs font-bold text-indigo-700 mb-1 flex items-center gap-1.5">
+                            <i class="fas fa-arrow-up text-[10px]"></i>
+                            <span x-text="b.billing_c1_title"></span>
+                        </div>
+                        <p class="text-xs text-slate-600 leading-relaxed" x-text="b.billing_c1_desc"></p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-white border border-slate-200/80">
+                        <div class="text-xs font-bold text-teal-700 mb-1 flex items-center gap-1.5">
+                            <i class="fas fa-sliders-h text-[10px]"></i>
+                            <span x-text="b.billing_c2_title"></span>
+                        </div>
+                        <p class="text-xs text-slate-600 leading-relaxed" x-text="b.billing_c2_desc"></p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-white border border-slate-200/80">
+                        <div class="text-xs font-bold text-emerald-700 mb-1 flex items-center gap-1.5">
+                            <i class="fas fa-chart-bar text-[10px]"></i>
+                            <span x-text="b.billing_c3_title"></span>
+                        </div>
+                        <p class="text-xs text-slate-600 leading-relaxed" x-text="b.billing_c3_desc"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Provider Setup Guides -->
+    <section class="py-14 bg-slate-50/70 border-t border-slate-200/70">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.14em] text-indigo-600" x-text="b.providers_kicker"></span>
+                <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight text-slate-900 mt-1.5" x-text="b.providers_title"></h2>
+                <p class="text-sm text-slate-500 mt-2" x-text="b.providers_subtitle"></p>
+            </div>
+
+            <!-- 1. Google Gemini -->
+            <article id="provider-gemini" class="scroll-mt-24 bg-white rounded-2xl border-2 border-indigo-200 shadow-2xs overflow-hidden">
+                <div class="px-6 py-4 bg-indigo-50/60 border-b border-indigo-100 flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-bold text-sm">1</div>
+                        <div>
+                            <div class="flex items-center gap-2 flex-wrap">
+                                <h3 class="text-base sm:text-lg font-bold text-slate-900">Google Gemini (Google AI Studio)</h3>
+                                <span class="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800 border border-emerald-200" x-text="b.badge_recommended"></span>
+                                <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-100 text-indigo-800">Batch -50%</span>
+                            </div>
+                            <p class="text-xs text-slate-500 mt-0.5" x-text="b.gemini_tagline"></p>
+                        </div>
+                    </div>
+                    <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold transition shadow-2xs">
+                        <span x-text="b.btn_open_gemini"></span>
+                        <i class="fas fa-external-link-alt text-[10px]"></i>
+                    </a>
+                </div>
+                <div class="p-6 space-y-4 text-sm text-slate-600">
+                    <ol class="space-y-2.5 list-decimal list-inside">
+                        <li x-html="b.gemini_s1"></li>
+                        <li x-html="b.gemini_s2"></li>
+                        <li x-html="b.gemini_s3"></li>
+                        <li x-html="b.gemini_s4"></li>
+                    </ol>
+                    <div class="p-3.5 rounded-xl bg-emerald-50/60 border border-emerald-200/80 text-xs text-emerald-950 leading-relaxed" x-html="b.gemini_tip"></div>
+                </div>
+            </article>
+
+            <!-- 2. OpenAI -->
+            <article id="provider-openai" class="scroll-mt-24 bg-white rounded-2xl border border-slate-200/90 shadow-2xs overflow-hidden">
+                <div class="px-6 py-4 bg-slate-50/80 border-b border-slate-200/80 flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-xl bg-slate-900 text-white flex items-center justify-center font-bold text-sm">2</div>
+                        <div>
+                            <div class="flex items-center gap-2 flex-wrap">
+                                <h3 class="text-base sm:text-lg font-bold text-slate-900">OpenAI (GPT-5 / GPT-4o API)</h3>
+                                <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-100 text-indigo-800">Batch / Flex -50%</span>
+                            </div>
+                            <p class="text-xs text-slate-500 mt-0.5" x-text="b.openai_tagline"></p>
+                        </div>
+                    </div>
+                    <a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition">
+                        <span x-text="b.btn_open_openai"></span>
+                        <i class="fas fa-external-link-alt text-[10px]"></i>
+                    </a>
+                </div>
+                <div class="p-6 space-y-4 text-sm text-slate-600">
+                    <ol class="space-y-2.5 list-decimal list-inside">
+                        <li x-html="b.openai_s1"></li>
+                        <li x-html="b.openai_s2"></li>
+                        <li x-html="b.openai_s3"></li>
+                        <li x-html="b.openai_s4"></li>
+                    </ol>
+                </div>
+            </article>
+
+            <!-- 3. Anthropic Claude -->
+            <article id="provider-claude" class="scroll-mt-24 bg-white rounded-2xl border border-slate-200/90 shadow-2xs overflow-hidden">
+                <div class="px-6 py-4 bg-slate-50/80 border-b border-slate-200/80 flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-xl bg-amber-600 text-white flex items-center justify-center font-bold text-sm">3</div>
+                        <div>
+                            <h3 class="text-base sm:text-lg font-bold text-slate-900">Anthropic Claude (Console)</h3>
+                            <p class="text-xs text-slate-500 mt-0.5" x-text="b.claude_tagline"></p>
+                        </div>
+                    </div>
+                    <a href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition">
+                        <span x-text="b.btn_open_claude"></span>
+                        <i class="fas fa-external-link-alt text-[10px]"></i>
+                    </a>
+                </div>
+                <div class="p-6 space-y-4 text-sm text-slate-600">
+                    <ol class="space-y-2.5 list-decimal list-inside">
+                        <li x-html="b.claude_s1"></li>
+                        <li x-html="b.claude_s2"></li>
+                        <li x-html="b.claude_s3"></li>
+                        <li x-html="b.claude_s4"></li>
+                    </ol>
+                </div>
+            </article>
+
+            <!-- 4. OpenRouter -->
+            <article id="provider-openrouter" class="scroll-mt-24 bg-white rounded-2xl border border-slate-200/90 shadow-2xs overflow-hidden">
+                <div class="px-6 py-4 bg-slate-50/80 border-b border-slate-200/80 flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-xl bg-violet-600 text-white flex items-center justify-center font-bold text-sm">4</div>
+                        <div>
+                            <h3 class="text-base sm:text-lg font-bold text-slate-900">OpenRouter (300+ Models, 1 Key)</h3>
+                            <p class="text-xs text-slate-500 mt-0.5" x-text="b.openrouter_tagline"></p>
+                        </div>
+                    </div>
+                    <a href="https://openrouter.ai/keys" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition">
+                        <span x-text="b.btn_open_openrouter"></span>
+                        <i class="fas fa-external-link-alt text-[10px]"></i>
+                    </a>
+                </div>
+                <div class="p-6 space-y-4 text-sm text-slate-600">
+                    <ol class="space-y-2.5 list-decimal list-inside">
+                        <li x-html="b.openrouter_s1"></li>
+                        <li x-html="b.openrouter_s2"></li>
+                        <li x-html="b.openrouter_s3"></li>
+                    </ol>
+                </div>
+            </article>
+
+            <!-- 5. Ollama & Any OpenAI-Compatible Server -->
+            <article id="provider-ollama" class="scroll-mt-24 bg-white rounded-2xl border border-emerald-200 shadow-2xs overflow-hidden">
+                <div class="px-6 py-4 bg-emerald-50/60 border-b border-emerald-100 flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-bold text-sm">5</div>
+                        <div>
+                            <div class="flex items-center gap-2 flex-wrap">
+                                <h3 class="text-base sm:text-lg font-bold text-slate-900" x-text="b.ollama_title"></h3>
+                                <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800 border border-emerald-200" x-text="b.badge_no_key"></span>
+                            </div>
+                            <p class="text-xs text-slate-500 mt-0.5" x-text="b.ollama_tagline"></p>
+                        </div>
+                    </div>
+                    <a href="https://ollama.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold transition">
+                        <span x-text="b.btn_open_ollama"></span>
+                        <i class="fas fa-external-link-alt text-[10px]"></i>
+                    </a>
+                </div>
+                <div class="p-6 space-y-4 text-sm text-slate-600">
+                    <ol class="space-y-2.5 list-decimal list-inside">
+                        <li x-html="b.ollama_s1"></li>
+                        <li x-html="b.ollama_s2"></li>
+                        <li x-html="b.ollama_s3"></li>
+                    </ol>
+                    <div class="p-3.5 rounded-xl bg-amber-50/80 border border-amber-200/90 text-xs text-amber-950 leading-relaxed flex items-start gap-2.5">
+                        <i class="fas fa-exclamation-triangle text-amber-600 mt-0.5 shrink-0"></i>
+                        <div x-html="b.ollama_quality_note"></div>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- How to Configure in Gradaly -->
+    <section class="py-14 bg-white border-t border-slate-200/70">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-[11px] font-semibold uppercase tracking-[0.14em] text-indigo-600" x-text="b.setup_kicker"></span>
+                <h2 class="text-2xl font-semibold tracking-tight text-slate-900 mt-1.5" x-text="b.setup_title"></h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+                <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
+                    <div class="text-xs font-bold text-indigo-600 uppercase tracking-wider mb-1.5" x-text="b.setup_step1_tag"></div>
+                    <h3 class="text-sm font-bold text-slate-900 mb-1.5" x-text="b.setup_step1_title"></h3>
+                    <p class="text-xs text-slate-600 leading-relaxed" x-text="b.setup_step1_desc"></p>
+                </div>
+                <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
+                    <div class="text-xs font-bold text-indigo-600 uppercase tracking-wider mb-1.5" x-text="b.setup_step2_tag"></div>
+                    <h3 class="text-sm font-bold text-slate-900 mb-1.5" x-text="b.setup_step2_title"></h3>
+                    <p class="text-xs text-slate-600 leading-relaxed" x-text="b.setup_step2_desc"></p>
+                </div>
+                <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
+                    <div class="text-xs font-bold text-indigo-600 uppercase tracking-wider mb-1.5" x-text="b.setup_step3_tag"></div>
+                    <h3 class="text-sm font-bold text-slate-900 mb-1.5" x-text="b.setup_step3_title"></h3>
+                    <p class="text-xs text-slate-600 leading-relaxed" x-text="b.setup_step3_desc"></p>
+                </div>
+            </div>
+
+            <div class="text-center flex flex-wrap items-center justify-center gap-3">
+                <a :href="'index.html?lang=' + lang + '#download'" class="px-5 py-2.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold transition shadow-2xs inline-flex items-center gap-2">
+                    <i class="fas fa-download text-xs"></i>
+                    <span x-text="t.nav_download"></span>
+                </a>
+                <a :href="'index.html?lang=' + lang + '#pricing'" class="px-5 py-2.5 rounded-lg bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 text-sm font-semibold transition inline-flex items-center gap-2">
+                    <span x-text="b.btn_view_pricing"></span>
+                </a>
+                <a :href="'manual.html?lang=' + lang" class="px-4 py-2.5 rounded-lg text-slate-600 hover:text-indigo-600 hover:bg-indigo-50/50 text-sm font-medium transition inline-flex items-center gap-2">
+                    <i class="fas fa-book-open text-xs"></i>
+                    <span x-text="t.nav_manual"></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-50 text-slate-500 py-10 border-t border-slate-200/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-5">
+            <a :href="'index.html?lang=' + lang" class="flex items-center space-x-2">
+                <div class="w-7 h-7 bg-indigo-600 rounded-md flex items-center justify-center text-white font-semibold text-sm">G</div>
+                <span class="text-slate-900 font-semibold tracking-tight text-lg">Gradaly<span class="text-indigo-600">.io</span></span>
+            </a>
+            <div class="flex flex-wrap items-center justify-center gap-4 text-xs">
+                <span class="text-slate-400" x-text="t.footer_follow"></span>
+                <a href="https://x.com/Gradaly_io" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-slate-600 hover:text-indigo-600 transition font-medium">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                    </svg>
+                    <span>@Gradaly_io</span>
+                </a>
+                <a href="https://www.linkedin.com/company/146643885" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-slate-600 hover:text-indigo-600 transition font-medium">
+                    <svg class="w-3.5 h-3.5 text-sky-600" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                    </svg>
+                    <span>LinkedIn</span>
+                </a>
+            </div>
+            <p class="text-xs text-slate-400">© 2026 Gradaly.io. <span x-text="t.footer_rights"></span></p>
+        </div>
+    </footer>
+
+    <script src="locales/site-nl.js?v=6.0.0"></script>
+    <script src="locales/site-de.js?v=6.0.0"></script>
+    <script src="locales/site-es.js?v=6.0.0"></script>
+    <script src="locales/site-it.js?v=6.0.0"></script>
+    <script src="locales/site-tr.js?v=6.0.0"></script>
+    <script src="locales/site-zh.js?v=6.0.0"></script>
+    <script src="locales/site-ja.js?v=6.0.0"></script>
+    <script src="locales/site-ko.js?v=6.0.0"></script>
+    <script src="script.js?v=6.0.0"></script>
+    <script>
+        const BYOK_COPY = {
+            en: {
+                hero_pill: "Bring Your Own Key (BYOK) • 0% AI Markup • Full Control",
+                hero_title: "Bring Your Own Key (BYOK): How It Works & How to Get Your API Key",
+                hero_subtitle: "Gradaly fights against opaque \"AI credit\" platforms that mark up AI tokens inside expensive monthly subscriptions. Like owning a car and choosing your own gas station, you connect your own AI provider directly into Gradaly, pay your provider at cost (0% markup), and keep 100% control.",
+                pillar1_title: "Like a Fuel Card — 0% AI Markup",
+                pillar1_desc: "Gradaly charges only a small annual fee for the desktop software (0 € Free / 29.99 € Pro). For AI grading, you pay Google, OpenAI, Anthropic, or OpenRouter directly at their official token price — for example ~$5–$7 to grade 400 multi-page exams in Gemini Batch mode, or $0 with local Ollama.",
+                pillar2_title: "No \"AI Credits\", No Vendor Lock-In",
+                pillar2_desc: "Whenever a better or cheaper AI model launches, you can switch in 10 seconds — and even compare two AI models (or human vs. AI) side-by-side in Gradaly Pro's Archives & Comparison tab.",
+                pillar3_title: "Your Key Stays 100% Local",
+                pillar3_desc: "Your API key is stored locally on your machine and sent only directly to the AI provider you selected. Student names, rosters, and OCR matching never leave your computer.",
+                callout_api_vs_sub_title: "Good to know: ",
+                callout_api_vs_sub_text: "An API key is billed pay-as-you-go per token and is separate from consumer chat subscriptions (like ChatGPT Plus or Claude Pro). You do not need a $20/month chat subscription — just $5 of prepaid API credit is often enough to grade hundreds of exams! And remember: AI is 100% optional (you can grade 100% manually or use free local Ollama).",
+                billing_kicker: "How Billing Works",
+                billing_title: "Just Like Electricity per kWh, AI Is Billed per Million Tokens",
+                billing_intro: "You never pay a flat subscription for unused capacity. Just as your electricity provider bills you per <strong>kilowatt-hour (kWh)</strong> you actually consume, AI providers bill you per <strong>million tokens</strong> — small units of text and image data processed during grading.",
+                billing_c1_title: "Input & Output Tokens",
+                billing_c1_desc: "Input tokens cover the cropped student answer image and your rubric; output tokens cover the AI's criterion checks, justification, and personalized feedback.",
+                billing_c2_title: "Price Varies by Model",
+                billing_c2_desc: "Each model has its own $/1M token rate. Efficient models like Gemini 3.8 Flash cost only pennies per class (and -50% in Batch mode), while larger flagship reasoning models cost more.",
+                billing_c3_title: "Built-In Smart Meter in Gradaly",
+                billing_c3_desc: "Gradaly's AI Usage & Costs dashboard (Coins icon in the top bar) acts as your local energy meter: track daily/monthly tokens, set your $/1M rates, and export CSV reports anytime.",
+                providers_kicker: "Step-by-Step Setup",
+                providers_title: "How to Create Your API Key for Each Supported Provider",
+                providers_subtitle: "Creating an API key takes about 2 minutes. Choose whichever provider fits your budget, institution, or privacy requirements:",
+                badge_recommended: "Recommended",
+                badge_no_key: "No API Key Needed",
+                btn_open_gemini: "Open Google AI Studio",
+                btn_open_openai: "Open OpenAI Platform",
+                btn_open_claude: "Open Anthropic Console",
+                btn_open_openrouter: "Open OpenRouter",
+                btn_open_ollama: "Download Ollama",
+                gemini_tagline: "Best quality-to-price ratio for handwritten math, diagrams, and multi-page exams. Supports asynchronous Batch mode (-50% cost).",
+                gemini_s1: "Go to <strong>Google AI Studio</strong> (<code>aistudio.google.com/apikey</code>) and sign in with your Google account.",
+                gemini_s2: "Click <strong>Create API key</strong> (select or create a Google Cloud project if prompted) and copy the key starting with <code>AIza...</code>.",
+                gemini_s3: "<strong>Recommended for real exams:</strong> Click <em>Set up billing</em> on your Google Cloud project to enable the Pay-as-you-go tier. This unlocks high rate limits, <strong>-50% Batch mode</strong>, and Google's paid-tier privacy commitment (your data is not used to train models).",
+                gemini_s4: "In Gradaly, open <strong>Settings (⚙️) → AI Provider → Google Gemini</strong>, paste your key, pick a model (e.g. <code>gemini-3.8-flash</code> or <code>gemini-2.5-pro</code>), and click <strong>Test</strong>.",
+                gemini_tip: "<strong>Real-world benchmark:</strong> Grading 400 university statistics exams (6–7 handwritten pages each) with <strong>Gemini 3.8 Flash</strong> in Batch mode costs around <strong>$5 to $7 total</strong> — paid directly to Google with 0% markup.",
+                openai_tagline: "Industry-standard vision models (GPT-5, GPT-4o) with built-in Flex / Batch mode (-50% cost).",
+                openai_s1: "Go to <strong>OpenAI Platform</strong> (<code>platform.openai.com</code>) and sign in or create a developer account (separate from ChatGPT Plus).",
+                openai_s2: "Open <strong>Settings → Billing</strong>, add a small prepaid balance (e.g. $5 or $10), and set a <strong>monthly budget limit</strong> so you can never overspend.",
+                openai_s3: "Go to <strong>API Keys</strong>, click <strong>Create new secret key</strong>, and copy the key starting with <code>sk-...</code> (it is only shown once).",
+                openai_s4: "In Gradaly, open <strong>Settings (⚙️) → AI Provider → OpenAI</strong>, paste your key, choose your model, and click <strong>Test</strong>.",
+                claude_tagline: "Excellent reasoning and nuanced written feedback (e.g. Claude Sonnet 5.5) for essays, proofs, and open-ended university questions.",
+                claude_s1: "Go to <strong>Anthropic Console</strong> (<code>console.anthropic.com</code>) and sign in or create an account.",
+                claude_s2: "Open <strong>Billing</strong> to add prepaid credits (e.g. $5–$10) and optionally configure a monthly spend limit.",
+                claude_s3: "Go to <strong>API Keys</strong>, click <strong>Create Key</strong>, and copy the key starting with <code>sk-ant-...</code>.",
+                claude_s4: "In Gradaly, open <strong>Settings (⚙️) → AI Provider → Anthropic Claude</strong>, paste your key, select a Claude model, and click <strong>Test</strong>.",
+                openrouter_tagline: "One single API key and unified billing to access 300+ frontier models (Gemini 3.8 Flash, Claude Sonnet 5.5, Mistral Large, GLM 5.3, GPT-5) — ideal for multi-model comparison.",
+                openrouter_s1: "Go to <strong>OpenRouter</strong> (<code>openrouter.ai</code>), create an account, and add a small prepaid credit balance under <strong>Credits</strong>.",
+                openrouter_s2: "Open <strong>Keys</strong> (<code>openrouter.ai/keys</code>), click <strong>Create Key</strong> (you can even set a per-key dollar credit cap!), and copy the key starting with <code>sk-or-...</code>.",
+                openrouter_s3: "In Gradaly, open <strong>Settings (⚙️) → AI Provider → OpenRouter</strong>, paste your key, and pick any vision-capable model from the catalog.",
+                ollama_title: "Any OpenAI-Compatible Server (Ollama, LM Studio, vLLM, Campus GPU...)",
+                ollama_tagline: "Connect Gradaly to any local, self-hosted, or institutional AI server supporting the OpenAI API standard — 100% offline/on-premise, 0 € cloud API fees, zero data sent outside your network.",
+                ollama_s1: "<strong>Local on your computer:</strong> Install <strong>Ollama</strong> (<code>ollama.com</code>), <strong>LM Studio</strong>, or <strong>llama.cpp</strong> and pull a vision-capable model (e.g. <code>ollama pull qwen2.5vl</code> or <code>ollama pull gemma3</code>).",
+                ollama_s2: "<strong>University / Institutional server:</strong> Use any self-hosted <strong>vLLM</strong>, <strong>LiteLLM</strong>, or campus OpenAI-compatible gateway (endpoint ending in <code>/v1</code>, with an optional institutional bearer token/API key).",
+                ollama_s3: "In Gradaly, open <strong>Settings (⚙️) → AI Provider → Local / OpenAI-Compatible (Ollama, vLLM...)</strong>, enter your server base URL (e.g. <code>http://localhost:11434</code> or your university URL), select your model, and click <strong>Test</strong>.",
+                ollama_quality_note: "<strong>Honest quality note (laptop vs. GPU server):</strong> Reliable grading on complex handwritten exams (math, diagrams, proofs) requires strong frontier multimodal models such as <strong>Gemini 3.8 Flash</strong>, <strong>Claude Sonnet 5.5</strong>, <strong>Mistral Large</strong>, or <strong>GLM 5.3</strong>. Small local models running on a standard laptop via Ollama are currently too limited for demanding exams — we recommend OpenAI-compatible servers primarily for <strong>university GPU clusters / dedicated on-premise servers</strong> hosting large models, or for lightweight offline tests.",
+                setup_kicker: "In Gradaly",
+                setup_title: "Plug In Your Key in 30 Seconds",
+                setup_step1_tag: "Step 1",
+                setup_step1_title: "Open Settings (⚙️)",
+                setup_step1_desc: "Click the Settings button in Gradaly's top bar and choose your preferred AI provider from the dropdown.",
+                setup_step2_tag: "Step 2",
+                setup_step2_title: "Paste Key & Test Connection",
+                setup_step2_desc: "Paste your API key, choose your model, and click Test. Your key is saved strictly locally on your computer.",
+                setup_step3_tag: "Step 3",
+                setup_step3_title: "Track Every Token Locally",
+                setup_step3_desc: "Open AI Usage & Costs (Coins icon in the top bar) anytime to inspect daily/monthly token usage, export CSV logs, and verify your exact provider spend.",
+                btn_view_pricing: "View Software Pricing"
+            },
+            fr: {
+                hero_pill: "Modèle BYOK (Votre propre clé IA) • 0 % de marge IA • Contrôle total",
+                hero_title: "Bring Your Own Key (BYOK) : comment ça marche et comment obtenir votre clé API",
+                hero_subtitle: "Gradaly lutte contre le modèle opaque des « crédits IA » utilisé par les plateformes de correction en ligne pour prendre une marge sur les tokens IA. Comme avec une carte essence, vous branchez librement votre propre fournisseur d'IA dans Gradaly, vous le payez directement à prix coûtant (0 % de marge) et vous gardez 100 % du contrôle.",
+                pillar1_title: "Comme une carte essence — 0 % de marge IA",
+                pillar1_desc: "Gradaly ne facture que le logiciel (0 € Gratuit / 29,99 € Pro par an). Pour la correction IA, vous payez directement Google, OpenAI, Anthropic ou OpenRouter au tarif officiel du token — par exemple ~5 à 7 $ pour corriger 400 examens de 6–7 pages en mode Batch Gemini, ou 0 € avec Ollama local.",
+                pillar2_title: "Zéro « crédits IA », zéro verrouillage",
+                pillar2_desc: "Dès qu'un modèle plus performant ou moins cher sort, vous pouvez en changer en 10 secondes — et même comparer deux modèles IA (ou correction manuelle vs IA) côte à côte dans l'onglet Archives & Comparaison de Gradaly Pro.",
+                pillar3_title: "Votre clé reste 100 % locale",
+                pillar3_desc: "Votre clé API est stockée localement sur votre ordinateur et envoyée uniquement au fournisseur d'IA que vous avez choisi. Les noms d'étudiants, le trombinoscope et l'appariement OCR ne quittent jamais votre machine.",
+                callout_api_vs_sub_title: "Bon à savoir : ",
+                callout_api_vs_sub_text: "Une clé API fonctionne au paiement à l'usage (au token) et est indépendante d'un abonnement grand public comme ChatGPT Plus ou Claude Pro. Vous n'avez pas besoin d'un abonnement à 20 €/mois : 5 $ de crédit API prépayé suffisent souvent pour corriger des centaines de copies ! Et l'IA reste 100 % optionnelle (vous pouvez corriger 100 % manuellement ou via Ollama local gratuit).",
+                billing_kicker: "Comprendre la facturation",
+                billing_title: "Comme l'électricité au kWh, l'IA se paie au million de tokens",
+                billing_intro: "Vous ne payez jamais d'abonnement fixe pour une capacité inutilisée. De la même manière que vous payez votre électricité au <strong>kilowattheure (kWh)</strong> réellement consommé, les fournisseurs d'IA vous facturent au <strong>million de tokens</strong> — l'unité de mesure des images et textes traités lors de la correction.",
+                billing_c1_title: "Tokens d'entrée et de sortie",
+                billing_c1_desc: "Les tokens d'entrée correspondent à l'image découpée de la réponse étudiante et à votre barème ; les tokens de sortie correspondent aux critères cochés, au justificatif et au feedback rédigé par l'IA.",
+                billing_c2_title: "Un tarif selon le modèle choisi",
+                billing_c2_desc: "Chaque modèle a son propre tarif au million de tokens ($/1M). Les modèles rapides et efficaces comme Gemini 3.8 Flash coûtent quelques centimes par classe (et -50 % en mode Batch), tandis que les modèles plus lourds coûtent davantage.",
+                billing_c3_title: "Votre compteur intégré dans Gradaly",
+                billing_c3_desc: "Le tableau de bord Consommation IA de Gradaly (icône pièces en haut) joue le rôle de compteur intelligent local : suivez vos tokens par jour/mois, personnalisez vos tarifs $/1M et exportez vos relevés en CSV.",
+                providers_kicker: "Guide pas à pas",
+                providers_title: "Comment créer votre clé API selon votre fournisseur",
+                providers_subtitle: "Créer une clé API prend environ 2 minutes. Choisissez librement le fournisseur adapté à votre budget, votre institution ou vos exigences de confidentialité :",
+                badge_recommended: "Recommandé",
+                badge_no_key: "Aucune clé requise",
+                btn_open_gemini: "Ouvrir Google AI Studio",
+                btn_open_openai: "Ouvrir OpenAI Platform",
+                btn_open_claude: "Ouvrir Anthropic Console",
+                btn_open_openrouter: "Ouvrir OpenRouter",
+                btn_open_ollama: "Télécharger Ollama",
+                gemini_tagline: "Meilleur rapport qualité/prix pour les maths manuscrites, schémas et copies multi-pages. Supporte le mode Batch asynchrone (-50 %).",
+                gemini_s1: "Rendez-vous sur <strong>Google AI Studio</strong> (<code>aistudio.google.com/apikey</code>) et connectez-vous avec votre compte Google.",
+                gemini_s2: "Cliquez sur <strong>Create API key</strong> (créez ou sélectionnez un projet Google Cloud si demandé) puis copiez la clé commençant par <code>AIza...</code>.",
+                gemini_s3: "<strong>Recommandé pour de vrais examens :</strong> cliquez sur <em>Set up billing</em> (facturation à l'usage) sur votre projet Google Cloud. Cela débloque des quotas élevés, le <strong>mode Batch à -50 %</strong>, et la garantie de confidentialité Google (vos données ne servent pas à entraîner les modèles).",
+                gemini_s4: "Dans Gradaly, ouvrez <strong>Paramètres (⚙️) → Fournisseur IA → Google Gemini</strong>, collez votre clé, choisissez un modèle (ex. <code>gemini-3.8-flash</code> ou <code>gemini-2.5-pro</code>) et cliquez sur <strong>Tester</strong>.",
+                gemini_tip: "<strong>Retour d'expérience concret :</strong> Corriger 400 examens universitaires de statistiques (6 à 7 pages manuscrites par copie) avec <strong>Gemini 3.8 Flash</strong> en mode Batch coûte environ <strong>5 à 7 $ au total</strong> — payés directement à Google, avec 0 % de marge.",
+                openai_tagline: "Modèles vision de référence (GPT-5, GPT-4o) avec mode Flex / Batch intégré (-50 % sur le coût).",
+                openai_s1: "Rendez-vous sur <strong>OpenAI Platform</strong> (<code>platform.openai.com</code>) et connectez-vous (compte développeur distinct de ChatGPT Plus).",
+                openai_s2: "Ouvrez <strong>Settings → Billing</strong>, ajoutez un petit crédit prépayé (ex. 5 $ ou 10 $) et configurez une <strong>limite mensuelle</strong> pour maîtriser votre budget.",
+                openai_s3: "Allez dans <strong>API Keys</strong>, cliquez sur <strong>Create new secret key</strong> et copiez la clé commençant par <code>sk-...</code> (elle n'est affichée qu'une seule fois).",
+                openai_s4: "Dans Gradaly, ouvrez <strong>Paramètres (⚙️) → Fournisseur IA → OpenAI</strong>, collez votre clé, sélectionnez votre modèle et cliquez sur <strong>Tester</strong>.",
+                claude_tagline: "Excellent raisonnement et commentaires rédactionnels très nuancés (ex. Claude Sonnet 5.5) pour les dissertations, démonstrations et questions ouvertes.",
+                claude_s1: "Rendez-vous sur <strong>Anthropic Console</strong> (<code>console.anthropic.com</code>) et connectez-vous ou créez un compte.",
+                claude_s2: "Ouvrez <strong>Billing</strong> pour ajouter un crédit prépayé (ex. 5–10 $) et définir si souhaité un plafond mensuel.",
+                claude_s3: "Allez dans <strong>API Keys</strong>, cliquez sur <strong>Create Key</strong> et copiez la clé commençant par <code>sk-ant-...</code>.",
+                claude_s4: "Dans Gradaly, ouvrez <strong>Paramètres (⚙️) → Fournisseur IA → Anthropic Claude</strong>, collez votre clé, choisissez un modèle Claude et cliquez sur <strong>Tester</strong>.",
+                openrouter_tagline: "Une seule clé API et une facturation unifiée pour accéder à plus de 300 modèles de pointe (Gemini 3.8 Flash, Claude Sonnet 5.5, Mistral Large, GLM 5.3, GPT-5) — idéal pour comparer plusieurs modèles.",
+                openrouter_s1: "Rendez-vous sur <strong>OpenRouter</strong> (<code>openrouter.ai</code>), créez un compte et ajoutez un petit solde prépayé dans <strong>Credits</strong>.",
+                openrouter_s2: "Ouvrez <strong>Keys</strong> (<code>openrouter.ai/keys</code>), cliquez sur <strong>Create Key</strong> (vous pouvez même fixer un plafond en dollars par clé !) et copiez la clé commençant par <code>sk-or-...</code>.",
+                openrouter_s3: "Dans Gradaly, ouvrez <strong>Paramètres (⚙️) → Fournisseur IA → OpenRouter</strong>, collez votre clé et choisissez n'importe quel modèle vision du catalogue.",
+                ollama_title: "Tout serveur compatible OpenAI (Ollama, LM Studio, vLLM, serveur universitaire...)",
+                ollama_tagline: "Connectez Gradaly à n'importe quel serveur IA local, auto-hébergé ou institutionnel compatible avec le standard API OpenAI — 100 % local/on-premise, 0 € de frais API cloud, aucune donnée ne sort de votre réseau.",
+                ollama_s1: "<strong>En local sur votre ordinateur :</strong> Installez <strong>Ollama</strong> (<code>ollama.com</code>), <strong>LM Studio</strong> ou <strong>llama.cpp</strong> et téléchargez un modèle vision (ex. <code>ollama pull qwen2.5vl</code> ou <code>ollama pull gemma3</code>).",
+                ollama_s2: "<strong>Serveur universitaire / institutionnel :</strong> Utilisez n'importe quelle passerelle <strong>vLLM</strong>, <strong>LiteLLM</strong> ou serveur interne compatible OpenAI (URL de base se terminant par <code>/v1</code>, avec clé/jeton optionnel de votre établissement).",
+                ollama_s3: "Dans Gradaly, ouvrez <strong>Paramètres (⚙️) → Fournisseur IA → Local / Compatible OpenAI (Ollama, vLLM...)</strong>, saisissez l'URL de votre serveur (ex. <code>http://localhost:11434</code> ou l'URL de votre université), choisissez votre modèle et cliquez sur <strong>Tester</strong>.",
+                ollama_quality_note: "<strong>Note importante sur la qualité (ordinateur portable vs serveur GPU) :</strong> Pour corriger avec une bonne qualité des examens manuscrits complexes (maths, schémas, démonstrations), il faut de très bons modèles multimodaux tels que <strong>Gemini 3.8 Flash</strong>, <strong>Claude Sonnet 5.5</strong>, <strong>Mistral Large</strong> ou <strong>GLM 5.3</strong>. Sur un ordinateur portable classique, les petits modèles locaux via Ollama restent aujourd'hui trop limités pour des examens exigeants : nous recommandons les serveurs compatibles OpenAI surtout pour les <strong>clusters GPU universitaires / serveurs dédiés</strong> hébergeant de grands modèles, ou pour des tests hors-ligne simples.",
+                setup_kicker: "Dans Gradaly",
+                setup_title: "Connectez votre clé en 30 secondes",
+                setup_step1_tag: "Étape 1",
+                setup_step1_title: "Ouvrez Paramètres (⚙️)",
+                setup_step1_desc: "Cliquez sur Paramètres dans la barre supérieure de Gradaly et choisissez votre fournisseur d'IA dans la liste.",
+                setup_step2_tag: "Étape 2",
+                setup_step2_title: "Collez votre clé & testez",
+                setup_step2_desc: "Collez votre clé API, choisissez le modèle souhaité et cliquez sur Tester. Votre clé est enregistrée uniquement en local sur votre machine.",
+                setup_step3_tag: "Étape 3",
+                setup_step3_title: "Suivez chaque token localement",
+                setup_step3_desc: "Ouvrez Consommation IA (icône pièces en haut) à tout moment pour visualiser vos graphiques journaliers/mensuels, exporter le journal CSV et vérifier votre coût exact.",
+                btn_view_pricing: "Voir les tarifs du logiciel"
+            }
+        };
+
+        document.addEventListener('alpine:init', () => {
+            if (typeof window !== 'undefined' && window.GRADALY_SITE_I18N) {
+                Object.assign(translations, window.GRADALY_SITE_I18N);
+            }
+            Alpine.data('byokPage', () => ({
+                lang: 'en',
+                langMenuOpen: false,
+                supportedLanguages: GRADALY_SUPPORTED_LANGUAGES,
+                t: {},
+                get b() {
+                    return this.lang === 'fr' ? BYOK_COPY.fr : BYOK_COPY.en;
+                },
+                get currentLangObj() {
+                    return this.supportedLanguages.find((l) => l.code === this.lang) || this.supportedLanguages[1];
+                },
+                init() {
+                    this.lang = resolveWebsiteLanguage();
+                    try {
+                        localStorage.setItem('gradaly_lang', this.lang);
+                    } catch (_) {}
+                    this.updateTranslations();
+                },
+                setLang(code) {
+                    if (!translations[code]) return;
+                    this.lang = code;
+                    this.langMenuOpen = false;
+                    try {
+                        localStorage.setItem('gradaly_lang', code);
+                    } catch (_) {}
+                    this.updateTranslations();
+                },
+                updateTranslations() {
+                    this.t = Object.assign({}, translations.en, translations[this.lang] || {});
+                    if (typeof document !== 'undefined' && document.documentElement) {
+                        document.documentElement.lang = this.lang;
+                    }
+                }
+            }));
+        });
+    </script>
+</body>
+</html>

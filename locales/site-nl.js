@@ -58,8 +58,8 @@ window.GRADALY_SITE_I18N.nl = {
     adv_privacy_text: "De naam van een student verlaat nooit uw computer. De CSV-studentenlijst, de hoofdingherkenning en het koppelen van kopieën gebeuren 100% lokaal en offline. Enkel uitgesneden, geanonimiseerde antwoordfragmenten worden door de AI geanalyseerd.",
     adv1_title: "Vloeiende Native Desktopervaring",
     adv1_text: "Razendsnel, lichtgewicht en responsief. Draait rechtstreeks op uw computer (macOS, Windows, Linux) met hoogwaardige pdf-weergave en zonder browservertraging.",
-    adv_cost_title: "100% Rechtstreeks & Keuze uit Meerdere Providers",
-    adv_cost_text: "Gebruik uw eigen API-sleutel (Google Gemini, OpenAI, Anthropic Claude, OpenRouter) of draai lokale modellen via Ollama zonder enige marge, volg uw tokens in het ingebouwde lokale AI-gebruikslogboek (dag-/maandgrafieken & aangepaste $/1M-tarieven) — en in de QR-Oefenmodus evalueren studenten hun werk op portal.gradaly.io zonder API-sleutel.",
+    adv_cost_title: "Uw eigen AI-aanbieder (BYOK) — 0% marge",
+    adv_cost_text: "BYOK (\"Bring Your Own Key\") werkt zoals een eigen tankkaart: Gradaly is de software en u kiest vrij uw eigen AI-aanbieder (Google Gemini, OpenAI, Claude, OpenRouter of gratis lokale Ollama). In tegenstelling tot dure cloud-beoordelingsplatforms neemt Gradaly 0% marge op uw AI-verbruik (~$5–$7 voor 400 examens).",
 
     // Exam Carousel slides (7 slides)
     carousel_slide1_badge: "Examenmodus • Stap 1: Canvas importeren",
@@ -244,9 +244,9 @@ window.GRADALY_SITE_I18N.nl = {
 
     // Pricing
     nav_pricing: "Tarieven",
-    pricing_tag: "Transparante Tarieven",
-    pricing_title: "Start Gratis, Upgrade naar Pro voor Webportalen & Volledige Exports",
-    pricing_subtitle: "Beoordeel uw examens en ontwerp uw pdf-oefenbladen met QR-codes volledig gratis. Upgrade naar Gradaly Pro om de publicatie van de QR-oefenwebsite voor studenten (gehost op portal.gradaly.io of als zelfstandig .zip-bestand), het Examen-inzageportaal, Teambeoordeling en volledige Excel-/PDF-cohortexports te ontgrendelen.",
+    pricing_tag: "Transparante BYOK-prijzen • 0% AI-marge",
+    pricing_title: "Betaal Alleen voor de Software — Nooit voor Dure AI-Abonnementen",
+    pricing_subtitle: "Andere cloud-beoordelingsplatforms verplichten u om \"AI-credits\" of dure abonnementen te kopen — een manier om marge te nemen op AI-tokens. Gradaly kiest bewust voor volledige transparantie en controle: zoals bij een eigen tankkaart (BYOK) kiest u vrij uw AI-aanbieder, betaalt u rechtstreeks tegen kostprijs (0% marge) en betaalt u enkel een kleine jaarlijkse licentie voor de Gradaly Pro-software.",
     plan_free_name: "Gradaly Community",
     plan_free_badge: "Altijd Gratis",
     plan_free_period: "/ gratis",
@@ -292,4 +292,17 @@ window.GRADALY_SITE_I18N.nl = {
     carousel_slide10_badge: "Examenmodus • Stap 8: Archieven & Vergelijking (Gradaly Pro)",
     carousel_slide10_title: "Archiveer, Herstel & Vergelijk Twee Beoordelingen Naast Elkaar (PRO)",
     carousel_slide10_desc: "Exclusief in Gradaly Pro: sla lichtgewicht momentopnamen op van uw beoordelingsschalen en correcties (zonder PDF's te dupliceren), herstel met automatische back-up en vergelijk mens vs. AI of twee modellen (Pearson r, Spearman ρ, Cohen's κ, spreidingsdiagram, verschilhistogram en zelfstandig HTML-rapport).",
+    hero_byok_pill: "Uw eigen AI-aanbieder (BYOK) · 0% AI-marge",
+    byok_box_title: "Waarom kost Gradaly Pro €29,99/jaar in plaats van €300+/jaar?",
+    byok_saas_title: "Cloud AI-Beoordelingsplatforms (\"AI-Credits\")",
+    byok_saas_1: "Dure maandelijkse abonnementen of verplichte \"AI-credits\"",
+    byok_saas_2: "Verborgen marge op AI-tokens & strikte kopie-/paginalimieten",
+    byok_saas_3: "Vastgeketend aan één black-box AI-model",
+    byok_saas_4: "Studentennamen en kopieën geüpload naar externe servers",
+    byok_gradaly_title: "Gradaly — Uw eigen AI-aanbieder (BYOK)",
+    byok_gradaly_1: "0 € Gratis of 29,99 € / jaar — u betaalt enkel voor de software",
+    byok_gradaly_2: "0% AI-marge: rechtstreekse kostprijs (~$5–$7 voor 400 examens, of $0 met Ollama)",
+    byok_gradaly_3: "Volledige modelvrijheid: Gemini, OpenAI, Claude, OpenRouter, Ollama — & vergelijk modellen",
+    byok_gradaly_4: "100% lokale studentenlijst, OCR & bestanden op uw computer",
+    byok_learn_more: "Hoe BYOK werkt & uw API-sleutel aanmaken",
 };

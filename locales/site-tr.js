@@ -58,8 +58,8 @@ window.GRADALY_SITE_I18N.tr = {
     adv_privacy_text: "Hiçbir öğrencinin adı bilgisayarınızdan dışarı çıkmaz. CSV öğrenci listesi, üst bilgi okuma ve sınav kâğıdı eşleştirme işlemleri %100 çevrimdışı ve yerel olarak çalışır. Yapay zekâ tarafından yalnızca kırpılmış, anonim yanıt kesitleri incelenir.",
     adv1_title: "Yerel Masaüstü Deneyimi",
     adv1_text: "Ultra hızlı, hafif ve akıcı. Yüksek performanslı PDF görüntüleme ve sıfır tarayıcı gecikmesiyle doğrudan bilgisayarınızda (macOS, Windows, Linux) çalışır.",
-    adv_cost_title: "%100 Doğrudan Erişim ve Çoklu Sağlayıcı Seçeneği",
-    adv_cost_text: "Sıfır komisyonla kendi API anahtarınızı (Google Gemini, OpenAI, Anthropic Claude, OpenRouter) veya Ollama ile yerel modelleri kullanın, günlük/aylık grafikler ve özel $/1M tarife ayarlarıyla yerel Yapay Zekâ Jeton & Maliyet günlüğünden tüm tüketimi izleyin; QR Alıştırma modunda öğrenciler portal.gradaly.io üzerinde API anahtarı olmadan çalışır.",
+    adv_cost_title: "Kendi YZ Sağlayıcınız (BYOK) — %0 Komisyon",
+    adv_cost_text: "BYOK (\"Kendi Anahtarını Getir\") kendi yakıt kartınız gibi çalışır: Gradaly yazılımdır, siz de kendi YZ sağlayıcınızı (Google Gemini, OpenAI, Claude, OpenRouter veya ücretsiz yerel Ollama) özgürce seçersiniz. Pahalı bulut değerlendirme platformlarının aksine Gradaly YZ kullanımınızdan %0 komisyon alır (400 sınav ~5–7 $).",
 
     // Exam Carousel slides (7 slides)
     carousel_slide1_badge: "Sınav Modu • Adım 1: Şablonu İçe Aktarma",
@@ -244,9 +244,9 @@ window.GRADALY_SITE_I18N.tr = {
 
     // Pricing
     nav_pricing: "Fiyatlandırma",
-    pricing_tag: "Şeffaf Fiyatlandırma",
-    pricing_title: "Ücretsiz Başlayın, Web Portalları ve Tam Dışa Aktarımlar İçin Pro'ya Geçin",
-    pricing_subtitle: "Sınavlarınızı ücretsiz değerlendirin ve QR Alıştırma PDF çalışma yapraklarınızı ücretsiz tasarlayın. QR Alıştırma Öğrenci Web Sitesinin yayımlanması (portal.gradaly.io üzerinde barındırılan veya bağımsız .zip), Sınav İnceleme Portalı, İş Birlikçi Ekip Paylaşımı ve tüm sınıf Excel/PDF dışa aktarımlarının kilidini açmak için Gradaly Pro'ya yükseltin.",
+    pricing_tag: "Şeffaf BYOK Fiyatlandırma • %0 YZ Komisyonu",
+    pricing_title: "Yalnızca Yazılım İçin Ödeyin — Pahalı YZ Aboneliklerine Değil",
+    pricing_subtitle: "Diğer bulut YZ değerlendirme platformları, YZ tokenları üzerinden kâr marjı almak için \"YZ kredisi\" veya pahalı abonelikler satar. Gradaly bu modele karşı şeffaflık ve tam kontrol sunar: kendi yakıt kartınız gibi (BYOK), YZ sağlayıcınızı özgürce seçer, maliyetine (%0 komisyon) öder ve yalnızca Gradaly Pro yazılımı için küçük bir yıllık lisans ödersiniz.",
     plan_free_name: "Gradaly Topluluk",
     plan_free_badge: "Sonsuza Dek Ücretsiz",
     plan_free_period: "/ ücretsiz",
@@ -292,4 +292,17 @@ window.GRADALY_SITE_I18N.tr = {
     carousel_slide10_badge: "Sınav Modu • Adım 8: Arşivler ve Karşılaştırma (Gradaly Pro)",
     carousel_slide10_title: "Değerlendirmeleri Arşivleyin, Geri Yükleyin ve Yan Yana Karşılaştırın (PRO)",
     carousel_slide10_desc: "Gradaly Pro'ya özel: PDF'leri çoğaltmadan ölçek ve değerlendirmelerinizin hafif anlık görüntülerini kaydedin, otomatik yedeklemeyle geri yükleyin ve insan vs YZ veya iki modeli karşılaştırın (Pearson r, Spearman ρ, Cohen's κ, dağılım grafiği, fark histogramı ve bağımsız HTML raporu).",
+    hero_byok_pill: "Kendi YZ Sağlayıcınız (BYOK) · %0 YZ Komisyonu",
+    byok_box_title: "Gradaly Pro neden yılda 300+ € yerine sadece 29,99 €/yıl?",
+    byok_saas_title: "\"YZ Kredisi\" Satan Bulut Değerlendirme Platformları",
+    byok_saas_1: "Pahalı aylık abonelikler veya zorunlu \"YZ kredisi\" paketleri",
+    byok_saas_2: "YZ tokenlarında gizli kâr marjı ve kısıtlayıcı kağıt/sayfa limitleri",
+    byok_saas_3: "Tek bir kapalı kutu YZ modeline bağımlılık",
+    byok_saas_4: "Öğrenci adları ve sınav kağıtları üçüncü taraf sunuculara yüklenir",
+    byok_gradaly_title: "Gradaly — Kendi YZ Sağlayıcınız (BYOK)",
+    byok_gradaly_1: "0 € Ücretsiz veya 29,99 € / yıl — yalnızca yazılım için ödeyin",
+    byok_gradaly_2: "%0 YZ komisyonu: doğrudan sağlayıcı maliyeti (400 sınav ~5–7 $ veya Ollama ile 0 $)",
+    byok_gradaly_3: "Tam model özgürlüğü: Gemini, OpenAI, Claude, OpenRouter, Ollama ve model karşılaştırma",
+    byok_gradaly_4: "Bilgisayarınızda %100 yerel öğrenci listesi, OCR ve dosyalar",
+    byok_learn_more: "BYOK nasıl çalışır ve API anahtarınızı nasıl alırsınız",
 };

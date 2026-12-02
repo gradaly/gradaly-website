@@ -58,8 +58,8 @@ window.GRADALY_SITE_I18N.zh = {
     adv_privacy_text: "学生姓名绝不离开您的本地电脑。CSV 学生名单、卷头识别与答卷匹配均在本地 100% 离线运行；发送给 AI 分析的仅是裁剪后的匿名作答区域截图。",
     adv1_title: "原生桌面级流畅体验",
     adv1_text: "轻量、高速、响应迅捷。直接运行于您的本地计算机（macOS、Windows、Linux），提供高性能 PDF 渲染，彻底告别网页端卡顿。",
-    adv_cost_title: "100% 直连多模型供应商且零差价",
-    adv_cost_text: "直接使用您自己的 API 密钥（Google Gemini、OpenAI、Anthropic Claude、OpenRouter）或通过 Ollama 本地运行模型，平台零加价，并在本地 AI 用量与费用账本中查看每日/每月图表及自定义 $/1M 单价；二维码自主练习模式下学生在 portal.gradaly.io 上无需密钥即可自评。",
+    adv_cost_title: "自选 AI 服务商 (BYOK) — 0% 加价",
+    adv_cost_text: "BYOK（自带密钥）就像买车后自由选择加油站：Gradaly 是软件本身，您可以自由接入自己的 AI 服务商（Google Gemini、OpenAI、Claude、OpenRouter 或免费本地 Ollama）。不同于昂贵的云端阅卷平台，Gradaly 对您的 AI 用量不收取任何差价（0% 加价，400 份试卷约 $5–$7）。",
 
     // Exam Carousel slides (7 slides)
     carousel_slide1_badge: "考试模式 • 第 1 步：导入试卷模板",
@@ -244,9 +244,9 @@ window.GRADALY_SITE_I18N.zh = {
 
     // Pricing
     nav_pricing: "版本与定价",
-    pricing_tag: "透明公开的定价",
-    pricing_title: "免费起步，升级 Pro 解锁在线门户与全班完整导出",
-    pricing_subtitle: "免费评阅全部答卷并设计带二维码的可打印练习 PDF 讲义。升级至 Gradaly Pro 即可解锁二维码自主练习学生网站的发布（托管于 portal.gradaly.io 或独立 .zip 包）、考试在线查卷门户、团队协作共享合并以及全班无限制 Excel/PDF 导出。",
+    pricing_tag: "透明 BYOK 定价 • 0% AI 加价",
+    pricing_title: "只为软件付费 — 拒绝昂贵的 AI 订阅溢价",
+    pricing_subtitle: "其他云端 AI 阅卷平台往往要求购买“AI 积分”或昂贵月费——本质是在 AI Token 上赚取隐性差价。Gradaly 坚决反对这种模式，把完全的控制权与透明度还给教师：就像自选加油站（BYOK），自由接入您的 AI 服务商，按原价直付（0% 加价），仅需极低年费即可使用 Gradaly Pro 软件。",
     plan_free_name: "Gradaly 社区版",
     plan_free_badge: "永久免费",
     plan_free_period: "/ 免费",
@@ -292,4 +292,17 @@ window.GRADALY_SITE_I18N.zh = {
     carousel_slide10_badge: "考试模式 • 第 8 步：归档与对比 (Gradaly Pro)",
     carousel_slide10_title: "归档、安全恢复并并排对比两次批改 (PRO)",
     carousel_slide10_desc: "Gradaly Pro 专属：无需复制 PDF 即可保存评分标准和批改快照，带自动备份安全恢复，并对比人工 vs AI 或两个模型（皮尔逊 r、斯皮尔曼 ρ、Cohen's κ、散点图、分差直方图与独立 HTML 报告）。",
+    hero_byok_pill: "自选 AI 服务商 (BYOK) · 0% AI 加价",
+    byok_box_title: "为什么 Gradaly Pro 仅需 29.99 €/年，而不是 300+ €/年？",
+    byok_saas_title: "“AI 积分”制云端阅卷平台",
+    byok_saas_1: "昂贵的月费订阅或强制购买“AI 积分包”",
+    byok_saas_2: "AI Token 隐性加价与严格的试卷/页数配额",
+    byok_saas_3: "被锁定在单一黑盒 AI 模型",
+    byok_saas_4: "学生姓名与试卷被上传至第三方服务器",
+    byok_gradaly_title: "Gradaly — 自选 AI 服务商 (BYOK)",
+    byok_gradaly_1: "0 € 免费或 29.99 € / 年 — 只为软件本身付费",
+    byok_gradaly_2: "0% AI 加价：按原价直付服务商（400 份试卷约 $5–$7，本地 Ollama 为 $0）",
+    byok_gradaly_3: "完全自由选择模型：Gemini、OpenAI、Claude、OpenRouter、Ollama 并支持模型对比",
+    byok_gradaly_4: "学生名单、OCR 与文件 100% 保留在您的本地电脑",
+    byok_learn_more: "了解 BYOK 模式并获取您的 API 密钥",
 };

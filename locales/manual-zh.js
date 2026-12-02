@@ -356,6 +356,7 @@ window.GRADALY_MANUAL_I18N.zh = {
             title: "配置 API 密钥与选择合适的 AI 大模型",
             subtitle: "若您仅使用 100% 人工评阅模式，可跳过本章。如需启用 AI 评分细则助手与 AI 预评阅，请在设置（⚙️）中配置您的 API 密钥。",
             paragraphs: [
+                    "<strong>什么是 BYOK（自带密钥）？</strong>Gradaly 就像买车后自选加油站：您只需为软件本身付费，自由接入自己的 AI 服务商（Google Gemini、OpenAI、Anthropic、OpenRouter 或任意兼容 OpenAI 的服务器），像按度电（kWh）计费一样按<strong>百万 Token</strong>原价直付，<strong>0% 加价且无“AI 积分”</strong>。请参阅我们的 <a href=\"byok.html?lang=zh\" class=\"text-indigo-600 underline font-semibold hover:text-indigo-800\">BYOK 与 API 密钥配置指南 →</a>。",
                 "<strong>评阅质量直接取决于您所选择的 AI 模型能力：</strong> 在我们对高校手写试卷（高等数学、大学物理、工程学、经济学、人文社科）的基准评测中，<strong><code>Gemini 3.8 Flash</code></strong>、<strong><code>GPT 5-4 mini</code></strong>、<strong><code>Claude-Sonnet-5.5</code></strong> 以及 <strong><code>Mistral-Large 4.0</code></strong> 均展现出<strong>极为出色的评阅准确度</strong>——欢迎结合您的学科特点测试对比不同模型！",
                 "<strong>官方直连 API 密钥 vs. OpenRouter 聚合网关：</strong> 您既可以直接在 <strong>Google Gemini</strong>、<strong>OpenAI</strong> 或 <strong>Anthropic</strong> 官方平台创建 API 密钥（优势在于可使用享 5 折优惠的异步 <strong>Batch / Flex 批处理模式</strong>），也可以选择 <strong>OpenRouter</strong>——其独特优势在于<strong>仅需一个统一账户和一把 API 密钥，即可无缝调用所有主流厂商的模型</strong>（Gemini、GPT、Claude、Mistral、DeepSeek、Qwen、Llama 等）。",
                 "<strong>0% 平台加价，拒绝捆绑高价“AI 积分包”：</strong> 不同于将教师绑定在单一黑盒模型并高价转售专属“AI 点数包”的商业云平台，Gradaly 对 AI 调用<strong>收取零差价（0% 加成）</strong>。您仅按模型厂商公开的原始 Token 价格按量付费——<strong>若您所在高校提供免费的校内大模型接口，或通过 Ollama 在本地运行开源视觉模型，Token 成本更是低至 0 元</strong>。",

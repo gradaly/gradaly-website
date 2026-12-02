@@ -58,8 +58,8 @@ window.GRADALY_SITE_I18N.ko = {
     adv_privacy_text: "학생의 이름과 개인정보는 컴퓨터 밖으로 절대 전송되지 않습니다. 수강생 명단(CSV), 인적사항 영역 판독 및 답안지 매칭은 100% 오프라인 로컬에서 실행되며, 익명화된 답안 영역 이미지만 AI 분석에 사용됩니다.",
     adv1_title: "쾌적한 네이티브 데스크톱 환경",
     adv1_text: "초고속 반응성과 가벼운 실행 환경을 자랑합니다. 브라우저 지연 없이 컴퓨터(macOS, Windows, Linux)에서 직접 고성능 PDF 렌더링을 수행합니다.",
-    adv_cost_title: "수수료 0% 직접 연결 및 다중 AI 지원",
-    adv_cost_text: "추가 마진 없이 본인의 API 키(Google Gemini, OpenAI, Anthropic Claude, OpenRouter) 또는 Ollama 로컬 모델을 사용하고, 내장된 로컬 AI 토큰·비용 장부(일별/월별 차트 및 $/1M 단가 설정)로 사용량을 투명하게 관리하세요. QR 연습 모드에서는 학생도 키 없이 자가평가가 가능합니다.",
+    adv_cost_title: "직접 선택한 AI 제공사 (BYOK) — 마진 0%",
+    adv_cost_text: "BYOK(Bring Your Own Key)는 자동차를 사고 원하는 주유소를 직접 고르는 것과 같습니다. Gradaly는 소프트웨어이며, AI 제공사(Google Gemini, OpenAI, Claude, OpenRouter 또는 무료 로컬 Ollama)는 직접 선택하고 Gradaly는 AI 사용료에 마진을 전혀 붙이지 않습니다(0%, 400부 약 $5–$7).",
 
     // Exam Carousel slides (7 slides)
     carousel_slide1_badge: "시험 모드 • 1단계: 캔버스 불러오기",
@@ -244,9 +244,9 @@ window.GRADALY_SITE_I18N.ko = {
 
     // Pricing
     nav_pricing: "요금 안내",
-    pricing_tag: "투명한 요금 정책",
-    pricing_title: "무료로 시작하고, 웹 포털 게시 및 전체 내보내기가 필요할 때 Pro로 업그레이드하세요",
-    pricing_subtitle: "시험 채점과 QR 연습용 PDF 문제지 디자인은 무료로 제공됩니다. Gradaly Pro로 업그레이드하면 QR 연습 학생용 웹사이트 게시(portal.gradaly.io 호스팅 또는 독립 실행형 .zip), 시험 답안 열람 포털, 채점진 협업 공유 및 전체 수강생 Excel/PDF 내보내기를 모두 이용할 수 있습니다.",
+    pricing_tag: "투명한 BYOK 요금제 • AI 마진 0%",
+    pricing_title: "소프트웨어 비용만 지불하세요 — 비싼 AI 구독은 이제 그만",
+    pricing_subtitle: "다른 클라우드 AI 채점 플랫폼은 \"AI 크레딧\" 구매나 비싼 월 구독을 통해 AI 토큰에 마진을 붙입니다. Gradaly는 이 모델에 맞서 교사에게 완전한 투명성과 통제권을 돌려줍니다(BYOK): 원하는 AI 제공사를 직접 선택해 원가 그대로 지불(마진 0%)하고, Gradaly Pro 소프트웨어만 소액의 연간 라이선스로 이용하세요.",
     plan_free_name: "Gradaly 커뮤니티",
     plan_free_badge: "평생 무료",
     plan_free_period: "/ 무료",
@@ -292,4 +292,17 @@ window.GRADALY_SITE_I18N.ko = {
     carousel_slide10_badge: "시험 모드 • 8단계: 아카이브 및 비교 (Gradaly Pro)",
     carousel_slide10_title: "채점 아카이브, 안전한 복원 및 나란히 비교 (PRO)",
     carousel_slide10_desc: "Gradaly Pro 전용: PDF를 복제하지 않고 채점 기준과 결과 스냅샷을 저장하고 자동 백업으로 복원하며, 교사 vs AI 또는 두 모델을 통계 비교하세요(피어슨 r, 스피어만 ρ, Cohen's κ, 산점도, 차이 히스토그램, 독립형 HTML 보고서).",
+    hero_byok_pill: "직접 선택한 AI 제공사 (BYOK) · AI 마진 0%",
+    byok_box_title: "왜 Gradaly Pro는 연 300+ €가 아니라 29.99 €/년일까요?",
+    byok_saas_title: "\"AI 크레딧\" 방식 클라우드 채점 플랫폼",
+    byok_saas_1: "비싼 월간 구독 또는 필수 \"AI 크레딧\" 패키지 구매",
+    byok_saas_2: "AI 토큰에 숨겨진 마진 및 까다로운 답안지/페이지 제한",
+    byok_saas_3: "단일 블랙박스 AI 모델에 종속",
+    byok_saas_4: "학생 이름과 답안지가 외부 서버에 업로드됨",
+    byok_gradaly_title: "Gradaly — 직접 선택한 AI 제공사 (BYOK)",
+    byok_gradaly_1: "0 € 무료 또는 29.99 € / 년 — 소프트웨어 비용만 지불",
+    byok_gradaly_2: "AI 마진 0%: 제공사 원가 직불 (400부 약 $5–$7, Ollama 사용 시 $0)",
+    byok_gradaly_3: "완전한 모델 자유: Gemini, OpenAI, Claude, OpenRouter, Ollama 및 모델 비교",
+    byok_gradaly_4: "학생 명단, OCR 및 파일은 100% 로컬 PC에 안전하게 보관",
+    byok_learn_more: "BYOK 작동 방식 및 API 키 발급 안내",
 };

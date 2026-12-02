@@ -58,8 +58,8 @@ window.GRADALY_SITE_I18N.de = {
     adv_privacy_text: "Der Name von Studierenden verlässt niemals Ihren Computer. Die CSV-Teilnehmerliste, die Kopfbereichserkennung und die Zuordnung der Prüfungsbögen laufen zu 100 % lokal und offline. Lediglich zugeschnittene, anonymisierte Antwortausschnitte werden von der KI analysiert.",
     adv1_title: "Native Desktop-Anwendung",
     adv1_text: "Ultraschnell, ressourcenschonend und reaktionsschnell. Läuft direkt auf Ihrem Rechner (macOS, Windows, Linux) mit hochperformanter PDF-Darstellung und ohne Browser-Verzögerungen.",
-    adv_cost_title: "100 % Direkt & Freie Anbieterwahl",
-    adv_cost_text: "Nutzen Sie Ihren eigenen API-Schlüssel (Google Gemini, OpenAI, Anthropic Claude, OpenRouter) oder lokale Modelle über Ollama ohne jeglichen Aufschlag, verfolgen Sie Ihren Tokenverbrauch im lokalen KI-Nutzungsprotokoll (Tages-/Monatsdiagramme & eigene $/1M-Tarife) — und im QR-Übungsmodus arbeiten Studierende auf portal.gradaly.io ganz ohne API-Schlüssel.",
+    adv_cost_title: "Ihr eigener KI-Anbieter (BYOK) — 0 % Aufschlag",
+    adv_cost_text: "BYOK (\"Bring Your Own Key\") funktioniert wie eine eigene Tankkarte: Gradaly ist die Software, und Sie wählen frei Ihren eigenen KI-Anbieter (Google Gemini, OpenAI, Claude, OpenRouter oder kostenloses lokales Ollama). Anders als teure Cloud-Korrekturplattformen erhebt Gradaly 0 % Aufschlag auf Ihren KI-Verbrauch (~5–7 $ für 400 Klausuren).",
 
     // Exam Carousel slides (7 slides)
     carousel_slide1_badge: "Prüfungsmodus • Schritt 1: Vorlage importieren",
@@ -244,9 +244,9 @@ window.GRADALY_SITE_I18N.de = {
 
     // Pricing
     nav_pricing: "Preise",
-    pricing_tag: "Transparente Preise",
-    pricing_title: "Kostenlos starten, Upgrade auf Pro für Webportale & vollständige Exporte",
-    pricing_subtitle: "Bewerten Sie Ihre Klausuren und gestalten Sie Ihre druckbaren QR-Übungsblätter kostenlos. Wechseln Sie zu Gradaly Pro, um die Veröffentlichung der QR-Übungswebsite für Studierende (auf portal.gradaly.io oder als eigenständiges .zip), das Klausureinsichtsportal, die kollaborative Team-Korrektur sowie vollständige Excel-/PDF-Exporte für die gesamte Kohorte freizuschalten.",
+    pricing_tag: "Transparente BYOK-Preise • 0 % KI-Aufschlag",
+    pricing_title: "Zahlen Sie nur für die Software — Nie für überteuerte KI-Abos",
+    pricing_subtitle: "Andere Cloud-Korrekturplattformen verkaufen \"KI-Credits\" oder teure Monatsabos — eine verdeckte Marge auf KI-Tokens. Gradaly stellt sich bewusst gegen dieses Modell: volle Transparenz und Kontrolle. Wie bei einer eigenen Tankkarte (BYOK) wählen Sie Ihren KI-Anbieter frei, zahlen direkt zum Selbstkostenpreis (0 % Aufschlag) und zahlen nur eine kleine Jahreslizenz für die Gradaly Pro-Software.",
     plan_free_name: "Gradaly Community",
     plan_free_badge: "Dauerhaft kostenlos",
     plan_free_period: "/ kostenlos",
@@ -292,4 +292,17 @@ window.GRADALY_SITE_I18N.de = {
     carousel_slide10_badge: "Prüfungsmodus • Schritt 8: Archive & Vergleich (Gradaly Pro)",
     carousel_slide10_title: "Bewertungen Archivieren, Wiederherstellen & Direkt Vergleichen (PRO)",
     carousel_slide10_desc: "Exklusiv in Gradaly Pro: Speichern Sie schlanke Schnappschüsse Ihrer Schemata und Bewertungen (ohne PDFs zu duplizieren), stellen Sie sie mit automatischer Sicherung wieder her und vergleichen Sie Mensch vs. KI oder zwei Modelle (Pearson r, Spearman ρ, Cohens κ, Streudiagramm, Differenzhistogramm und HTML-Bericht).",
+    hero_byok_pill: "Ihr eigener KI-Anbieter (BYOK) · 0 % KI-Aufschlag",
+    byok_box_title: "Warum kostet Gradaly Pro 29,99 €/Jahr statt 300+ €/Jahr?",
+    byok_saas_title: "Cloud-KI-Korrekturplattformen (\"KI-Credits\")",
+    byok_saas_1: "Teure Monatsabos oder verpflichtende \"KI-Credit\"-Pakete",
+    byok_saas_2: "Versteckte Marge auf KI-Tokens & enge Klausur-/Seitenlimits",
+    byok_saas_3: "An ein einziges Black-Box-KI-Modell gebunden",
+    byok_saas_4: "Studierendennamen & Klausuren auf fremden Servern",
+    byok_gradaly_title: "Gradaly — Ihr eigener KI-Anbieter (BYOK)",
+    byok_gradaly_1: "0 € Kostenlos oder 29,99 € / Jahr — nur für die Software",
+    byok_gradaly_2: "0 % KI-Aufschlag: direkt zum Anbieterpreis (~5–7 $ für 400 Klausuren, oder 0 $ mit Ollama)",
+    byok_gradaly_3: "Volle Modellfreiheit: Gemini, OpenAI, Claude, OpenRouter, Ollama — & direkter Modellvergleich",
+    byok_gradaly_4: "100 % lokale Studierendenliste, OCR & Dateien auf Ihrem Rechner",
+    byok_learn_more: "Wie BYOK funktioniert & API-Schlüssel erstellen",
 };
