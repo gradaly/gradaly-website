@@ -1,19 +1,19 @@
 [
   {
-    "version": "6.0.0",
-    "tag": "v6.0.0",
-    "title": "Gradaly v6.0.0",
-    "published_at": "2026-11-30T20:40:35Z",
-    "notes": "### What's New in Gradaly v6.0.0\n- **Grading Archives & Pairwise Comparison (Gradaly Pro)**: Save lightweight, named snapshots of your questions, rubrics, and gradings without duplicating PDFs, restore any archive safely (with optional automatic backup and defensive handling of added/removed copies), and compare one or more AI models against each other or benchmark a manual teacher grading against an AI grading with Pearson r, Spearman ρ, MAE, RMSE, bias, Cohen's κ per criterion, interactive scatter/difference plots, and standalone HTML report export (with Anonymous Mode).\n- **Share & Import Grading Archives**: Optionally include grading archives (`snapshots/`) in `.gradaly` local exports and encrypted Cloud shares, with non-destructive collision-safe merging on import.\n- **Graded Question Protection Warnings**: Added an in-place warning banner and explicit confirmation dialogs in the Questions & Rubric editor before deleting questions, deleting criteria, or overwriting a rubric that already has graded copies.\n- **Complete 10-Language Localization**: Updated all 10 UI languages (`fr`, `en`, `nl`, `de`, `es`, `it`, `tr`, `zh`, `ja`, `ko`) with 100% coverage for the new Archives & Comparison view and recent UI improvements.",
+    "version": "6.0.1",
+    "tag": "v6.0.1",
+    "title": "Gradaly v6.0.1",
+    "published_at": "2026-12-02T11:14:38Z",
+    "notes": "### What's New in Gradaly v6.0.1\n- **Linux GPU Acceleration & Wayland Performance (AMD / Intel Mesa)**: Re-enabled WebKitGTK hardware GPU compositing and native Wayland support on modern Linux desktops (such as CachyOS, Arch, Fedora, and Ubuntu on AMD Radeon / Strix Halo and Intel GPUs), keeping automatic DMA-BUF fallback only for proprietary NVIDIA drivers.\n- **Fixed Blank PDF Pages Under Linux GPU Compositing**: Switched Linux WebKitGTK PDF page display to offscreen-rendered `<img>` Blob URLs so student copies never turn blank when switching between the Copies and Grading tabs while preserving smooth GPU-accelerated scrolling and UI responsiveness.",
     "downloads": {
       "total": 0,
       "macos": 0,
       "windows": 0,
       "linux": 0,
-      "updated_at": "2026-11-30T21:02:52.061Z",
+      "updated_at": "2026-12-02T11:37:46.295Z",
       "assets": {
-        "Gradaly-6.0.0-1.aarch64.rpm": 0,
-        "Gradaly-6.0.0-1.x86_64.rpm": 0,
+        "Gradaly-6.0.1-1.aarch64.rpm": 0,
+        "Gradaly-6.0.1-1.x86_64.rpm": 0,
         "gradaly-aarch64.rpm": 0,
         "gradaly-amd64.deb": 0,
         "gradaly-arm64.deb": 0,
@@ -22,12 +22,44 @@
         "Gradaly-macOS.dmg": 0,
         "Gradaly-Windows-Setup.exe": 0,
         "gradaly-x86_64.rpm": 0,
-        "Gradaly_6.0.0_aarch64.AppImage": 0,
-        "Gradaly_6.0.0_amd64.AppImage": 0,
-        "Gradaly_6.0.0_amd64.deb": 0,
-        "Gradaly_6.0.0_arm64.deb": 0,
-        "Gradaly_6.0.0_universal.dmg": 0,
-        "Gradaly_6.0.0_x64-setup.exe": 0
+        "Gradaly_6.0.1_aarch64.AppImage": 0,
+        "Gradaly_6.0.1_amd64.AppImage": 0,
+        "Gradaly_6.0.1_amd64.deb": 0,
+        "Gradaly_6.0.1_arm64.deb": 0,
+        "Gradaly_6.0.1_universal.dmg": 0,
+        "Gradaly_6.0.1_x64-setup.exe": 0
+      }
+    }
+  },
+  {
+    "version": "6.0.0",
+    "tag": "v6.0.0",
+    "title": "Gradaly v6.0.0",
+    "published_at": "2026-11-30T20:40:35Z",
+    "notes": "### What's New in Gradaly v6.0.0\n- **Grading Archives & Pairwise Comparison (Gradaly Pro)**: Save lightweight, named snapshots of your questions, rubrics, and gradings without duplicating PDFs, restore any archive safely (with optional automatic backup and defensive handling of added/removed copies), and compare one or more AI models against each other or benchmark a manual teacher grading against an AI grading with Pearson r, Spearman ρ, MAE, RMSE, bias, Cohen's κ per criterion, interactive scatter/difference plots, and standalone HTML report export (with Anonymous Mode).\n- **Share & Import Grading Archives**: Optionally include grading archives (`snapshots/`) in `.gradaly` local exports and encrypted Cloud shares, with non-destructive collision-safe merging on import.\n- **Graded Question Protection Warnings**: Added an in-place warning banner and explicit confirmation dialogs in the Questions & Rubric editor before deleting questions, deleting criteria, or overwriting a rubric that already has graded copies.\n- **Complete 10-Language Localization**: Updated all 10 UI languages (`fr`, `en`, `nl`, `de`, `es`, `it`, `tr`, `zh`, `ja`, `ko`) with 100% coverage for the new Archives & Comparison view and recent UI improvements.",
+    "downloads": {
+      "total": 17,
+      "macos": 3,
+      "windows": 1,
+      "linux": 13,
+      "updated_at": "2026-12-02T11:37:46.296Z",
+      "assets": {
+        "Gradaly-6.0.0-1.aarch64.rpm": 2,
+        "Gradaly-6.0.0-1.x86_64.rpm": 1,
+        "gradaly-aarch64.rpm": 0,
+        "gradaly-amd64.deb": 0,
+        "gradaly-arm64.deb": 0,
+        "Gradaly-Linux-arm64.AppImage": 0,
+        "Gradaly-Linux.AppImage": 0,
+        "Gradaly-macOS.dmg": 0,
+        "Gradaly-Windows-Setup.exe": 0,
+        "gradaly-x86_64.rpm": 0,
+        "Gradaly_6.0.0_aarch64.AppImage": 2,
+        "Gradaly_6.0.0_amd64.AppImage": 3,
+        "Gradaly_6.0.0_amd64.deb": 3,
+        "Gradaly_6.0.0_arm64.deb": 2,
+        "Gradaly_6.0.0_universal.dmg": 3,
+        "Gradaly_6.0.0_x64-setup.exe": 1
       }
     }
   },

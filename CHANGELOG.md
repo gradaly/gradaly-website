@@ -700,6 +700,12 @@ Release v1.0.0 (Tauri 2.0 native macOS build)
 
 ---
 
+## [v6.0.1] - 2026-12-02
+
+### What's New in Gradaly v6.0.1
+- **Linux GPU Acceleration & Wayland Performance (AMD / Intel Mesa)**: Re-enabled WebKitGTK hardware GPU compositing and native Wayland support on modern Linux desktops (such as CachyOS, Arch, Fedora, and Ubuntu on AMD Radeon / Strix Halo and Intel GPUs), keeping automatic DMA-BUF fallback only for proprietary NVIDIA drivers.
+- **Fixed Blank PDF Pages Under Linux GPU Compositing**: Switched Linux WebKitGTK PDF page display to offscreen-rendered `<img>` Blob URLs so student copies never turn blank when switching between the Copies and Grading tabs while preserving smooth GPU-accelerated scrolling and UI responsiveness.
+
 ## [v6.0.0] - 2026-11-30
 
 ### What's New in Gradaly v6.0.0
