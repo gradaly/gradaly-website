@@ -499,6 +499,10 @@ window.GRADALY_MANUAL_I18N.zh = {
                     a: "<p>当您将考试发布至<strong>学生在线查卷门户</strong>或生成<strong>团队协作加密云链接</strong>时，<strong>每一个文件在离开您的电脑之前，都会先在本机使用 <code>AES-256-GCM</code> 算法完成本地加密</strong>。上传至我们位于欧盟境内的云存储服务器（设有自动到期销毁机制）的仅仅是完全无法解读的加密二进制数据块（<code>.enc</code>）。</p><p>解密所需的唯一私钥（<code>#k=...</code>）仅嵌在网址 <code>#</code> 号之后的 URL 片段（Fragment）中。根据万维网标准规范（RFC 3986），浏览器在发起请求时<strong>绝不会将 <code>#</code> 号之后的片段传输给服务器</strong>。因此，<strong>即便是 Gradaly 的开发者也永远无法读取您在云端存储的任何答卷内容；即便云存储平台遭遇极端外部攻击，攻击者也无法窥见分毫信息</strong>——因为云端存储的一切皆为密文，唯有您本人（以及收到您分发的专属链接的师生）掌握解密密钥。</p>"
                 },
                 {
+                    q: "Gradaly 的加密是否能够抵御量子计算机以及“先窃取、后解密（Harvest Now, Decrypt Later）”攻击？",
+                    a: "<p><strong>是的。</strong>敏感的考试答卷和共享项目不仅能抵御当前威胁，也能抵御未来量子计算机的攻击——包括<strong>“先窃取、后解密（Harvest Now, Decrypt Later）”</strong>攻击（攻击者今天截获加密数据，企图多年后利用量子计算机解密）：</p><ul><li><strong>抗量子对称加密（<code>AES-256-GCM</code>）：</strong>每份学生答卷和共享压缩包在上传前都在您的电脑本地使用全新的 256 位随机对称密钥加密，<strong>内容本身不依赖 RSA 或 ECC</strong>。Shor 算法无法破解对称加密，而在 Grover 算法下，<code>AES-256</code> 仍保持 <strong>128 位后量子安全强度</strong>（2<sup>128</sup> 次运算），符合 NIST 与 CNSA 2.0 后量子安全标准。</li><li><strong>真正的零知识（Zero-Knowledge）密钥机制：</strong>256 位密钥仅保存在 URL 片段（<code>#k=...</code>）中，浏览器绝不会将其发送给服务器。即使密文或网络流量今天被截获，没有密钥也无法解密。</li><li><strong>自动过期与现代 TLS 1.3：</strong>托管在欧盟（OVH）的加密数据会在查阅期结束后自动清除，HTTPS 传输采用现代 TLS 1.3（现代浏览器支持 <code>X25519MLKEM768</code> 等混合后量子密钥交换）。</li></ul>"
+                },
+                {
                     q: "为什么 Gradaly 选择做成原生桌面应用而非纯网页工具？Gradaly 的长期愿景是什么？",
                     a: "<p>我们之所以坚持采用跨平台原生桌面架构（macOS、Windows、Linux），源于两个根本原因：</p><p>1) <strong>即刻掌控的数据主权：</strong> 您无需仅仅为了切分试卷或匹配学号，就被迫将未加密的学生实名名单和全班原始答卷上传到第三方商业 SaaS 数据库。</p><p>2) <strong>面向未来的长期愿景（100% 自主的本地端侧大模型）：</strong> 终端 AI 算力硬件与开源权重（Open-Weights）多模态大模型正在飞速演进。<strong>Gradaly 的愿景是：在未来几年内，具备卓越手写数学与逻辑分析能力的视觉语言模型将直接运行在教师个人的笔记本电脑上</strong>（或院系本地机房服务器中）。正因为 Gradaly 是原生支持本地推理接口（Ollama / vLLM / 校内算力）的桌面软件，教育工作者将实现 <strong>100% 技术自主</strong>——完全离线评阅试卷，零云端依赖、零 Token 成本。</p>"
                 },
