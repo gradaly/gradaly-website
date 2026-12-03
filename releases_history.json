@@ -1,19 +1,18 @@
 [
   {
-    "version": "6.0.1",
-    "tag": "v6.0.1",
-    "title": "Gradaly v6.0.1",
-    "published_at": "2026-12-02T11:14:38Z",
-    "notes": "### What's New in Gradaly v6.0.1\n- **Linux GPU Acceleration & Wayland Performance (AMD / Intel Mesa)**: Re-enabled WebKitGTK hardware GPU compositing and native Wayland support on modern Linux desktops (such as CachyOS, Arch, Fedora, and Ubuntu on AMD Radeon / Strix Halo and Intel GPUs), keeping automatic DMA-BUF fallback only for proprietary NVIDIA drivers.\n- **Fixed Blank PDF Pages Under Linux GPU Compositing**: Switched Linux WebKitGTK PDF page display to offscreen-rendered `<img>` Blob URLs so student copies never turn blank when switching between the Copies and Grading tabs while preserving smooth GPU-accelerated scrolling and UI responsiveness.",
+    "version": "6.0.3",
+    "tag": "v6.0.3",
+    "date": "2026-12-03",
+    "notes": "### Improvements & Fixes\n- **Linux PDF Rendering Fix (WebKitGTK 2.46+ / AMD & Mesa)**: Enabled `WEBKIT_SKIA_ENABLE_CPU_RENDERING=1` by default on Linux to prevent blank white scanned PDF pages in Copies and Grading on modern WebKitGTK (Arch, CachyOS, Fedora 41+, Ubuntu 24.10+) while keeping full DMA-BUF GPU compositing speed for the UI.\n- **Dedicated Grading Archives Modal & Full-Width Comparison Tab (Pro)**:\n  - Managing grading archives (create, rename, restore with automatic safety backup, delete) now lives in a dedicated modal accessible from any tab via the Archive button in the project header bar.\n  - The **Comparison** tab now uses 100% of the screen width for pairwise statistics, scatter plots, and discrepancy tables, with a one-click \"Manage archives\" shortcut and direct \"Compare\" action from each archive.\n- **Smarter CSV Student Import**:\n  - **Headerless CSV support**: Automatically detects CSV files without a header row, preserves the first row as a student entry, numbers columns with sample values in dropdowns, and infers columns from content (with a manual toggle).\n  - **Combined Full-Name column**: Automatically detects or lets you enable single-column \"Full Name\" mode with live preview and smart splitting (`Auto` for comma/`UPPERCASE` surnames, `Last First`, `First Last`, or `Do not split`).\n  - **Privacy-first extra columns (opt-in)**: Unmapped CSV columns are ignored by default (keeping student rosters clean and GDPR-friendly), with a one-click option to keep extra columns for Excel export without duplicating mapped fields.",
     "downloads": {
       "total": 0,
       "macos": 0,
       "windows": 0,
       "linux": 0,
-      "updated_at": "2026-12-02T11:37:46.295Z",
+      "updated_at": "2026-12-03T06:09:13.028Z",
       "assets": {
-        "Gradaly-6.0.1-1.aarch64.rpm": 0,
-        "Gradaly-6.0.1-1.x86_64.rpm": 0,
+        "Gradaly-6.0.3-1.aarch64.rpm": 0,
+        "Gradaly-6.0.3-1.x86_64.rpm": 0,
         "gradaly-aarch64.rpm": 0,
         "gradaly-amd64.deb": 0,
         "gradaly-arm64.deb": 0,
@@ -22,12 +21,44 @@
         "Gradaly-macOS.dmg": 0,
         "Gradaly-Windows-Setup.exe": 0,
         "gradaly-x86_64.rpm": 0,
-        "Gradaly_6.0.1_aarch64.AppImage": 0,
-        "Gradaly_6.0.1_amd64.AppImage": 0,
-        "Gradaly_6.0.1_amd64.deb": 0,
-        "Gradaly_6.0.1_arm64.deb": 0,
-        "Gradaly_6.0.1_universal.dmg": 0,
-        "Gradaly_6.0.1_x64-setup.exe": 0
+        "Gradaly_6.0.3_aarch64.AppImage": 0,
+        "Gradaly_6.0.3_amd64.AppImage": 0,
+        "Gradaly_6.0.3_amd64.deb": 0,
+        "Gradaly_6.0.3_arm64.deb": 0,
+        "Gradaly_6.0.3_universal.dmg": 0,
+        "Gradaly_6.0.3_x64-setup.exe": 0
+      }
+    }
+  },
+  {
+    "version": "6.0.1",
+    "tag": "v6.0.1",
+    "title": "Gradaly v6.0.1",
+    "published_at": "2026-12-02T11:14:38Z",
+    "notes": "### What's New in Gradaly v6.0.1\n- **Linux GPU Acceleration & Wayland Performance (AMD / Intel Mesa)**: Re-enabled WebKitGTK hardware GPU compositing and native Wayland support on modern Linux desktops (such as CachyOS, Arch, Fedora, and Ubuntu on AMD Radeon / Strix Halo and Intel GPUs), keeping automatic DMA-BUF fallback only for proprietary NVIDIA drivers.\n- **Fixed Blank PDF Pages Under Linux GPU Compositing**: Switched Linux WebKitGTK PDF page display to offscreen-rendered `<img>` Blob URLs so student copies never turn blank when switching between the Copies and Grading tabs while preserving smooth GPU-accelerated scrolling and UI responsiveness.",
+    "downloads": {
+      "total": 29,
+      "macos": 3,
+      "windows": 4,
+      "linux": 22,
+      "updated_at": "2026-12-03T06:08:52.214Z",
+      "assets": {
+        "Gradaly_6.0.1_aarch64.AppImage": 3,
+        "Gradaly-6.0.1-1.aarch64.rpm": 3,
+        "Gradaly-Linux-arm64.AppImage": 1,
+        "gradaly-aarch64.rpm": 0,
+        "Gradaly_6.0.1_arm64.deb": 3,
+        "gradaly-arm64.deb": 0,
+        "Gradaly_6.0.1_amd64.AppImage": 3,
+        "gradaly-amd64.deb": 1,
+        "Gradaly_6.0.1_amd64.deb": 3,
+        "Gradaly-Linux.AppImage": 1,
+        "Gradaly-6.0.1-1.x86_64.rpm": 4,
+        "gradaly-x86_64.rpm": 0,
+        "Gradaly-macOS.dmg": 1,
+        "Gradaly_6.0.1_universal.dmg": 2,
+        "Gradaly_6.0.1_x64-setup.exe": 4,
+        "Gradaly-Windows-Setup.exe": 0
       }
     }
   },
