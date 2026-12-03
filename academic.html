@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5EW5CBP0QL"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-5EW5CBP0QL');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradaly Pro — Academic &amp; Institutional Access</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4F46E5',
+                        secondary: '#10B981',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        [x-cloak] { display: none !important; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex flex-col justify-between" x-data="academicApp()" x-init="init()">
+
+    <!-- Navbar -->
+    <nav class="w-full bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center text-white font-bold text-xl shadow-xs">G</div>
+                    <span class="font-bold text-xl tracking-tight text-slate-900">Gradaly<span class="text-indigo-600">.io</span></span>
+                </a>
+                <div class="flex items-center space-x-4">
+                    <button @click="toggleLang()" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 transition text-xs font-semibold border border-slate-300 flex items-center gap-1.5 cursor-pointer">
+                        <span x-text="lang === 'en' ? '🇫🇷 Français' : '🇬🇧 English'"></span>
+                    </button>
+                    <a href="index.html" class="text-xs font-semibold text-slate-600 hover:text-indigo-600 transition flex items-center gap-1">
+                        <i class="fas fa-arrow-left"></i>
+                        <span x-text="lang === 'en' ? 'Back to site' : 'Retour au site'"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-3xl w-full mx-auto px-4 py-12 sm:py-16 flex flex-col justify-center">
+        <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
+            <!-- Header Banner -->
+            <div class="bg-gradient-to-r from-blue-900 via-indigo-900 to-slate-900 p-8 sm:p-10 text-white relative overflow-hidden">
+                <div class="absolute -right-8 -bottom-10 opacity-10 text-white text-8xl sm:text-9xl font-serif select-none pointer-events-none uppercase" x-text="orgBadgeText"></div>
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-white/10 text-blue-200 border border-white/20 mb-4 backdrop-blur-xs">
+                    <i class="fas fa-university"></i>
+                    <span x-text="lang === 'en' ? 'Institutional License Portal' : 'Portail de Licences Institutionnelles'"></span>
+                </div>
+                <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight" x-text="headerTitle"></h1>
+                <p class="mt-2 text-sm sm:text-base text-blue-100/90 leading-relaxed" x-text="headerSubtitle"></p>
+            </div>
+
+            <!-- Card Body -->
+            <div class="p-6 sm:p-10">
+                <!-- Loading Institution Info -->
+                <div x-show="loadingInfo" class="py-8 text-center text-slate-500 text-sm">
+                    <i class="fas fa-spinner fa-spin mr-2 text-indigo-600"></i>
+                    <span x-text="lang === 'en' ? 'Loading institutional portal...' : 'Chargement du portail institutionnel...'"></span>
+                </div>
+
+                <!-- Not Found / Inactive Institution Warning -->
+                <div x-show="!loadingInfo && orgLoadError" x-cloak class="mb-6 p-5 bg-rose-50 border border-rose-200 rounded-2xl text-sm text-rose-800 flex items-start gap-3">
+                    <i class="fas fa-exclamation-circle text-rose-500 mt-0.5 text-lg shrink-0"></i>
+                    <div>
+                        <div class="font-bold mb-1" x-text="lang === 'en' ? 'Institution unavailable' : 'Institution indisponible'"></div>
+                        <p class="text-xs text-rose-700 leading-relaxed" x-text="orgLoadError"></p>
+                    </div>
+                </div>
+
+                <!-- Features included -->
+                <div x-show="!loadingInfo" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mb-6">
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-start gap-2.5">
+                        <i class="fas fa-file-excel text-emerald-600 mt-1"></i>
+                        <div>
+                            <div class="font-bold text-xs text-slate-800" x-text="lang === 'en' ? 'Excel Export' : 'Export Excel Pro'"></div>
+                            <div class="text-[11px] text-slate-500" x-text="lang === 'en' ? 'Multi-sheet gradebook & stats' : 'Notes détaillées par question & récap'"></div>
+                        </div>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-start gap-2.5">
+                        <i class="fas fa-file-pdf text-red-600 mt-1"></i>
+                        <div>
+                            <div class="font-bold text-xs text-slate-800" x-text="lang === 'en' ? 'Student PDF Reports' : 'Rapports PDF Élèves'"></div>
+                            <div class="text-[11px] text-slate-500" x-text="lang === 'en' ? 'Individual annotated copies in ZIP' : 'Copies annotées avec page de garde'"></div>
+                        </div>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-start gap-2.5">
+                        <i class="fas fa-globe text-indigo-600 mt-1"></i>
+                        <div>
+                            <div class="font-bold text-xs text-slate-800" x-text="lang === 'en' ? 'Student Web Portal' : 'Portail Web Étudiant'"></div>
+                            <div class="text-[11px] text-slate-500" x-text="lang === 'en' ? 'End-to-end encrypted student access' : 'Copies chiffrées de bout en bout'"></div>
+                        </div>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-start gap-2.5 lg:col-span-2">
+                        <i class="fas fa-users text-violet-600 mt-1"></i>
+                        <div>
+                            <div class="font-bold text-xs text-slate-800" x-text="lang === 'en' ? 'Collaborative Mode' : 'Mode Collaboratif'"></div>
+                            <div class="text-[11px] text-slate-500" x-text="lang === 'en' ? 'Team grading with colleagues/TAs (.gradaly or encrypted Cloud link) & selective merge' : 'Correction en équipe avec collègues/assistants (.gradaly ou lien Cloud chiffré) & fusion sélective'"></div>
+                        </div>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-start gap-2.5">
+                        <i class="fas fa-shield-alt text-blue-600 mt-1"></i>
+                        <div>
+                            <div class="font-bold text-xs text-slate-800" x-text="lang === 'en' ? 'Institutional License' : 'Licence Institutionnelle'"></div>
+                            <div class="text-[11px] text-slate-500" x-text="lang === 'en' ? 'Auto-synced with your institution' : 'Synchronisée avec votre institution'"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3: Success State (License Key Display) -->
+                <div x-show="!loadingInfo && step === 'success'" x-cloak class="p-6 sm:p-8 bg-emerald-50/70 border border-emerald-200 rounded-3xl">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-600 text-white flex items-center justify-center shrink-0 shadow-md">
+                            <i class="fas fa-check text-xl"></i>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <div class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-bold tracking-wider uppercase bg-emerald-100 text-emerald-800 mb-1">
+                                <span x-text="alreadyClaimed ? (lang === 'en' ? 'EXISTING LICENSE' : 'LICENCE RETROUVÉE') : (lang === 'en' ? 'LICENSE GENERATED' : 'LICENCE ACTIVÉE')"></span>
+                            </div>
+                            <h3 class="font-extrabold text-slate-900 text-lg sm:text-xl mb-1" x-text="lang === 'en' ? 'Your Gradaly Pro license is ready!' : 'Votre licence Gradaly Pro est prête !'"></h3>
+                            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" x-text="lang === 'en' ? 'Here is your official institutional license key. A confirmation email has also been sent to your inbox.' : 'Voici votre clé de licence institutionnelle officielle. Un e-mail de confirmation vous a également été envoyé.'"></p>
+
+                            <!-- License Key Box -->
+                            <div class="mt-5 p-4 sm:p-5 bg-white border-2 border-dashed border-emerald-300 rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-3 shadow-xs">
+                                <span class="font-mono text-base sm:text-xl font-black text-slate-900 tracking-wider select-all break-all" x-text="licenseKey"></span>
+                                <button
+                                    @click="copyLicenseKey()"
+                                    class="w-full sm:w-auto px-4 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition flex items-center justify-center gap-1.5 shadow-xs cursor-pointer shrink-0"
+                                >
+                                    <i :class="copied ? 'fas fa-check' : 'fas fa-copy'"></i>
+                                    <span x-text="copied ? (lang === 'en' ? 'Copied!' : 'Copié !') : (lang === 'en' ? 'Copy Key' : 'Copier la clé')"></span>
+                                </button>
+                            </div>
+
+                            <!-- Steps on how to use -->
+                            <div class="mt-6 bg-slate-50 border border-slate-200 rounded-2xl p-4 sm:p-5 text-xs text-slate-700">
+                                <div class="font-bold text-slate-900 text-xs sm:text-sm mb-2 flex items-center gap-2">
+                                    <i class="fas fa-play text-indigo-600"></i>
+                                    <span x-text="lang === 'en' ? 'How to activate in Gradaly:' : 'Comment l\'activer dans Gradaly :'"></span>
+                                </div>
+                                <ol class="list-decimal list-inside space-y-1.5 leading-relaxed text-slate-600">
+                                    <li x-text="lang === 'en' ? 'Open the Gradaly desktop application on your computer.' : 'Ouvrez l\'application Gradaly sur votre ordinateur.'"></li>
+                                    <li x-text="lang === 'en' ? 'Click the Settings (⚙️) icon in the top right corner.' : 'Cliquez sur l\'icône Paramètres (⚙️) en haut à droite.'"></li>
+                                    <li x-text="lang === 'en' ? 'In the License tab, paste this key and click Activate.' : 'Dans l\'onglet Licence, collez cette clé et cliquez sur Activer.'"></li>
+                                </ol>
+                                <div class="mt-3 pt-3 border-t border-slate-200/80 text-[11px] text-slate-500 flex items-center gap-2">
+                                    <i class="fas fa-shield-alt text-indigo-500"></i>
+                                    <span x-text="lang === 'en' ? 'Your key automatically stays valid whenever your institution renews its agreement.' : 'Votre clé reste automatiquement valide lors du renouvellement de l\'accord institutionnel.'"></span>
+                                </div>
+                            </div>
+
+                            <!-- CTA row -->
+                            <div class="mt-6 flex flex-wrap items-center gap-3">
+                                <a href="index.html#download" class="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl text-xs font-bold transition flex items-center gap-2 shadow-xs">
+                                    <i class="fas fa-download"></i>
+                                    <span x-text="lang === 'en' ? 'Download Gradaly' : 'Télécharger Gradaly'"></span>
+                                </a>
+                                <a href="index.html" class="px-4 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-xl text-xs font-semibold transition">
+                                    <span x-text="lang === 'en' ? 'Back to homepage' : 'Retour au site'"></span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 1: Email Form -->
+                <form x-show="!loadingInfo && !orgBlocked && step === 'email'" x-cloak @submit.prevent="submitRequestCode()" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">
+                            <span x-text="emailLabel"></span>
+                        </label>
+                        <div class="relative">
+                            <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <input
+                                type="email"
+                                x-model="email"
+                                @input="onEmailInput()"
+                                required
+                                :placeholder="emailPlaceholder"
+                                :disabled="loading"
+                                class="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-300 rounded-xl text-sm font-medium text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-hidden focus:ring-2 focus:ring-indigo-500/30 focus:border-indigo-600 transition disabled:opacity-50"
+                            />
+                        </div>
+                        <p class="mt-1.5 text-[11px] text-slate-500 flex items-center gap-1.5">
+                            <i class="fas fa-shield-alt text-slate-400"></i>
+                            <span x-text="domainHint"></span>
+                        </p>
+                    </div>
+
+                    <!-- Optional Institutional Access Code -->
+                    <div x-show="showAccessCode" x-cloak>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">
+                            <span x-text="lang === 'en' ? 'Institutional access code:' : 'Code d\'accès institutionnel :'"></span>
+                        </label>
+                        <div class="relative">
+                            <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
+                                <i class="fas fa-key"></i>
+                            </div>
+                            <input
+                                type="text"
+                                x-model="accessCode"
+                                :required="showAccessCode"
+                                :placeholder="lang === 'en' ? 'Code provided by your department / IT' : 'Code fourni par votre faculté / service IT'"
+                                :disabled="loading"
+                                class="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-300 rounded-xl text-sm font-medium text-slate-900 placeholder:text-slate-400 focus:bg-white focus:outline-hidden focus:ring-2 focus:ring-indigo-500/30 focus:border-indigo-600 transition disabled:opacity-50"
+                            />
+                        </div>
+                        <p class="mt-1 text-[11px] text-slate-500" x-text="lang === 'en' ? 'Required by your institution to verify faculty/staff eligibility.' : 'Requis par votre institution pour confirmer l\'éligibilité du personnel.'"></p>
+                    </div>
+
+                    <!-- Error Alert -->
+                    <div x-show="errorMessage" x-cloak class="p-3.5 bg-rose-50 border border-rose-200 rounded-xl text-xs text-rose-700 flex items-center gap-2">
+                        <i class="fas fa-exclamation-triangle text-rose-500 shrink-0"></i>
+                        <span x-text="errorMessage"></span>
+                    </div>
+
+                    <button
+                        type="submit"
+                        :disabled="loading || !email"
+                        class="w-full py-3.5 px-6 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm transition shadow-md hover:shadow-lg disabled:opacity-50 flex items-center justify-center gap-2 cursor-pointer"
+                    >
+                        <template x-if="loading">
+                            <span class="inline-flex items-center gap-2">
+                                <i class="fas fa-spinner fa-spin"></i>
+                                <span x-text="lang === 'en' ? 'Sending code...' : 'Envoi du code...'"></span>
+                            </span>
+                        </template>
+                        <template x-if="!loading">
+                            <span class="inline-flex items-center gap-2">
+                                <span x-text="lang === 'en' ? 'Send my verification code by email →' : 'Recevoir mon code de vérification par email →'"></span>
+                            </span>
+                        </template>
+                    </button>
+                </form>
+
+                <!-- Step 2: OTP Code Form -->
+                <form x-show="!loadingInfo && step === 'otp'" x-cloak @submit.prevent="submitVerifyCode()" class="space-y-4">
+                    <div class="p-3.5 bg-indigo-50/70 border border-indigo-100 rounded-xl text-xs text-indigo-950 flex items-center justify-between">
+                        <div class="flex items-center gap-2 truncate">
+                            <i class="fas fa-envelope-open-text text-indigo-600"></i>
+                            <span class="truncate font-medium" x-text="email"></span>
+                            <span x-show="resolvedOrgName" class="hidden sm:inline px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-700 font-semibold text-[10px]" x-text="resolvedOrgName"></span>
+                        </div>
+                        <button type="button" @click="step = 'email'; otp = ''; errorMessage = ''" class="text-indigo-600 font-bold hover:underline shrink-0 ml-2 cursor-pointer">
+                            <span x-text="lang === 'en' ? 'Change' : 'Modifier'"></span>
+                        </button>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">
+                            <span x-text="lang === 'en' ? '6-digit verification code:' : 'Code de vérification à 6 chiffres :'"></span>
+                        </label>
+                        <input
+                            type="text"
+                            x-model="otp"
+                            maxlength="6"
+                            required
+                            placeholder="123456"
+                            :disabled="loading"
+                            class="w-full py-3 px-4 bg-slate-50 border border-slate-300 rounded-xl text-center font-mono font-black text-2xl tracking-[8px] text-indigo-600 placeholder:text-slate-300 focus:bg-white focus:outline-hidden focus:ring-2 focus:ring-indigo-500/30 focus:border-indigo-600 transition disabled:opacity-50"
+                        />
+                        <p class="mt-1.5 text-[11px] text-slate-500 flex items-center justify-between">
+                            <span x-text="lang === 'en' ? 'Check your institutional inbox (and spam folder).' : 'Vérifiez votre boîte mail institutionnelle (et vos spams).'"></span>
+                            <button type="button" @click="submitRequestCode(true)" :disabled="loading" class="text-indigo-600 hover:underline font-semibold cursor-pointer">
+                                <span x-text="lang === 'en' ? 'Resend code' : 'Renvoyer un code'"></span>
+                            </button>
+                        </p>
+                    </div>
+
+                    <!-- Error Alert -->
+                    <div x-show="errorMessage" x-cloak class="p-3.5 bg-rose-50 border border-rose-200 rounded-xl text-xs text-rose-700 flex items-center gap-2">
+                        <i class="fas fa-exclamation-triangle text-rose-500 shrink-0"></i>
+                        <span x-text="errorMessage"></span>
+                    </div>
+
+                    <button
+                        type="submit"
+                        :disabled="loading || otp.length < 6"
+                        class="w-full py-3.5 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition shadow-md hover:shadow-lg disabled:opacity-50 flex items-center justify-center gap-2 cursor-pointer"
+                    >
+                        <template x-if="loading">
+                            <span class="inline-flex items-center gap-2">
+                                <i class="fas fa-spinner fa-spin"></i>
+                                <span x-text="lang === 'en' ? 'Validating...' : 'Validation en cours...'"></span>
+                            </span>
+                        </template>
+                        <template x-if="!loading">
+                            <span class="inline-flex items-center gap-2">
+                                <span x-text="lang === 'en' ? 'Verify & Receive my Pro License →' : 'Valider et recevoir ma licence Pro →'"></span>
+                            </span>
+                        </template>
+                    </button>
+                </form>
+
+                <!-- Institutional Contact Note -->
+                <div x-show="!loadingInfo && step === 'email'" class="mt-8 pt-5 border-t border-slate-100 text-center text-xs text-slate-500">
+                    <span x-text="lang === 'en' ? 'Want to set up a site license for your university, school, or department?' : 'Vous souhaitez mettre en place une licence établissement pour votre université, école ou faculté ?'"></span>
+                    <a href="mailto:contact@gradaly.io" class="text-indigo-600 font-semibold hover:underline ml-1">contact@gradaly.io</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full py-6 text-center text-xs text-slate-400 border-t border-slate-200">
+        &copy; 2026 Gradaly.io &bull;
+        <span x-text="orgInfo ? orgInfo.name : (lang === 'en' ? 'Academic & Institutional Licensing' : 'Licences Académiques & Institutionnelles')"></span>
+    </footer>
+
+    <script>
+        function academicApp() {
+            return {
+                lang: 'fr',
+                orgId: '',
+                orgInfo: null,
+                publicInstitutions: [],
+                loadingInfo: true,
+                orgLoadError: '',
+                orgBlocked: false,
+                resolvedOrgName: '',
+                email: '',
+                accessCode: '',
+                showAccessCode: false,
+                otp: '',
+                step: 'email', // 'email' | 'otp' | 'success'
+                loading: false,
+                errorMessage: '',
+                licenseKey: '',
+                alreadyClaimed: false,
+                copied: false,
+                apiBase: 'https://portal.gradaly.io',
+
+                async init() {
+                    const params = new URLSearchParams(window.location.search);
+                    const paramLang = (params.get('lang') || '').toLowerCase();
+                    if (paramLang === 'en' || paramLang === 'fr') {
+                        this.lang = paramLang;
+                    } else {
+                        const navLang = (navigator.language || 'fr').toLowerCase();
+                        this.lang = navLang.startsWith('fr') ? 'fr' : 'en';
+                    }
+
+                    this.orgId = (params.get('org') || '').trim().toLowerCase();
+                    await this.loadInstitutionInfo();
+                },
+
+                async loadInstitutionInfo() {
+                    this.loadingInfo = true;
+                    this.orgLoadError = '';
+                    this.orgBlocked = false;
+                    try {
+                        const url = this.orgId
+                            ? `${this.apiBase}/api/institution/info?org=${encodeURIComponent(this.orgId)}`
+                            : `${this.apiBase}/api/institution/info`;
+                        const res = await fetch(url);
+                        const data = await res.json();
+                        if (this.orgId) {
+                            if (!res.ok) {
+                                this.orgLoadError = data.error || (this.lang === 'en'
+                                    ? 'This institutional portal link is not recognized.'
+                                    : 'Ce lien institutionnel est introuvable.');
+                                this.orgBlocked = true;
+                            } else {
+                                this.orgInfo = data;
+                                this.resolvedOrgName = data.name;
+                                this.showAccessCode = Boolean(data.requires_access_code);
+                                document.title = `Gradaly Pro — ${data.name}`;
+                                if (!data.active) {
+                                    this.orgLoadError = this.lang === 'en'
+                                        ? `The institutional license for ${data.name} is currently suspended or expired. Please contact your institution administrator.`
+                                        : `La licence institutionnelle de ${data.name} est actuellement suspendue ou expirée. Veuillez contacter votre responsable.`;
+                                    this.orgBlocked = true;
+                                } else if (data.quota_full) {
+                                    this.orgLoadError = this.lang === 'en'
+                                        ? `All allocated seats for ${data.name} are currently in use. Existing license holders can still retrieve their key below.`
+                                        : `Tous les sièges alloués pour ${data.name} sont actuellement utilisés. Les titulaires existants peuvent toutefois retrouver leur clé ci-dessous.`;
+                                }
+                            }
+                        } else if (res.ok && Array.isArray(data.institutions)) {
+                            this.publicInstitutions = data.institutions;
+                        }
+                    } catch {
+                        // Graceful fallback: let user still submit their email
+                    } finally {
+                        this.loadingInfo = false;
+                    }
+                },
+
+                get orgBadgeText() {
+                    if (this.orgInfo && this.orgInfo.id) {
+                        return this.orgInfo.id.slice(0, 6).toUpperCase();
+                    }
+                    return 'EDU';
+                },
+
+                get headerTitle() {
+                    if (this.orgInfo) {
+                        return this.lang === 'en'
+                            ? `Gradaly Pro for ${this.orgInfo.name}`
+                            : `Gradaly Pro pour ${this.orgInfo.name}`;
+                    }
+                    return this.lang === 'en'
+                        ? 'Claim your Institutional Gradaly Pro License'
+                        : 'Activer votre licence institutionnelle Gradaly Pro';
+                },
+
+                get headerSubtitle() {
+                    if (this.orgInfo) {
+                        return this.lang === 'en'
+                            ? `Faculty and teaching staff at ${this.orgInfo.name} can claim their Gradaly Pro license using their institutional email address.`
+                            : `Membres du personnel enseignant de ${this.orgInfo.name} : obtenez votre licence Gradaly Pro avec votre adresse e-mail institutionnelle.`;
+                    }
+                    return this.lang === 'en'
+                        ? 'If your university, school, or department has an active Gradaly agreement, enter your institutional email address to receive your Pro license key.'
+                        : 'Si votre université, école ou faculté dispose d\'un accord Gradaly actif, saisissez votre adresse e-mail institutionnelle pour recevoir votre clé Pro.';
+                },
+
+                get emailLabel() {
+                    if (this.orgInfo) {
+                        return this.lang === 'en'
+                            ? `Your ${this.orgInfo.name} email address:`
+                            : `Votre adresse e-mail ${this.orgInfo.name} :`;
+                    }
+                    return this.lang === 'en'
+                        ? 'Your institutional email address:'
+                        : 'Votre adresse e-mail institutionnelle :';
+                },
+
+                get emailPlaceholder() {
+                    if (this.orgInfo && Array.isArray(this.orgInfo.allowed_domains) && this.orgInfo.allowed_domains.length > 0) {
+                        return `prenom.nom@${this.orgInfo.allowed_domains[0]}`;
+                    }
+                    return this.lang === 'en' ? 'firstname.lastname@university.edu' : 'prenom.nom@universite.be';
+                },
+
+                get domainHint() {
+                    if (this.orgInfo && Array.isArray(this.orgInfo.allowed_domains) && this.orgInfo.allowed_domains.length > 0) {
+                        const domainsStr = this.orgInfo.allowed_domains.map(d => '@' + d).join(', ');
+                        return this.lang === 'en'
+                            ? `Accepted domains: ${domainsStr}. 1 personal license per staff member.`
+                            : `Domaines acceptés : ${domainsStr}. 1 licence personnelle par membre du personnel.`;
+                    }
+                    return this.lang === 'en'
+                        ? 'Use your official institutional email address. 1 personal license per staff member.'
+                        : 'Utilisez votre adresse e-mail institutionnelle officielle. 1 licence personnelle par membre du personnel.';
+                },
+
+                onEmailInput() {
+                    if (this.orgInfo) return;
+                    const clean = (this.email || '').trim().toLowerCase();
+                    const atIdx = clean.lastIndexOf('@');
+                    if (atIdx === -1) return;
+                    const domain = clean.slice(atIdx + 1);
+                    const match = this.publicInstitutions.find((inst) =>
+                        (inst.allowed_domains || []).some((d) => domain === d || domain.endsWith('.' + d))
+                    );
+                    if (match) {
+                        this.showAccessCode = Boolean(match.requires_access_code);
+                    }
+                },
+
+                toggleLang() {
+                    this.lang = this.lang === 'fr' ? 'en' : 'fr';
+                },
+
+                async submitRequestCode(isResend = false) {
+                    this.errorMessage = '';
+                    const cleanEmail = (this.email || '').trim().toLowerCase();
+                    if (!cleanEmail || !cleanEmail.includes('@')) {
+                        this.errorMessage = this.lang === 'en'
+                            ? 'Please enter a valid institutional email address.'
+                            : 'Veuillez saisir une adresse e-mail institutionnelle valide.';
+                        return;
+                    }
+
+                    this.loading = true;
+                    try {
+                        const payload = { email: cleanEmail };
+                        if (this.orgId) payload.org = this.orgId;
+                        if (this.accessCode && this.accessCode.trim()) payload.access_code = this.accessCode.trim();
+
+                        const response = await fetch(`${this.apiBase}/api/request-code`, {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify(payload),
+                        });
+
+                        const data = await response.json();
+                        if (!response.ok) {
+                            if (data.requires_access_code) {
+                                this.showAccessCode = true;
+                            }
+                            throw new Error(data.error || (this.lang === 'en' ? 'Failed to send verification code.' : 'Erreur lors de l\'envoi du code.'));
+                        }
+
+                        if (data.institution_name) {
+                            this.resolvedOrgName = data.institution_name;
+                        }
+                        this.step = 'otp';
+                        if (isResend) {
+                            alert(this.lang === 'en' ? 'A new code has been sent!' : 'Un nouveau code vous a été envoyé !');
+                        }
+                    } catch (err) {
+                        this.errorMessage = err.message || (this.lang === 'en'
+                            ? 'An unexpected error occurred. Please try again later.'
+                            : 'Une erreur est survenue. Veuillez réessayer plus tard.');
+                    } finally {
+                        this.loading = false;
+                    }
+                },
+
+                async submitVerifyCode() {
+                    this.errorMessage = '';
+                    const cleanEmail = (this.email || '').trim().toLowerCase();
+                    const cleanOtp = (this.otp || '').trim();
+
+                    if (!cleanOtp || cleanOtp.length < 6) {
+                        this.errorMessage = this.lang === 'en' ? 'Please enter the 6-digit code.' : 'Veuillez entrer le code à 6 chiffres.';
+                        return;
+                    }
+
+                    this.loading = true;
+                    try {
+                        const response = await fetch(`${this.apiBase}/api/verify-code`, {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify({ email: cleanEmail, code: cleanOtp }),
+                        });
+
+                        const data = await response.json();
+                        if (!response.ok) {
+                            throw new Error(data.error || (this.lang === 'en' ? 'Invalid or expired code.' : 'Code invalide ou expiré.'));
+                        }
+
+                        this.licenseKey = data.license_key;
+                        this.alreadyClaimed = Boolean(data.already_claimed);
+                        if (data.institution_name) {
+                            this.resolvedOrgName = data.institution_name;
+                        }
+                        this.step = 'success';
+                    } catch (err) {
+                        this.errorMessage = err.message || (this.lang === 'en'
+                            ? 'Invalid or expired code. Please try again.'
+                            : 'Code invalide ou expiré. Veuillez réessayer.');
+                    } finally {
+                        this.loading = false;
+                    }
+                },
+
+                async copyLicenseKey() {
+                    if (!this.licenseKey) return;
+                    try {
+                        await navigator.clipboard.writeText(this.licenseKey);
+                        this.copied = true;
+                        setTimeout(() => { this.copied = false; }, 3000);
+                    } catch {
+                        prompt(this.lang === 'en' ? 'Copy your key:' : 'Copiez votre clé :', this.licenseKey);
+                    }
+                }
+            };
+        }
+    </script>
+</body>
+</html>
