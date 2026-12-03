@@ -307,6 +307,14 @@ const translations = {
         legal_p6_title: "6. Liability Cap, Indemnification (Hold Harmless) & Governing Law",
         legal_p6_text: "IN NO EVENT SHALL THE AUTHOR OR PUBLISHER BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES. WHERE LIABILITY CANNOT BE LAWFULLY EXCLUDED ENTIRELY, TOTAL CUMULATIVE LIABILITY SHALL NOT EXCEED THE AMOUNT ACTUALLY PAID BY THE USER FOR THEIR GRADALY PRO LICENSE IN THE PRECEDING 12 MONTHS (OR USD $0 / EUR 0 € FOR THE FREE VERSION). Users agree to defend, indemnify, and hold harmless the publisher from any third-party claims (including from students, parents, or institutions). Governed by Belgian/EU law under the exclusive jurisdiction of the courts of Belgium, with an express waiver of class actions and jury trials.",
         uclouvain_offer: "UCLouvain faculty? Claim your free license →",
+        nav_contact: "Contact",
+        inst_card_badge: "Universities, Faculties & Schools",
+        inst_card_title: "Institutional & Site Licensing",
+        inst_card_desc: "Equip your entire department, faculty, or school with Gradaly Pro: volume pricing, annual invoicing by Purchase Order, self-serve activation by institutional email domain, and one-click annual renewal.",
+        inst_card_cta: "Request Institutional Quote",
+        inst_card_portal: "Partner institution? Claim your key",
+        footer_contact: "Contact & Institutions",
+        footer_support_pro: "Pro Support",
     },
     fr: {
         nav_home: "Accueil",
@@ -616,6 +624,14 @@ const translations = {
         legal_p6_title: "6. Plafond de responsabilité, Indemnisation (Hold Harmless) & Droit applicable",
         legal_p6_text: "EN AUCUN CAS L'AUTEUR OU L'ÉDITEUR NE POURRA ÊTRE TENU RESPONSABLE DE TOUT DOMMAGE INDIRECT, CONSÉCUTIF, SPÉCIAL OU PUNITIF. DANS TOUS LES CAS OÙ LA RESPONSABILITÉ NE POURRAIT ÊTRE EXCLUE EN TOTALITÉ, ELLE EST STRICTEMENT PLAFONNÉE AU MONTANT PAYÉ PAR L'UTILISATEUR POUR SA LICENCE GRADALY PRO AU COURS DES 12 DERNIERS MOIS (OU 0 € / 0 $ POUR LA VERSION GRATUITE). L'utilisateur accepte d'indemniser et de dégager l'éditeur de toute réclamation de tiers (étudiants, parents, établissements). Conditions régies par le droit belge/UE sous la compétence exclusive des tribunaux belges, avec renonciation expresse aux actions collectives (class actions) et procès devant jury.",
         uclouvain_offer: "Enseignant UCLouvain ? Licence offerte ici →",
+        nav_contact: "Contact",
+        inst_card_badge: "Universités, Facultés & Écoles",
+        inst_card_title: "Offres Institutionnelles & Licences Établissement",
+        inst_card_desc: "Équipez tout votre département, faculté ou école avec Gradaly Pro : tarifs dégressifs, facturation annuelle sur bon de commande, activation autonome par domaine e-mail et renouvellement annuel centralisé.",
+        inst_card_cta: "Demander une offre institutionnelle",
+        inst_card_portal: "Établissement partenaire ? Activer ma clé",
+        footer_contact: "Contact & Institutions",
+        footer_support_pro: "Support Pro",
     }
 };
 
