@@ -1,21 +1,27 @@
 {
-  "version": "6.0.3",
-  "name": "Gradaly v6.0.1",
-  "title": "Gradaly v6.0.1",
-  "published_at": "2026-12-02T11:14:38Z",
-  "notes": "### Improvements & Fixes\n- **Linux PDF Rendering Fix (WebKitGTK 2.46+ / AMD & Mesa)**: Enabled `WEBKIT_SKIA_ENABLE_CPU_RENDERING=1` by default on Linux to prevent blank white scanned PDF pages in Copies and Grading on modern WebKitGTK (Arch, CachyOS, Fedora 41+, Ubuntu 24.10+) while keeping full DMA-BUF GPU compositing speed for the UI.\n- **Dedicated Grading Archives Modal & Full-Width Comparison Tab (Pro)**:\n  - Managing grading archives (create, rename, restore with automatic safety backup, delete) now lives in a dedicated modal accessible from any tab via the Archive button in the project header bar.\n  - The **Comparison** tab now uses 100% of the screen width for pairwise statistics, scatter plots, and discrepancy tables, with a one-click \"Manage archives\" shortcut and direct \"Compare\" action from each archive.\n- **Smarter CSV Student Import**:\n  - **Headerless CSV support**: Automatically detects CSV files without a header row, preserves the first row as a student entry, numbers columns with sample values in dropdowns, and infers columns from content (with a manual toggle).\n  - **Combined Full-Name column**: Automatically detects or lets you enable single-column \"Full Name\" mode with live preview and smart splitting (`Auto` for comma/`UPPERCASE` surnames, `Last First`, `First Last`, or `Do not split`).\n  - **Privacy-first extra columns (opt-in)**: Unmapped CSV columns are ignored by default (keeping student rosters clean and GDPR-friendly), with a one-click option to keep extra columns for Excel export without duplicating mapped fields.",
-  "html_url": "https://github.com/gradaly/gradaly-website/releases/tag/v6.0.3",
+  "version": "6.0.4",
+  "name": "Gradaly v6.0.4",
+  "title": "Gradaly v6.0.4",
+  "published_at": "2026-12-03T21:11:22Z",
+  "notes": "### ✨ New Features\n- **Create Practice (QR) Project from an Exam**: Convert any Exam project into a Practice (QR) project in one click from the Duplicate dialog — preserving the canvas PDF, questions, zones, rubric criteria, AI settings, and reference answer key while excluding student data.\n- **Multi-Context + Single Photo Answer Zone in Practice Mode**: Define multiple canvas context/statement zones alongside a dedicated single photo answer area per question, with 4-corner camera framing markers and a localized *\"Photograph this area only\"* label automatically rendered on the printable QR PDF and previewed in the QR Placement tab.",
+  "html_url": "https://github.com/gradaly/gradaly-website/releases/tag/v6.0.4",
   "assets": {
-    "macos": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.0.3_universal.dmg",
-    "windows": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.0.3_x64-setup.exe",
-    "linux_appimage_x86": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.0.3_amd64.AppImage",
-    "linux_appimage_arm": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.0.3_aarch64.AppImage",
-    "linux_deb_x86": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.0.3_amd64.deb",
-    "linux_deb_arm": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.0.3_arm64.deb",
-    "linux_rpm_x86": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly-6.0.3-1.x86_64.rpm",
-    "linux_rpm_arm": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly-6.0.3-1.aarch64.rpm"
+    "macos": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.0.4_universal.dmg",
+    "windows": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.0.4_x64-setup.exe",
+    "linux_appimage_x86": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.0.4_amd64.AppImage",
+    "linux_appimage_arm": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.0.4_aarch64.AppImage",
+    "linux_deb_x86": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.0.4_amd64.deb",
+    "linux_deb_arm": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.0.4_arm64.deb",
+    "linux_rpm_x86": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly-6.0.4-1.x86_64.rpm",
+    "linux_rpm_arm": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly-6.0.4-1.aarch64.rpm"
   },
   "history": [
+    {
+      "version": "6.0.4",
+      "tag": "v6.0.4",
+      "date": "2026-12-03",
+      "notes": "### ✨ New Features\n- **Create Practice (QR) Project from an Exam**: Convert any Exam project into a Practice (QR) project in one click from the Duplicate dialog — preserving the canvas PDF, questions, zones, rubric criteria, AI settings, and reference answer key while excluding student data.\n- **Multi-Context + Single Photo Answer Zone in Practice Mode**: Define multiple canvas context/statement zones alongside a dedicated single photo answer area per question, with 4-corner camera framing markers and a localized *\"Photograph this area only\"* label automatically rendered on the printable QR PDF and previewed in the QR Placement tab."
+    },
     {
       "version": "6.0.3",
       "tag": "v6.0.3",
@@ -768,6 +774,6 @@
       }
     }
   ],
-  "tag": "v6.0.3",
+  "tag": "v6.0.4",
   "date": "2026-12-03"
 }
