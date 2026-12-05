@@ -315,6 +315,10 @@ const translations = {
         inst_card_portal: "Partner institution? Claim your key",
         footer_contact: "Contact & Institutions",
         footer_support_pro: "Pro Support",
+        wa_badge: "Educator Community",
+        wa_title: "Join the Gradaly WhatsApp Community",
+        wa_desc: "Exchange ideas with fellow teachers, discuss AI grading best practices, share feature suggestions, and receive product announcements directly.",
+        wa_cta: "Join WhatsApp Community",
     },
     fr: {
         nav_home: "Accueil",
@@ -632,6 +636,10 @@ const translations = {
         inst_card_portal: "Établissement partenaire ? Activer ma clé",
         footer_contact: "Contact & Institutions",
         footer_support_pro: "Support Pro",
+        wa_badge: "Communauté Enseignants",
+        wa_title: "Rejoignez la Communauté WhatsApp Gradaly",
+        wa_desc: "Échangez des idées entre enseignants, discutez des bonnes pratiques de correction assistée par IA, proposez des améliorations et recevez les annonces des nouvelles versions.",
+        wa_cta: "Rejoindre la communauté WhatsApp",
     }
 };
 
