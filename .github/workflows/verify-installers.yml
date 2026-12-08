@@ -1,0 +1,187 @@
+name: Verify Public Installers (macOS, Windows, Linux)
+
+on:
+  workflow_dispatch:
+    inputs:
+      version_json_url:
+        description: 'URL of version.json to verify'
+        required: false
+        default: 'https://gradaly.io/version.json'
+
+jobs:
+  verify-macos:
+    name: macOS (.dmg + Gatekeeper + Launch)
+    runs-on: macos-latest
+    timeout-minutes: 10
+    steps:
+      - name: Download macOS Universal DMG from version.json
+        env:
+          VERSION_JSON_URL: ${{ inputs.version_json_url || 'https://gradaly.io/version.json' }}
+        run: |
+          set -euo pipefail
+          curl -fsSL "$VERSION_JSON_URL" -o version.json
+          VERSION=$(jq -r '.version' version.json)
+          DMG_URL=$(jq -r '.assets.macos' version.json)
+          echo "Testing macOS v$VERSION from: $DMG_URL"
+          curl -fSL -o Gradaly.dmg "$DMG_URL"
+          ls -lh Gradaly.dmg
+
+      - name: Mount DMG, verify Apple Notarization & launch Gradaly
+        run: |
+          set -euo pipefail
+          hdiutil attach -nobrowse -mountpoint /tmp/gradaly_mnt Gradaly.dmg
+          trap 'hdiutil detach /tmp/gradaly_mnt -force || true' EXIT
+
+          APP_PATH="/tmp/gradaly_mnt/Gradaly.app"
+          test -d "$APP_PATH"
+
+          echo "=== 1. Verifying code signature ==="
+          codesign --verify --deep --strict --verbose=2 "$APP_PATH"
+
+          echo "=== 2. Verifying Apple Gatekeeper / Notarization ==="
+          spctl -a -vvv -t exec "$APP_PATH"
+
+          echo "=== 3. Installing to /Applications and smoke-launching ==="
+          cp -R "$APP_PATH" /Applications/Gradaly.app
+          BIN_PATH=$(find /Applications/Gradaly.app/Contents/MacOS -maxdepth 1 -type f -perm +111 | head -n 1)
+          echo "Launching binary: $BIN_PATH"
+          "$BIN_PATH" > /tmp/gradaly_mac.log 2>&1 &
+          APP_PID=$!
+          sleep 8
+          if ! kill -0 "$APP_PID" 2>/dev/null; then
+            echo "❌ Gradaly exited prematurely on macOS!"
+            cat /tmp/gradaly_mac.log || true
+            exit 1
+          fi
+          echo "✅ Gradaly stayed running cleanly for 8s on macOS (PID $APP_PID)"
+          kill "$APP_PID" 2>/dev/null || true
+          if grep -iE "panicked at|fatal error" /tmp/gradaly_mac.log; then
+            echo "❌ Panic or fatal error detected in macOS logs!"
+            cat /tmp/gradaly_mac.log
+            exit 1
+          fi
+
+  verify-windows:
+    name: Windows (NSIS .exe + Silent Install + Launch)
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - name: Download Windows NSIS installer, install silently & launch Gradaly
+        shell: pwsh
+        env:
+          VERSION_JSON_URL: ${{ inputs.version_json_url || 'https://gradaly.io/version.json' }}
+        run: |
+          $ErrorActionPreference = "Stop"
+          $vj = Invoke-RestMethod -Uri $env:VERSION_JSON_URL
+          Write-Host "Testing Windows v$($vj.version) from: $($vj.assets.windows)"
+          Invoke-WebRequest -Uri $vj.assets.windows -OutFile "Gradaly-setup.exe"
+          Get-Item "Gradaly-setup.exe" | Select-Object Name, Length
+
+          Write-Host "=== 1. Running silent NSIS install (/S) ==="
+          $installProc = Start-Process -FilePath ".\Gradaly-setup.exe" -ArgumentList "/S" -Wait -PassThru
+          if ($installProc.ExitCode -ne 0) {
+            throw "NSIS installer failed with exit code $($installProc.ExitCode)"
+          }
+
+          Write-Host "=== 2. Locating installed Gradaly executable ==="
+          $candidates = @(
+            "$env:LOCALAPPDATA\Gradaly\gradaly.exe",
+            "$env:LOCALAPPDATA\Gradaly\Gradaly.exe",
+            "$env:ProgramFiles\Gradaly\gradaly.exe",
+            "$env:ProgramFiles\Gradaly\Gradaly.exe"
+          )
+          $exe = $candidates | Where-Object { Test-Path $_ } | Select-Object -First 1
+          if (-not $exe) {
+            $found = Get-ChildItem -Path $env:LOCALAPPDATA, $env:ProgramFiles -Filter "*gradaly*.exe" -Recurse -ErrorAction SilentlyContinue | Select-Object -First 1
+            if ($found) { $exe = $found.FullName }
+          }
+          if (-not $exe) {
+            throw "Could not find installed gradaly.exe after silent installation!"
+          }
+          Write-Host "Found installed binary: $exe"
+
+          Write-Host "=== 3. Smoke-launching Gradaly for 8s ==="
+          $appProc = Start-Process -FilePath $exe -PassThru
+          Start-Sleep -Seconds 8
+          if ($appProc.HasExited) {
+            throw "Gradaly exited prematurely on Windows with exit code $($appProc.ExitCode)"
+          }
+          Write-Host "✅ Gradaly stayed running cleanly for 8s on Windows (PID $($appProc.Id))"
+          Stop-Process -Id $appProc.Id -Force -ErrorAction SilentlyContinue
+
+  verify-linux:
+    name: Linux (.deb & .AppImage + Xvfb Launch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Install Xvfb and download Linux .deb & .AppImage
+        env:
+          VERSION_JSON_URL: ${{ inputs.version_json_url || 'https://gradaly.io/version.json' }}
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y xvfb jq
+          curl -fsSL "$VERSION_JSON_URL" -o version.json
+          VERSION=$(jq -r '.version' version.json)
+          DEB_URL=$(jq -r '.assets.linux_deb_x86' version.json)
+          APPIMAGE_URL=$(jq -r '.assets.linux_appimage_x86' version.json)
+          echo "Testing Linux v$VERSION"
+          echo "  DEB:      $DEB_URL"
+          echo "  AppImage: $APPIMAGE_URL"
+          curl -fSL -o Gradaly.deb "$DEB_URL"
+          curl -fSL -o Gradaly.AppImage "$APPIMAGE_URL"
+          ls -lh Gradaly.deb Gradaly.AppImage
+
+      - name: Install .deb, check shared libs & smoke-launch under Xvfb
+        run: |
+          set -euo pipefail
+          echo "=== 1. Installing .deb via apt ==="
+          sudo apt-get install -y ./Gradaly.deb
+
+          BIN_PATH=$(dpkg -L gradaly | grep -E '^/usr/bin/' | head -n 1)
+          echo "Installed binary: $BIN_PATH"
+          test -x "$BIN_PATH"
+
+          echo "=== 2. Checking shared library links (ldd) ==="
+          if ldd "$BIN_PATH" | grep "not found"; then
+            echo "❌ Missing shared libraries detected!"
+            exit 1
+          fi
+
+          echo "=== 3. Smoke-launching .deb binary under Xvfb ==="
+          xvfb-run -a "$BIN_PATH" > /tmp/gradaly_deb.log 2>&1 &
+          APP_PID=$!
+          sleep 8
+          if ! kill -0 "$APP_PID" 2>/dev/null; then
+            echo "❌ Gradaly (.deb) exited prematurely on Linux!"
+            cat /tmp/gradaly_deb.log || true
+            exit 1
+          fi
+          echo "✅ Gradaly (.deb) stayed running cleanly for 8s on Ubuntu (PID $APP_PID)"
+          kill "$APP_PID" 2>/dev/null || true
+          if grep -iE "panicked at|segmentation fault" /tmp/gradaly_deb.log; then
+            echo "❌ Panic or segfault detected in .deb logs!"
+            cat /tmp/gradaly_deb.log
+            exit 1
+          fi
+
+      - name: Extract & smoke-launch .AppImage under Xvfb
+        run: |
+          set -euo pipefail
+          chmod +x Gradaly.AppImage
+          ./Gradaly.AppImage --appimage-extract > /dev/null
+          xvfb-run -a ./squashfs-root/AppRun > /tmp/gradaly_appimage.log 2>&1 &
+          APP_PID=$!
+          sleep 8
+          if ! kill -0 "$APP_PID" 2>/dev/null; then
+            echo "❌ Gradaly (.AppImage) exited prematurely on Linux!"
+            cat /tmp/gradaly_appimage.log || true
+            exit 1
+          fi
+          echo "✅ Gradaly (.AppImage) stayed running cleanly for 8s on Ubuntu (PID $APP_PID)"
+          kill "$APP_PID" 2>/dev/null || true
+          if grep -iE "panicked at|segmentation fault" /tmp/gradaly_appimage.log; then
+            echo "❌ Panic or segfault detected in .AppImage logs!"
+            cat /tmp/gradaly_appimage.log
+            exit 1
+          fi
