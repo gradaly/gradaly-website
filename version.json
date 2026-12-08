@@ -1,35 +1,35 @@
 {
-  "version": "6.1.1",
+  "version": "6.2.0",
   "name": "Gradaly v6.1.1",
   "title": "Gradaly v6.1.1",
   "published_at": "2026-12-08T07:30:19Z",
-  "notes": "### ✨ Improvements & Privacy\n- **Compact Cloud Share Codes (`sh_...#k=...`)**: Cloud project sharing now copies a compact, non-URL share code (`sh_...#k=...`) by default so email/chat clients do not turn it into a clickable link or rewrite it. Import continues to accept both compact codes and full `https://portal.gradaly.io/?share=...` URLs.\n- **Anonymized License Activation Labels**: Pro license activation now sends a salted one-way SHA-256 hash (`Gradaly (<os>-<12-hex>)`) instead of the local OS username, ensuring zero personal identifiers are transmitted during license checks.",
-  "html_url": "https://github.com/gradaly/gradaly-website/releases/tag/v6.1.1",
+  "notes": "### What's New\n- **2-Step Empirical Grading Cost Estimation**: Enabled by default when grading multiple copies, Gradaly grades 1 random copy per selected question first to measure actual input/output tokens, pauses to show a per-question and total cost breakdown (Standard & Flex −50%), and lets you continue grading the remaining copies (without re-billing sampled ones) or stop immediately.\n- **Bundled Direct, Azure AI & OpenRouter Vision Pricing Catalog**: Ships with up-to-date default token pricing for 370 provider/model entries across Google Gemini, OpenAI, Anthropic, Azure OpenAI / Azure AI Foundry, and OpenRouter (including GLM-5.x, Qwen-VL, Mistral, and Llama-4). Manual user overrides always take priority and can be edited live inside the grading modal or reset to catalog defaults in 1 click.\n- **AI Interactions History Tab**: Inspect every AI interaction (batch grading runs grouped into expandable sessions, Rubric Assistant chats, prompt audits, benchmarks) with model, token usage, and exact cost in the AI Usage & Costs modal.\n- **Multi-Workspace Management & Storage Guide**: Organize projects across multiple local workspace folders via the Welcome Screen **Switch** menu, with an always-visible workspace indicator, missing-folder recovery banner, first-launch local storage explanation, and updated User Manual in all 10 languages.",
+  "html_url": "https://github.com/gradaly/gradaly-website/releases/tag/v6.2.0",
   "assets": {
-    "macos": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.1.1_universal.dmg",
-    "windows": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.1.1_x64-setup.exe",
-    "linux_appimage_x86": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.1.1_amd64.AppImage",
-    "linux_appimage_arm": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.1.1_aarch64.AppImage",
-    "linux_deb_x86": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.1.1_amd64.deb",
-    "linux_deb_arm": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.1.1_arm64.deb",
-    "linux_rpm_x86": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly-6.1.1-1.x86_64.rpm",
-    "linux_rpm_arm": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly-6.1.1-1.aarch64.rpm"
+    "macos": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.2.0_universal.dmg",
+    "windows": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.2.0_x64-setup.exe",
+    "linux_appimage_x86": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.2.0_amd64.AppImage",
+    "linux_appimage_arm": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.2.0_aarch64.AppImage",
+    "linux_deb_x86": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.2.0_amd64.deb",
+    "linux_deb_arm": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.2.0_arm64.deb",
+    "linux_rpm_x86": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly-6.2.0-1.x86_64.rpm",
+    "linux_rpm_arm": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly-6.2.0-1.aarch64.rpm"
   },
   "history": [
     {
-      "version": "6.1.1",
-      "tag": "v6.1.1",
+      "version": "6.2.0",
+      "tag": "v6.2.0",
       "date": "2026-12-08",
-      "notes": "### ✨ Improvements & Privacy\n- **Compact Cloud Share Codes (`sh_...#k=...`)**: Cloud project sharing now copies a compact, non-URL share code (`sh_...#k=...`) by default so email/chat clients do not turn it into a clickable link or rewrite it. Import continues to accept both compact codes and full `https://portal.gradaly.io/?share=...` URLs.\n- **Anonymized License Activation Labels**: Pro license activation now sends a salted one-way SHA-256 hash (`Gradaly (<os>-<12-hex>)`) instead of the local OS username, ensuring zero personal identifiers are transmitted during license checks.",
+      "notes": "### What's New\n- **2-Step Empirical Grading Cost Estimation**: Enabled by default when grading multiple copies, Gradaly grades 1 random copy per selected question first to measure actual input/output tokens, pauses to show a per-question and total cost breakdown (Standard & Flex −50%), and lets you continue grading the remaining copies (without re-billing sampled ones) or stop immediately.\n- **Bundled Direct, Azure AI & OpenRouter Vision Pricing Catalog**: Ships with up-to-date default token pricing for 370 provider/model entries across Google Gemini, OpenAI, Anthropic, Azure OpenAI / Azure AI Foundry, and OpenRouter (including GLM-5.x, Qwen-VL, Mistral, and Llama-4). Manual user overrides always take priority and can be edited live inside the grading modal or reset to catalog defaults in 1 click.\n- **AI Interactions History Tab**: Inspect every AI interaction (batch grading runs grouped into expandable sessions, Rubric Assistant chats, prompt audits, benchmarks) with model, token usage, and exact cost in the AI Usage & Costs modal.\n- **Multi-Workspace Management & Storage Guide**: Organize projects across multiple local workspace folders via the Welcome Screen **Switch** menu, with an always-visible workspace indicator, missing-folder recovery banner, first-launch local storage explanation, and updated User Manual in all 10 languages.",
       "downloads": {
         "total": 0,
         "macos": 0,
         "windows": 0,
         "linux": 0,
-        "updated_at": "2026-12-08T07:49:40.650Z",
+        "updated_at": "2026-12-08T15:45:08.147Z",
         "assets": {
-          "Gradaly-6.1.1-1.aarch64.rpm": 0,
-          "Gradaly-6.1.1-1.x86_64.rpm": 0,
+          "Gradaly-6.2.0-1.aarch64.rpm": 0,
+          "Gradaly-6.2.0-1.x86_64.rpm": 0,
           "gradaly-aarch64.rpm": 0,
           "gradaly-amd64.deb": 0,
           "gradaly-arm64.deb": 0,
@@ -38,12 +38,43 @@
           "Gradaly-macOS.dmg": 0,
           "Gradaly-Windows-Setup.exe": 0,
           "gradaly-x86_64.rpm": 0,
-          "Gradaly_6.1.1_aarch64.AppImage": 0,
-          "Gradaly_6.1.1_amd64.AppImage": 0,
-          "Gradaly_6.1.1_amd64.deb": 0,
-          "Gradaly_6.1.1_arm64.deb": 0,
-          "Gradaly_6.1.1_universal.dmg": 0,
-          "Gradaly_6.1.1_x64-setup.exe": 0
+          "Gradaly_6.2.0_aarch64.AppImage": 0,
+          "Gradaly_6.2.0_amd64.AppImage": 0,
+          "Gradaly_6.2.0_amd64.deb": 0,
+          "Gradaly_6.2.0_arm64.deb": 0,
+          "Gradaly_6.2.0_universal.dmg": 0,
+          "Gradaly_6.2.0_x64-setup.exe": 0
+        }
+      }
+    },
+    {
+      "version": "6.1.1",
+      "tag": "v6.1.1",
+      "date": "2026-12-08",
+      "notes": "### ✨ Improvements & Privacy\n- **Compact Cloud Share Codes (`sh_...#k=...`)**: Cloud project sharing now copies a compact, non-URL share code (`sh_...#k=...`) by default so email/chat clients do not turn it into a clickable link or rewrite it. Import continues to accept both compact codes and full `https://portal.gradaly.io/?share=...` URLs.\n- **Anonymized License Activation Labels**: Pro license activation now sends a salted one-way SHA-256 hash (`Gradaly (<os>-<12-hex>)`) instead of the local OS username, ensuring zero personal identifiers are transmitted during license checks.",
+      "downloads": {
+        "total": 26,
+        "macos": 6,
+        "windows": 5,
+        "linux": 15,
+        "updated_at": "2026-12-08T15:45:08.149Z",
+        "assets": {
+          "Gradaly-6.1.1-1.aarch64.rpm": 2,
+          "Gradaly-6.1.1-1.x86_64.rpm": 2,
+          "gradaly-aarch64.rpm": 0,
+          "gradaly-amd64.deb": 1,
+          "gradaly-arm64.deb": 0,
+          "Gradaly-Linux-arm64.AppImage": 0,
+          "Gradaly-Linux.AppImage": 0,
+          "Gradaly-macOS.dmg": 1,
+          "Gradaly-Windows-Setup.exe": 1,
+          "gradaly-x86_64.rpm": 0,
+          "Gradaly_6.1.1_aarch64.AppImage": 2,
+          "Gradaly_6.1.1_amd64.AppImage": 3,
+          "Gradaly_6.1.1_amd64.deb": 3,
+          "Gradaly_6.1.1_arm64.deb": 2,
+          "Gradaly_6.1.1_universal.dmg": 5,
+          "Gradaly_6.1.1_x64-setup.exe": 4
         }
       }
     },
@@ -861,6 +892,6 @@
       }
     }
   ],
-  "tag": "v6.1.1",
-  "date": "2026-12-03"
+  "tag": "v6.2.0",
+  "date": "2026-12-08"
 }

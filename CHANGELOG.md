@@ -1,5 +1,13 @@
 # 📋 Gradaly — Release History & Changelog
 
+## [v6.2.0] - 2026-12-08
+
+### What's New
+- **2-Step Empirical Grading Cost Estimation**: Enabled by default when grading multiple copies, Gradaly grades 1 random copy per selected question first to measure actual input/output tokens, pauses to show a per-question and total cost breakdown (Standard & Flex −50%), and lets you continue grading the remaining copies (without re-billing sampled ones) or stop immediately.
+- **Bundled Direct, Azure AI & OpenRouter Vision Pricing Catalog**: Ships with up-to-date default token pricing for 370 provider/model entries across Google Gemini, OpenAI, Anthropic, Azure OpenAI / Azure AI Foundry, and OpenRouter (including GLM-5.x, Qwen-VL, Mistral, and Llama-4). Manual user overrides always take priority and can be edited live inside the grading modal or reset to catalog defaults in 1 click.
+- **AI Interactions History Tab**: Inspect every AI interaction (batch grading runs grouped into expandable sessions, Rubric Assistant chats, prompt audits, benchmarks) with model, token usage, and exact cost in the AI Usage & Costs modal.
+- **Multi-Workspace Management & Storage Guide**: Organize projects across multiple local workspace folders via the Welcome Screen **Switch** menu, with an always-visible workspace indicator, missing-folder recovery banner, first-launch local storage explanation, and updated User Manual in all 10 languages.
+
 ## [v6.0.3] - 2026-12-03
 
 ### Improvements & Fixes

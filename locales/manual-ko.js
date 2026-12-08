@@ -53,7 +53,8 @@ window.GRADALY_MANUAL_I18N.ko = {
                 "<strong>시험 프로젝트(<code>Exam</code> 배지)란 무엇인가요?</strong> 시험 프로젝트는 교수자가 학생들의 지필 답안지를 수거하여 PDF로 스캔한 뒤 수강생 전체를 평가하는 <strong>정규 중간·기말고사 및 각종 지필 평가</strong>를 위해 설계되었습니다. 상단 바에는 <strong>6개의 전용 워크플로 탭</strong>이 제공됩니다: <code>1. 캔버스 및 문항</code>, <code>2. 수강생</code>, <code>3. 답안지</code>, <code>4. 매칭</code>, <code>5. 채점</code>, <code>6. 요약 및 통계</code>.",
                 "<strong>100% 수동 모드 또는 AI 보조 모드:</strong> Gradaly에서 시험을 채점하기 위해 AI API 키가 <strong>필수인 것은 아닙니다</strong>. 설치 즉시 <strong>100% 수동 모드</strong>로 작동하며, 빠른 키보드 단축키(<code>1–9</code>로 채점 항목 체크/해제, <code>J</code>/<code>K</code>로 학생 간 이동), 채점 항목 배점 변경 시 전체 수강생 점수 실시간 재계산, 풍부한 Markdown 및 KaTeX 수식 피드백을 모두 사용할 수 있습니다. 원할 때 언제든 AI API 키를 연결하면 최종 결정권을 교수자가 온전히 유지하면서도 <strong>AI 루브릭 어시스턴트</strong>와 <strong>멀티모달 AI 사전 채점</strong> 기능을 활성화할 수 있습니다.",
                 "<strong>UI 언어와 독립된 프로젝트 전용 언어:</strong> 새 프로젝트를 만들 때 <strong>프로젝트 언어</strong>(한국어, 영어, 프랑스어, 독일어 등)를 명시적으로 선택할 수 있으며, 상단 프로젝트 이름 옆의 국기 배지나 <strong>프로젝트 AI 설정</strong>에서 언제든 확인하거나 변경할 수 있습니다. Gradaly 데스크톱 인터페이스를 다른 언어로 사용하더라도 이 설정이 생성되는 채점 기준표, AI 채점 지침, 학생 피드백 및 모든 내보내기(주석 PDF, Excel, Moodle CSV, QR 확인증, 웹 포털, QR 연습 모드)에 적용됩니다.",
-                "<strong>시작 화면(Welcome Screen)</strong>에서 <strong>새 프로젝트(New project)</strong>를 클릭하고 <strong>시험 프로젝트(Exam Project — 교수자 채점용)</strong>를 선택하거나, <strong>데모 프로젝트 생성 → 시험 프로젝트</strong>를 클릭하여 20부의 손글씨 학생 답안지와 모범 답안이 완비된 물리학 시험 예제를 즉시 살펴보세요."
+                "<strong>시작 화면(Welcome Screen)</strong>에서 <strong>새 프로젝트(New project)</strong>를 클릭하고 <strong>시험 프로젝트(Exam Project — 교수자 채점용)</strong>를 선택하거나, <strong>데모 프로젝트 생성 → 시험 프로젝트</strong>를 클릭하여 20부의 손글씨 학생 답안지와 모범 답안이 완비된 물리학 시험 예제를 즉시 살펴보세요.",
+                "<strong>작업 공간 및 프로젝트 저장 위치 (중요):</strong> 기본적으로 Gradaly는 모든 프로젝트를 로컬 <code>Documents/Gradaly</code> 폴더에 저장하며, 시작 화면 상단(및 열린 프로젝트 헤더)에 활성 작업 공간 경로를 항상 표시합니다. <strong>Finder나 Windows 탐색기에서 내부 프로젝트 하위 폴더의 이름을 수동으로 변경하거나 이동 또는 삭제하지 마세요</strong> — 그렇게 하면 Gradaly에서 프로젝트가 사라집니다. 항상 Gradaly 내장 <strong>이름 변경</strong>, <strong>복제</strong>, <strong>삭제</strong> 버튼을 사용하세요. 또한 시작 화면의 <strong>전환</strong> 버튼(<code>기존 폴더 열기...</code>, <code>새 작업 공간 만들기...</code>, 최근 작업 공간, <code>기본 폴더로 돌아가기</code>)으로 <strong>여러 작업 공간</strong>(예: 학년도, 학기 또는 과목별 폴더)을 관리할 수 있습니다. 사용자 지정 작업 공간 폴더가 이동되거나 외장 드라이브가 분리되면 Gradaly가 경고를 표시하며 <strong>폴더 찾기</strong>를 통해 한 번의 클릭으로 다시 연결할 수 있습니다. 전역 설정(API 키, Pro 라이선스, UI 언어)은 모든 작업 공간에서 공유됩니다."
             ],
             screenshots: [
                 {
@@ -79,8 +80,8 @@ window.GRADALY_MANUAL_I18N.ko = {
                     desc: "별도의 스캔 작업 없이도 내장된 영어·프랑스어 시험 데모를 통해 전체 평가 워크플로를 즉시 체험할 수 있습니다."
                 },
                 {
-                    title: "Documents/Gradaly 내 100% 로컬 파일 보관",
-                    desc: "모든 PDF, 수강생 명단 및 채점 데이터는 강제 클라우드 업로드 없이 내 컴퓨터의 일반 폴더에 안전하게 보관됩니다."
+                    title: "다중 작업 공간 로컬 저장소",
+                    desc: "프로젝트는 로컬(기본값: Documents/Gradaly)에 저장되며 학년도·과목별로 작업 공간을 전환할 수 있습니다. 이름 변경·삭제는 Finder/탐색기가 아닌 항상 Gradaly 내에서 수행하세요."
                 }
             ]
         },

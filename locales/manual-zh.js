@@ -53,7 +53,8 @@ window.GRADALY_MANUAL_I18N.zh = {
                 "<strong>什么是考试项目（带有 <code>Exam</code> 徽标）？</strong> 考试项目专为教师统一收取纸质答卷、扫描为 PDF 并对全班进行评阅的书面评价场景而设计——涵盖<strong>期中、期末考试以及各类随堂书面考核</strong>。顶部导航栏提供 <strong>6 个专属工作流标签页</strong>：<code>1. 试卷模板与题目</code>、<code>2. 学生名单</code>、<code>3. 答卷管理</code>、<code>4. 答卷匹配</code>、<code>5. 评阅工作台</code> 以及 <code>6. 统计与导出</code>。",
                 "<strong>100% 人工评阅模式或 AI 辅助模式：</strong> 在 Gradaly 中评阅试卷<strong>并非必须</strong>配置 AI API 密钥。软件开箱即支持<strong>100% 人工评阅模式</strong>，配备高速键盘快捷键（按数字键 <code>1–9</code> 勾选或取消评分项，按 <code>J</code>/<code>K</code> 键切换上下份学生答卷）、调整评分项分值后全班成绩自动动态重算，以及支持 Markdown 与 KaTeX 数学公式的丰富评语。当您需要时，随时可连接 AI API 密钥以启用 <strong>AI 评分细则助手</strong>与<strong>多模态 AI 预评阅</strong>，同时始终由教师保留最终人工复核与裁定权。",
                 "<strong>独立于界面语言的项目专属语言：</strong> 新建项目时可明确指定<strong>项目语言</strong>（简体中文、英语、法语、德语、西班牙语等）——也可随时点击顶部项目名称旁的国旗徽章或在<strong>项目 AI 设置</strong>中修改。即使您的 Gradaly 桌面界面使用其他语言，该设置也会统一控制生成的评分标准、AI 评阅指令、学生反馈及所有导出内容（带批注 PDF、Excel、Moodle CSV、二维码回执、网页端门户及二维码练习模式）。",
-                "在<strong>欢迎界面</strong>中，点击<strong>新建项目</strong>并选择<strong>考试项目（扫描答卷评阅）</strong>；或者点击<strong>创建演示项目 → 考试演示</strong>，直接体验包含 20 份手写学生答卷与完整参考答案的大学物理考试示例项目。"
+                "在<strong>欢迎界面</strong>中，点击<strong>新建项目</strong>并选择<strong>考试项目（扫描答卷评阅）</strong>；或者点击<strong>创建演示项目 → 考试演示</strong>，直接体验包含 20 份手写学生答卷与完整参考答案的大学物理考试示例项目。",
+                "<strong>工作区与项目存储位置（重要）：</strong>默认情况下，Gradaly 会将您的所有项目保存在本地的 <code>Documents/Gradaly</code> 文件夹中，并在欢迎界面顶部（以及打开项目的标题栏中）持续显示当前工作区的路径。<strong>请勿在访达（Finder）或 Windows 文件资源管理器中手动重命名、移动或删除其中的项目子文件夹</strong> — 否则项目将从 Gradaly 中消失；请始终使用 Gradaly 内置的<strong>重命名</strong>、<strong>复制</strong>或<strong>删除</strong>按钮。您还可以通过欢迎界面上的<strong>切换</strong>按钮管理<strong>多个工作区</strong>（例如按学年、学期或课程划分文件夹：<code>打开现有文件夹...</code>、<code>创建新工作区...</code>、最近使用的工作区或<code>恢复默认文件夹</code>）。如果自定义工作区文件夹被移动或所在外接硬盘已断开，Gradaly 会发出提醒，并允许您点击<strong>定位文件夹</strong>一键重新连接。全局设置（API 密钥、Pro 许可证、界面语言）在所有工作区之间共享。"
             ],
             screenshots: [
                 {
@@ -79,8 +80,8 @@ window.GRADALY_MANUAL_I18N.zh = {
                     desc: "无需扫描任何文件，即可利用内置的英语或法语考试演示项目完整体验全流程。"
                 },
                 {
-                    title: "100% 本地存储于 Documents/Gradaly",
-                    desc: "所有 PDF 答卷、学生名单和评分记录均以透明文件夹形式保存在本机——零强制云存储。"
+                    title: "多工作区本地存储",
+                    desc: "项目本地保存（默认 Documents/Gradaly），支持按学年或课程切换工作区。请始终在 Gradaly 内重命名或删除项目，切勿在访达/资源管理器中手动修改。"
                 }
             ]
         },
