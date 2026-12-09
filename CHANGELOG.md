@@ -1,36 +1,312 @@
 # 📋 Gradaly — Release History & Changelog
 
+## [v6.2.1] - 2026-12-09
+
+### What's New & Improved
+- **Much Faster Automatic Student Name Matching on Windows**: Offline name recognition on scanned exam papers is now dramatically faster on Windows, matching the responsiveness of macOS.
+- **Faster Batch Matching on Both macOS and Windows**: Gradaly now processes multiple student headers at the same time in the background, noticeably reducing waiting time when matching large classes.
+- **OpenRouter Regional Routing (EU / US) & Zero Data Retention Option**: Choose between Global/US and European (EU / EEA / UK / Switzerland) processing endpoints in Settings, and optionally enforce Zero Data Retention (ZDR) routing.
+- **Direct Azure AI Foundry / Azure OpenAI Support & Institutional Cloud Guide**: Seamless connection to Azure AI Foundry / Azure OpenAI endpoints under University Server, plus clear guidance in Settings and the User Manual (10 languages) for European institutional clouds (OpenRouter EU, Azure AI Foundry, Google Vertex AI, and Amazon Bedrock).
+
 ## [v6.2.0] - 2026-12-08
 
 ### What's New
-- **2-Step Empirical Grading Cost Estimation**: Enabled by default when grading multiple copies, Gradaly grades 1 random copy per selected question first to measure actual input/output tokens, pauses to show a per-question and total cost breakdown (Standard & Flex −50%), and lets you continue grading the remaining copies (without re-billing sampled ones) or stop immediately.
-- **Bundled Direct, Azure AI & OpenRouter Vision Pricing Catalog**: Ships with up-to-date default token pricing for 370 provider/model entries across Google Gemini, OpenAI, Anthropic, Azure OpenAI / Azure AI Foundry, and OpenRouter (including GLM-5.x, Qwen-VL, Mistral, and Llama-4). Manual user overrides always take priority and can be edited live inside the grading modal or reset to catalog defaults in 1 click.
-- **AI Interactions History Tab**: Inspect every AI interaction (batch grading runs grouped into expandable sessions, Rubric Assistant chats, prompt audits, benchmarks) with model, token usage, and exact cost in the AI Usage & Costs modal.
-- **Multi-Workspace Management & Storage Guide**: Organize projects across multiple local workspace folders via the Welcome Screen **Switch** menu, with an always-visible workspace indicator, missing-folder recovery banner, first-launch local storage explanation, and updated User Manual in all 10 languages.
+- **Step-by-Step Grading Cost Estimate**: Enabled by default when grading multiple copies, Gradaly grades one sample copy per selected question first, shows you the estimated cost for the rest of the batch (including Standard and Flex options), and lets you continue or stop right away — without ever grading the sample copies twice.
+- **Built-In Model Pricing & Live Editing**: Includes up-to-date default pricing for major AI providers and popular vision models. You can view, edit, or override prices directly before launching a grading run, and reset to defaults in one click.
+- **AI Activity History**: Review your recent AI interactions (batch grading runs, rubric assistant sessions, and checks) with the model used and estimated cost in one place.
+- **Multiple Workspaces & Storage Guide**: Organize your projects into separate folders (for example by academic year or course) directly from the Welcome Screen, with a clear indicator of your active folder, recovery options if a folder is moved, and an updated User Manual in all 10 languages.
+
+## [v6.1.1] - 2026-12-08
+
+### Improvements & Privacy
+- **Compact Share Codes**: Cloud project sharing now produces a short, easy-to-copy code so email and chat apps don't accidentally alter links when you collaborate with colleagues.
+- **Enhanced License Privacy**: License activation no longer transmits your computer's local username.
+
+## [v6.1.0] - 2026-12-04
+
+### New Features
+- **Excel Student Roster Import**: Import your class list directly from Excel workbooks (including multi-sheet files) in addition to CSV files, with automatic column detection.
+- **Per-Student Exam Variables**: Use extra columns from your class roster inside your question instructions and criteria to grade individualized or parameterized exams, while keeping student identity fields strictly private.
+
+## [v6.0.4] - 2026-12-03
+
+### New Features
+- **Convert an Exam into a Practice (QR) Activity**: Turn any Exam project into a self-assessment Practice (QR) project in one click, reusing your questions, zones, rubrics, and reference solution without carrying over student data.
+- **Flexible Question & Photo Zones in Practice Mode**: Combine multiple question statement areas with a dedicated photo answer box featuring clear corner framing markers on printable QR sheets.
 
 ## [v6.0.3] - 2026-12-03
 
 ### Improvements & Fixes
-- **Linux PDF Rendering Fix (WebKitGTK 2.46+ / AMD & Mesa)**: Enabled `WEBKIT_SKIA_ENABLE_CPU_RENDERING=1` by default on Linux to prevent blank white scanned PDF pages in Copies and Grading on modern WebKitGTK (Arch, CachyOS, Fedora 41+, Ubuntu 24.10+) while keeping full DMA-BUF GPU compositing speed for the UI.
-- **Dedicated Grading Archives Modal & Full-Width Comparison Tab (Pro)**:
-  - Managing grading archives (create, rename, restore with automatic safety backup, delete) now lives in a dedicated modal accessible from any tab via the Archive button in the project header bar.
-  - The **Comparison** tab now uses 100% of the screen width for pairwise statistics, scatter plots, and discrepancy tables, with a one-click "Manage archives" shortcut and direct "Compare" action from each archive.
-- **Smarter CSV Student Import**:
-  - **Headerless CSV support**: Automatically detects CSV files without a header row, preserves the first row as a student entry, numbers columns with sample values in dropdowns, and infers columns from content (with a manual toggle).
-  - **Combined Full-Name column**: Automatically detects or lets you enable single-column "Full Name" mode with live preview and smart splitting (`Auto` for comma/`UPPERCASE` surnames, `Last First`, `First Last`, or `Do not split`).
-  - **Privacy-first extra columns (opt-in)**: Unmapped CSV columns are ignored by default (keeping student rosters clean and GDPR-friendly), with a one-click option to keep extra columns for Excel export without duplicating mapped fields.
+- **Linux PDF Display Fix**: Fixed an issue on some modern Linux systems where scanned exam pages could appear blank in Copies and Grading.
+- **Dedicated Grading Archives & Full-Width Comparison (Pro)**: Manage grading snapshots from a dedicated dialog accessible from any tab, and enjoy a full-width Comparison view for side-by-side statistics and discrepancy analysis.
+- **Smarter CSV Student Import**: Added support for headerless CSV files, automatic full-name column splitting, and cleaner opt-in handling of extra columns.
 
 ## [v6.0.1] - 2026-12-02
 
-### What's New in Gradaly v6.0.1
-- **Linux GPU Acceleration & Wayland Performance (AMD / Intel Mesa)**: Re-enabled WebKitGTK hardware GPU compositing and native Wayland support on modern Linux desktops (such as CachyOS, Arch, Fedora, and Ubuntu on AMD Radeon / Strix Halo and Intel GPUs), keeping automatic DMA-BUF fallback only for proprietary NVIDIA drivers.
-- **Fixed Blank PDF Pages Under Linux GPU Compositing**: Switched Linux WebKitGTK PDF page display to offscreen-rendered `<img>` Blob URLs so student copies never turn blank when switching between the Copies and Grading tabs while preserving smooth GPU-accelerated scrolling and UI responsiveness.
+### Improvements
+- **Smoother Linux Graphics Performance**: Improved display responsiveness and rendering smoothness on modern Linux desktops.
 
 ## [v6.0.0] - 2026-11-30
 
-### What's New in Gradaly v6.0.0
-- **Grading Archives & Pairwise Comparison (Gradaly Pro)**: Save lightweight, named snapshots of your questions, rubrics, and gradings without duplicating PDFs, restore any archive safely (with optional automatic backup and defensive handling of added/removed copies), and compare one or more AI models against each other or benchmark a manual teacher grading against an AI grading with Pearson r, Spearman ρ, MAE, RMSE, bias, Cohen's κ per criterion, interactive scatter/difference plots, and standalone HTML report export (with Anonymous Mode).
-- **Share & Import Grading Archives**: Optionally include grading archives (`snapshots/`) in `.gradaly` local exports and encrypted Cloud shares, with non-destructive collision-safe merging on import.
-- **Graded Question Protection Warnings**: Added an in-place warning banner and explicit confirmation dialogs in the Questions & Rubric editor before deleting questions, deleting criteria, or overwriting a rubric that already has graded copies.
-- **Complete 10-Language Localization**: Updated all 10 UI languages (`fr`, `en`, `nl`, `de`, `es`, `it`, `tr`, `zh`, `ja`, `ko`) with 100% coverage for the new Archives & Comparison view and recent UI improvements.
+### New Features
+- **Grading Archives & Comparison (Pro)**: Save named snapshots of your rubrics and gradings at any point, restore previous versions safely, and compare two grading runs side-by-side with correlation, agreement statistics, and discrepancy tables.
 
+## [v5.0.2] - 2026-11-30
+
+### Improvements
+- **Adaptive Layout for Smaller Screens**: Improved top navigation bar responsiveness so Settings, AI Usage, and Shortcuts remain easy to reach at all window sizes and text zoom levels.
+
+## [v5.0.1] - 2026-11-24
+
+### Fixes
+- **Smoother PDF Scrolling**: Fixed rapid scrolling stutter and high CPU usage when flipping quickly through multi-page exam booklets.
+
+## [v5.0.0] - 2026-11-19
+
+### New Features
+- **AI Benchmark & Test Suites**: Save validated exam copies as reusable test cases to compare grading accuracy and consistency across different AI models.
+- **Mutually Exclusive Criteria (OR Groups)**: Group alternative criteria (such as partial credit vs. full credit) so checking one automatically unchecks the others.
+- **Local AI Usage & Cost Dashboard**: Track your local AI token usage and estimated costs over time, with charts and CSV export.
+
+## [v4.6.0] - 2026-11-19
+
+### New Features
+- **Independent Project Language**: Set a dedicated language per project (used for rubrics, AI feedback, annotated PDFs, and student portals) independently of the app's interface language.
+- **Expanded Python Calculation Support**: Extended optional Python-assisted math verification to additional AI providers.
+
+## [v4.5.0] - 2026-11-18
+
+### New Features
+- **10-Language Interface & Exports**: Full localization across 10 languages for the desktop app, student portals, annotated PDFs, and AI feedback.
+- **Localized Demo Projects**: Built-in demo projects now load directly in your chosen language with complete sample copies and rubrics.
+- **International Script Support in PDFs**: Seamless rendering of accented, European, and Asian scripts in exported annotated PDFs and QR slips.
+
+## [v4.4.0] - 2026-11-17
+
+### New Features & Improvements
+- **Optional Python Calculation Support**: Enable server-side Python calculation checks during rubric design and grading for math-heavy exams, with a one-click compatibility check.
+- **AI Query Inspector & Statement Source Option**: Inspect the exact image and instructions sent to the AI on any question, and choose whether the question statement comes from each student's copy or the blank exam template.
+- **Instant Cancel & Custom Export Filenames**: Stop a single-question AI grading run anytime and customize exported PDF filenames with student and project fields.
+
+## [v4.3.0] - 2026-11-15
+
+### New Features
+- **Moodle Gradebook & Assignment Export**: Export grades and feedback directly for Moodle Gradebook, or automatically fill in an existing Moodle Assignment offline grading worksheet.
+- **Direct Student Portal Links in Moodle**: Optionally include each student's personal online copy link directly inside Moodle's feedback comments.
+
+## [v4.2.0] - 2026-11-14
+
+### New Features & Improvements
+- **Much Faster Online Copy Publishing**: Dramatically reduced sync times when publishing graded copies to the student web portal for large exams.
+- **Full Keyboard Navigation & Grading Shortcuts**: Navigate across students, questions, and pages with the keyboard, toggle criteria with number keys, and press `?` anytime to view all shortcuts.
+- **High-Resolution Scan Optimization**: Automatically detects oversized scans on import and offers one-click optimization to keep projects fast and lightweight.
+- **Faster Student Email Delivery**: Significantly faster batch email sending for large cohorts, with test mode and safe resume.
+- **Faster Team Sharing & Anomaly Detection**: Improved speed and reliability when sharing large projects, plus optional flagging of unusual grading cases.
+
+## [v4.1.0] - 2026-11-11
+
+### New Features & Improvements
+- **Copy Integrity Check & Page Thumbnails**: Quickly spot missing, extra, swapped, or upside-down pages across scanned exam booklets before grading.
+
+## [v4.0.3] - 2026-11-11
+
+### Improvements & Fixes
+- **More Reliable License Activation**: Improved institutional license activation reliability and network diagnostics on campus networks.
+
+## [v4.0.2] - 2026-11-07
+
+### Improvements
+- **Terms of Use & Compliance Notice**: Added a clear first-launch terms and privacy notice outlining data handling and educational compliance.
+
+## [v4.0.1] - 2026-11-04
+
+### Fixes
+- **Safer Question Deletion**: Fixed an issue so deleting a question cleanly updates all saved gradings without affecting other questions.
+
+## [v4.0.0] - 2026-10-26
+
+### Major Release
+- **2-in-1 Exam Grading & Practice (QR) Mode**: Gradaly now includes both **Exam Mode** (for teachers grading scanned exams) and **Practice Mode** (printable QR exercise sheets where students snap a photo of their handwritten work for instant formative feedback).
+
+## [v3.0.2] - 2026-10-24
+
+### New Features & Improvements
+- **Automatic Copy Alignment**: Automatically detects and corrects slight scanner shifts, rotation, or printer scaling differences between student copies and the blank exam template.
+
+## [v3.0.1] - 2026-10-23
+
+### Improvements
+- **Adjustable Text Size**: Scale the interface and grading text size from 90% to 130% in Settings for comfortable reading on any screen.
+
+## [v3.0.0] - 2026-10-23
+
+### Major Release
+- **Collaborative Team Grading & Selective Merge (Pro)**: Share an exam project (complete or lightweight) with teaching assistants via file or encrypted link, and selectively merge rubrics and gradings back into your project with automatic safety backups.
+
+## [v2.1.2] - 2026-10-21
+
+### Improvements
+- **Multi-Page Vertical Web Viewer**: Student web exports and online portals now display all pages stacked vertically, making multi-page answers effortless to read.
+
+## [v2.1.1] - 2026-10-19
+
+### Improvements
+- **Crisper, Lighter Annotated PDFs**: Exported student grading reports and mathematical formulas are now sharper and much smaller in file size.
+
+## [v2.1.0] - 2026-10-17
+
+### New Features
+- **Multi-Provider AI Support**: Added support for Anthropic Claude, OpenAI, OpenRouter, university-hosted servers, and local AI servers in addition to Google Gemini.
+- **Broader Linux Compatibility**: Improved compatibility across modern Linux distributions.
+
+## [v2.0.1] - 2026-10-13
+
+### Improvements
+- **More Resilient AI Grading**: Improved automatic retry handling during temporary network hiccups or complex math questions.
+
+## [v2.0.0] - 2026-10-13
+
+### Major Release
+- **Encrypted Student Web Portal & QR Slips**: Publish graded copies online with end-to-end encryption and distribute personal access links or printable QR slips to students.
+- **AI Rubric Assistant**: Co-design and refine your grading criteria interactively with AI.
+
+## [v1.0.27] - 2026-10-13
+
+### Improvements
+- **Drag-and-Drop in Rubric Assistant**: Drop reference PDFs or images directly into the AI Rubric Assistant chat.
+
+## [v1.0.26] - 2026-10-12
+
+### Improvements
+- General stability improvements and minor fixes.
+
+## [v1.0.25] - 2026-10-10
+
+### Improvements
+- **Natural Question Ordering**: Questions now appear in natural page-and-position order across navigation and batch grading dialogs.
+
+## [v1.0.24] - 2026-10-10
+
+### New Features & Improvements
+- **Live Remaining Time Estimate**: See elapsed time and estimated remaining duration during batch AI grading.
+- **Crisp Math Formula Rendering**: Improved display of mathematical expressions in criteria, justifications, and student feedback.
+
+## [v1.0.23] - 2026-10-08
+
+### Improvements
+- General stability improvements and minor fixes.
+
+## [v1.0.22] - 2026-10-08
+
+### New Features
+- **Interactive Rubric Assistant & Reference Solution Testing**: Draft and refine grading criteria in a conversation with AI and verify your rubric against your own reference solution.
+
+## [v1.0.21] - 2026-09-30
+
+### New Features
+- **Academic Licensing Program**: Added streamlined Pro license activation for partner universities.
+
+## [v1.0.20] - 2026-09-26
+
+### Improvements
+- **Streamlined Question Navigation**: Added a compact question selector above the exam canvas for faster switching between questions.
+
+## [v1.0.19] - 2026-09-25
+
+### Improvements
+- **Safer Copy Management**: Centralized scanned copy deletion inside the Copies tab to prevent accidental removals while grading.
+
+## [v1.0.18] - 2026-09-24
+
+### Improvements
+- **Clearer Grading Protection Options**: Clarified options to protect existing grades, feedback, and justifications when running AI grading.
+
+## [v1.0.17] - 2026-09-24
+
+### Improvements
+- **Granular Overwrite Controls**: Independently choose whether AI grading should preserve existing criteria, feedback, or justifications.
+
+## [v1.0.16] - 2026-09-24
+
+### New Features
+- **Dedicated Copies Tab**: Separated PDF copy import and management into its own dedicated workflow tab with clear status indicators.
+
+## [v1.0.15] - 2026-09-23
+
+### New Features
+- **Encrypted Student Consultation Portal**: Added interactive online viewing of graded exam copies protected by end-to-end encryption.
+
+## [v1.0.14] - 2026-09-22
+
+### Improvements
+- **Smoother Navigation Between Tabs**: Automatically preserves your current student and question selection when switching between tabs.
+
+## [v1.0.13] - 2026-09-22
+
+### New Features
+- **Project-Wide AI Prompt Settings**: Configure global grading instructions, feedback tone, and language preferences once for the entire project.
+
+## [v1.0.12] - 2026-09-21
+
+### Improvements
+- **High-Definition Fast PDF Export**: Greatly accelerated annotated PDF generation with crisp print-ready output.
+
+## [v1.0.11] - 2026-09-19
+
+### Improvements
+- General stability improvements and minor fixes.
+
+## [v1.0.10] - 2026-09-19
+
+### New Features
+- **Offline Handwriting Recognition on macOS**: Fast, fully offline recognition of handwritten student names and IDs on macOS.
+
+## [v1.0.9] - 2026-09-17
+
+### New Features
+- **Flexible Grading Modes & Cost Control**: Choose between direct Standard grading and discounted asynchronous Flex batch grading before launching a run.
+
+## [v1.0.8] - 2026-09-16
+
+### Improvements
+- **Portable Projects**: Projects are now fully self-contained and easy to move or back up.
+
+## [v1.0.7] - 2026-09-15
+
+### New Features
+- **Replace Exam Template Anytime**: Update the blank exam PDF template of an open project without losing your questions or rubric.
+
+## [v1.0.6] - 2026-09-15
+
+### New Features
+- **Per-Question Maximum Score**: Define a maximum score per question with automatic score clamping.
+
+## [v1.0.5] - 2026-09-14
+
+### New Features
+- **Bulk Annotated PDF Export (ZIP)**: Export all students' annotated copies in one click with a clear summary cover page.
+
+## [v1.0.4] - 2026-09-11
+
+### Improvements
+- Added Pro license activation and Linux display compatibility fixes.
+
+## [v1.0.3] - 2026-09-11
+
+### Improvements
+- General stability improvements and minor fixes.
+
+## [v1.0.2] - 2026-09-11
+
+### New Features
+- **Automatic Student-to-Copy Matching**: Added automatic matching of scanned copies against your class roster, with offline recognition and one-click reset.
+
+## [v1.0.1] - 2026-09-10
+
+### Improvements
+- **Universal macOS Support**: Native support for both Apple Silicon and Intel Macs, plus compatibility fixes.
+
+## [v1.0.0] - 2026-09-09
+
+### Initial Release
+- First public desktop release of Gradaly.
