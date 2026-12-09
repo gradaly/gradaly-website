@@ -1,5 +1,10 @@
 # 📋 Gradaly — Release History & Changelog
 
+## [v6.2.2] - 2026-12-09
+
+### What's Improved
+- **High-Accuracy Offline Handwriting Recognition on Windows & Linux**: Upgraded the built-in offline name-matching engine on Windows and Linux to accurately read handwritten student names and IDs right out of the box — matching macOS recognition quality with zero cloud calls and no extra setup required.
+
 ## [v6.2.1] - 2026-12-09
 
 ### What's New & Improved
