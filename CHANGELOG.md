@@ -1,5 +1,13 @@
 # 📋 Gradaly — Release History & Changelog
 
+## [v6.2.4] - 2026-12-09
+
+### New Features
+- **Automatic Canvas-Page Prefixing on Import**: When your exam canvas starts with unscanned question pages (making student copies or your reference solution shorter than the canvas), Gradaly now automatically detects the page difference during bulk scan splitting, individual PDF import, and reference solution import, and offers to prepend the missing canvas pages so every stored PDF matches the canvas page numbering.
+
+### Bug Fixes
+- **Reliable Answer-Zone Centering in Grading**: Clicking any question in **Question Overview** (including Question 1 or re-clicking the currently selected question) now always centers the PDF viewer directly on the student's answer box.
+
 ## [v6.2.3] - 2026-12-09
 
 ### Improvements

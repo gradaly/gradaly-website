@@ -1,18 +1,18 @@
 [
   {
-    "version": "6.2.3",
-    "tag": "v6.2.3",
+    "version": "6.2.4",
+    "tag": "v6.2.4",
     "date": "2026-12-09",
-    "notes": "### Improvements\n- **Unified 100% Offline Student Matching Across All Platforms**: Gradaly now uses a single built-in high-accuracy offline handwriting recognition engine across macOS, Windows, and Linux.\n- **Simplified Matching Experience & Strict Privacy by Design**: Removed the OCR engine selector and cloud AI Vision matching option from the Matching tab—simply click **Auto-match Copies** for instant, zero-cost, 100% offline name recognition where student identities never leave your computer.",
+    "notes": "### New Features\n- **Automatic Canvas-Page Prefixing on Import**: When your exam canvas starts with unscanned question pages (making student copies or your reference solution shorter than the canvas), Gradaly now automatically detects the page difference during bulk scan splitting, individual PDF import, and reference solution import, and offers to prepend the missing canvas pages so every stored PDF matches the canvas page numbering.\n\n### Bug Fixes\n- **Reliable Answer-Zone Centering in Grading**: Clicking any question in **Question Overview** (including Question 1 or re-clicking the currently selected question) now always centers the PDF viewer directly on the student's answer box.",
     "downloads": {
       "total": 0,
       "macos": 0,
       "windows": 0,
       "linux": 0,
-      "updated_at": "2026-12-09T13:06:58.509Z",
+      "updated_at": "2026-12-09T15:17:55.720Z",
       "assets": {
-        "Gradaly-6.2.3-1.aarch64.rpm": 0,
-        "Gradaly-6.2.3-1.x86_64.rpm": 0,
+        "Gradaly-6.2.4-1.aarch64.rpm": 0,
+        "Gradaly-6.2.4-1.x86_64.rpm": 0,
         "gradaly-aarch64.rpm": 0,
         "gradaly-amd64.deb": 0,
         "gradaly-arm64.deb": 0,
@@ -21,12 +21,43 @@
         "Gradaly-macOS.dmg": 0,
         "Gradaly-Windows-Setup.exe": 0,
         "gradaly-x86_64.rpm": 0,
-        "Gradaly_6.2.3_aarch64.AppImage": 0,
-        "Gradaly_6.2.3_amd64.AppImage": 0,
-        "Gradaly_6.2.3_amd64.deb": 0,
-        "Gradaly_6.2.3_arm64.deb": 0,
-        "Gradaly_6.2.3_universal.dmg": 0,
-        "Gradaly_6.2.3_x64-setup.exe": 0
+        "Gradaly_6.2.4_aarch64.AppImage": 0,
+        "Gradaly_6.2.4_amd64.AppImage": 0,
+        "Gradaly_6.2.4_amd64.deb": 0,
+        "Gradaly_6.2.4_arm64.deb": 0,
+        "Gradaly_6.2.4_universal.dmg": 0,
+        "Gradaly_6.2.4_x64-setup.exe": 0
+      }
+    }
+  },
+  {
+    "version": "6.2.3",
+    "tag": "v6.2.3",
+    "date": "2026-12-09",
+    "notes": "### Improvements\n- **Unified 100% Offline Student Matching Across All Platforms**: Gradaly now uses a single built-in high-accuracy offline handwriting recognition engine across macOS, Windows, and Linux.\n- **Simplified Matching Experience & Strict Privacy by Design**: Removed the OCR engine selector and cloud AI Vision matching option from the Matching tab—simply click **Auto-match Copies** for instant, zero-cost, 100% offline name recognition where student identities never leave your computer.",
+    "downloads": {
+      "total": 8,
+      "macos": 1,
+      "windows": 1,
+      "linux": 6,
+      "updated_at": "2026-12-09T15:17:55.722Z",
+      "assets": {
+        "Gradaly-6.2.3-1.aarch64.rpm": 1,
+        "Gradaly-6.2.3-1.x86_64.rpm": 1,
+        "gradaly-aarch64.rpm": 0,
+        "gradaly-amd64.deb": 0,
+        "gradaly-arm64.deb": 0,
+        "Gradaly-Linux-arm64.AppImage": 0,
+        "Gradaly-Linux.AppImage": 0,
+        "Gradaly-macOS.dmg": 0,
+        "Gradaly-Windows-Setup.exe": 0,
+        "gradaly-x86_64.rpm": 0,
+        "Gradaly_6.2.3_aarch64.AppImage": 1,
+        "Gradaly_6.2.3_amd64.AppImage": 1,
+        "Gradaly_6.2.3_amd64.deb": 1,
+        "Gradaly_6.2.3_arm64.deb": 1,
+        "Gradaly_6.2.3_universal.dmg": 1,
+        "Gradaly_6.2.3_x64-setup.exe": 1
       }
     }
   },
