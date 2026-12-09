@@ -1,35 +1,35 @@
 {
-  "version": "6.2.2",
+  "version": "6.2.3",
   "name": "Gradaly v6.1.1",
   "title": "Gradaly v6.1.1",
-  "published_at": "2026-12-08T07:30:19Z",
-  "notes": "### What's Improved\n- **High-Accuracy Offline Handwriting Recognition on Windows & Linux**: Upgraded the built-in offline name-matching engine on Windows and Linux to accurately read handwritten student names and IDs right out of the box — matching macOS recognition quality with zero cloud calls and no extra setup required.",
-  "html_url": "https://github.com/gradaly/gradaly-website/releases/tag/v6.2.2",
+  "published_at": "2026-12-09T12:25:30.976Z",
+  "notes": "### Improvements\n- **Unified 100% Offline Student Matching Across All Platforms**: Gradaly now uses a single built-in high-accuracy offline handwriting recognition engine across macOS, Windows, and Linux.\n- **Simplified Matching Experience & Strict Privacy by Design**: Removed the OCR engine selector and cloud AI Vision matching option from the Matching tab—simply click **Auto-match Copies** for instant, zero-cost, 100% offline name recognition where student identities never leave your computer.",
+  "html_url": "https://github.com/gradaly/gradaly-website/releases/tag/v6.2.3",
   "assets": {
-    "macos": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.2.2_universal.dmg",
-    "windows": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.2.2_x64-setup.exe",
-    "linux_appimage_x86": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.2.2_amd64.AppImage",
-    "linux_appimage_arm": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.2.2_aarch64.AppImage",
-    "linux_deb_x86": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.2.2_amd64.deb",
-    "linux_deb_arm": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.2.2_arm64.deb",
-    "linux_rpm_x86": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly-6.2.2-1.x86_64.rpm",
-    "linux_rpm_arm": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly-6.2.2-1.aarch64.rpm"
+    "macos": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.2.3_universal.dmg",
+    "windows": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.2.3_x64-setup.exe",
+    "linux_appimage_x86": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.2.3_amd64.AppImage",
+    "linux_appimage_arm": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.2.3_aarch64.AppImage",
+    "linux_deb_x86": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.2.3_amd64.deb",
+    "linux_deb_arm": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly_6.2.3_arm64.deb",
+    "linux_rpm_x86": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly-6.2.3-1.x86_64.rpm",
+    "linux_rpm_arm": "https://github.com/gradaly/gradaly-website/releases/latest/download/Gradaly-6.2.3-1.aarch64.rpm"
   },
   "history": [
     {
-      "version": "6.2.2",
-      "tag": "v6.2.2",
+      "version": "6.2.3",
+      "tag": "v6.2.3",
       "date": "2026-12-09",
-      "notes": "### What's Improved\n- **High-Accuracy Offline Handwriting Recognition on Windows & Linux**: Upgraded the built-in offline name-matching engine on Windows and Linux to accurately read handwritten student names and IDs right out of the box — matching macOS recognition quality with zero cloud calls and no extra setup required.",
+      "notes": "### Improvements\n- **Unified 100% Offline Student Matching Across All Platforms**: Gradaly now uses a single built-in high-accuracy offline handwriting recognition engine across macOS, Windows, and Linux.\n- **Simplified Matching Experience & Strict Privacy by Design**: Removed the OCR engine selector and cloud AI Vision matching option from the Matching tab—simply click **Auto-match Copies** for instant, zero-cost, 100% offline name recognition where student identities never leave your computer.",
       "downloads": {
         "total": 0,
         "macos": 0,
         "windows": 0,
         "linux": 0,
-        "updated_at": "2026-12-09T11:34:06.232Z",
+        "updated_at": "2026-12-09T13:06:58.509Z",
         "assets": {
-          "Gradaly-6.2.2-1.aarch64.rpm": 0,
-          "Gradaly-6.2.2-1.x86_64.rpm": 0,
+          "Gradaly-6.2.3-1.aarch64.rpm": 0,
+          "Gradaly-6.2.3-1.x86_64.rpm": 0,
           "gradaly-aarch64.rpm": 0,
           "gradaly-amd64.deb": 0,
           "gradaly-arm64.deb": 0,
@@ -38,12 +38,43 @@
           "Gradaly-macOS.dmg": 0,
           "Gradaly-Windows-Setup.exe": 0,
           "gradaly-x86_64.rpm": 0,
-          "Gradaly_6.2.2_aarch64.AppImage": 0,
-          "Gradaly_6.2.2_amd64.AppImage": 0,
-          "Gradaly_6.2.2_amd64.deb": 0,
-          "Gradaly_6.2.2_arm64.deb": 0,
-          "Gradaly_6.2.2_universal.dmg": 0,
-          "Gradaly_6.2.2_x64-setup.exe": 0
+          "Gradaly_6.2.3_aarch64.AppImage": 0,
+          "Gradaly_6.2.3_amd64.AppImage": 0,
+          "Gradaly_6.2.3_amd64.deb": 0,
+          "Gradaly_6.2.3_arm64.deb": 0,
+          "Gradaly_6.2.3_universal.dmg": 0,
+          "Gradaly_6.2.3_x64-setup.exe": 0
+        }
+      }
+    },
+    {
+      "version": "6.2.2",
+      "tag": "v6.2.2",
+      "date": "2026-12-09",
+      "notes": "### What's Improved\n- **High-Accuracy Offline Handwriting Recognition on Windows & Linux**: Upgraded the built-in offline name-matching engine on Windows and Linux to accurately read handwritten student names and IDs right out of the box — matching macOS recognition quality with zero cloud calls and no extra setup required.",
+      "downloads": {
+        "total": 22,
+        "macos": 2,
+        "windows": 4,
+        "linux": 16,
+        "updated_at": "2026-12-09T13:06:58.511Z",
+        "assets": {
+          "Gradaly-6.2.2-1.aarch64.rpm": 1,
+          "Gradaly-6.2.2-1.x86_64.rpm": 2,
+          "gradaly-aarch64.rpm": 1,
+          "gradaly-amd64.deb": 0,
+          "gradaly-arm64.deb": 0,
+          "Gradaly-Linux-arm64.AppImage": 1,
+          "Gradaly-Linux.AppImage": 1,
+          "Gradaly-macOS.dmg": 1,
+          "Gradaly-Windows-Setup.exe": 0,
+          "gradaly-x86_64.rpm": 0,
+          "Gradaly_6.2.2_aarch64.AppImage": 2,
+          "Gradaly_6.2.2_amd64.AppImage": 2,
+          "Gradaly_6.2.2_amd64.deb": 3,
+          "Gradaly_6.2.2_arm64.deb": 3,
+          "Gradaly_6.2.2_universal.dmg": 1,
+          "Gradaly_6.2.2_x64-setup.exe": 4
         }
       }
     },
@@ -955,5 +986,6 @@
     }
   ],
   "tag": "v6.2.2",
-  "date": "2026-12-09"
+  "date": "2026-12-09",
+  "tag_name": "v6.2.3"
 }

@@ -1,5 +1,11 @@
 # 📋 Gradaly — Release History & Changelog
 
+## [v6.2.3] - 2026-12-09
+
+### Improvements
+- **Unified 100% Offline Student Matching Across All Platforms**: Gradaly now uses a single built-in high-accuracy offline handwriting recognition engine across macOS, Windows, and Linux.
+- **Simplified Matching Experience & Strict Privacy by Design**: Removed the OCR engine selector and cloud AI Vision matching option from the Matching tab—simply click **Auto-match Copies** for instant, zero-cost, 100% offline name recognition where student identities never leave your computer.
+
 ## [v6.2.2] - 2026-12-09
 
 ### What's Improved

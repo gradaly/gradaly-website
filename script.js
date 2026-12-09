@@ -129,7 +129,7 @@ const translations = {
         guide_step5_tag: "100% Local Privacy",
         guide_step5_title: "Student Roster (CSV), PDF Splitting & Offline OCR",
         guide_step4_item1_desc: "Import your enrolled student list (IDs, names, emails, groups) from CSV/Excel, slice bulk scanner PDFs into individual booklets, optimize heavy >220 DPI scans to 200 DPI, and audit scan integrity (swapped, 180° upside-down, or missing pages) with 1-click repair.",
-        guide_step5_item2_desc: "Embedded WebAssembly OCR reads handwritten headers 100% offline on your machine to pair each copy with its student.",
+        guide_step5_item2_desc: "Built-in handwriting OCR reads student headers 100% offline on your machine to pair each copy with its student—no cloud required.",
 
         guide_step6_tag: "100% Human or AI-Assisted",
         guide_step6_title: "3-Pane Grading Console & Batch Flex Mode (-50%)",
@@ -450,7 +450,7 @@ const translations = {
         guide_step5_tag: "Confidentialité 100 % Locale",
         guide_step5_title: "Liste d'Étudiants (CSV), Découpage PDF & OCR Hors-Ligne",
         guide_step4_item1_desc: "Importez la liste de votre promotion (matricules, noms, e-mails, groupes) depuis un CSV/Excel, découpez vos scans PDF groupés, optimisez en un clic les scans lourds (>220 DPI) vers 200 DPI, et vérifiez l'intégrité des copies (pages à l'envers, feuilles inversées ou manquantes) avec réparation en 1 clic.",
-        guide_step5_item2_desc: "Le moteur OCR WebAssembly embarqué lit les en-têtes manuscrits 100 % hors-ligne sur votre ordinateur pour relier chaque copie à son étudiant.",
+        guide_step5_item2_desc: "La reconnaissance manuscrite embarquée lit les en-têtes 100 % hors-ligne sur votre ordinateur pour relier chaque copie à son étudiant — sans aucun envoi cloud.",
 
         guide_step6_tag: "100 % Humain ou Assisté par IA",
         guide_step6_title: "Console de Notation à 3 Panneaux & Mode Batch Flex (-50 %)",
