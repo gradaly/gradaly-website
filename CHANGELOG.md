@@ -1,5 +1,14 @@
 # 📋 Gradaly — Release History & Changelog
 
+## [v6.2.5] - 2026-12-10
+
+### Improvements
+- **Higher Accuracy & Near-Zero False Positives in Student Name Matching**:
+  - Restored native **Apple Vision** as the default offline handwriting recognition engine on macOS, with an optional switcher in **Settings → Advanced** (macOS only) to test the cross-platform embedded OCR engine used on Windows and Linux.
+  - Eliminated false matches on exams with short 2- or 3-digit student numbers by requiring name corroboration, while improving recall on cursive names with minor OCR typos.
+  - Enhanced student ID (NOMA / registration number) matching across macOS, Windows, and Linux to automatically rejoin spaced or punctuated digit groups (e.g. `98 59 26 00`) and leverage partial or near-exact long IDs alongside handwritten names.
+  - Improved offline handwriting recognition on Windows and Linux for ultra-wide single-line exam headers.
+
 ## [v6.2.4] - 2026-12-09
 
 ### New Features

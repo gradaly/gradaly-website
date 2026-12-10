@@ -1,18 +1,18 @@
 [
   {
-    "version": "6.2.4",
-    "tag": "v6.2.4",
-    "date": "2026-12-09",
-    "notes": "### New Features\n- **Automatic Canvas-Page Prefixing on Import**: When your exam canvas starts with unscanned question pages (making student copies or your reference solution shorter than the canvas), Gradaly now automatically detects the page difference during bulk scan splitting, individual PDF import, and reference solution import, and offers to prepend the missing canvas pages so every stored PDF matches the canvas page numbering.\n\n### Bug Fixes\n- **Reliable Answer-Zone Centering in Grading**: Clicking any question in **Question Overview** (including Question 1 or re-clicking the currently selected question) now always centers the PDF viewer directly on the student's answer box.",
+    "version": "6.2.5",
+    "tag": "v6.2.5",
+    "date": "2026-12-10",
+    "notes": "### Improvements\n- **Higher Accuracy & Near-Zero False Positives in Student Name Matching**:\n  - Restored native **Apple Vision** as the default offline handwriting recognition engine on macOS, with an optional switcher in **Settings → Advanced** (macOS only) to test the cross-platform embedded OCR engine used on Windows and Linux.\n  - Eliminated false matches on exams with short 2- or 3-digit student numbers by requiring name corroboration, while improving recall on cursive names with minor OCR typos.\n  - Enhanced student ID (NOMA / registration number) matching across macOS, Windows, and Linux to automatically rejoin spaced or punctuated digit groups (e.g. `98 59 26 00`) and leverage partial or near-exact long IDs alongside handwritten names.\n  - Improved offline handwriting recognition on Windows and Linux for ultra-wide single-line exam headers.",
     "downloads": {
       "total": 0,
       "macos": 0,
       "windows": 0,
       "linux": 0,
-      "updated_at": "2026-12-09T15:17:55.720Z",
+      "updated_at": "2026-12-10T08:20:26.364Z",
       "assets": {
-        "Gradaly-6.2.4-1.aarch64.rpm": 0,
-        "Gradaly-6.2.4-1.x86_64.rpm": 0,
+        "Gradaly-6.2.5-1.aarch64.rpm": 0,
+        "Gradaly-6.2.5-1.x86_64.rpm": 0,
         "gradaly-aarch64.rpm": 0,
         "gradaly-amd64.deb": 0,
         "gradaly-arm64.deb": 0,
@@ -21,12 +21,43 @@
         "Gradaly-macOS.dmg": 0,
         "Gradaly-Windows-Setup.exe": 0,
         "gradaly-x86_64.rpm": 0,
-        "Gradaly_6.2.4_aarch64.AppImage": 0,
-        "Gradaly_6.2.4_amd64.AppImage": 0,
-        "Gradaly_6.2.4_amd64.deb": 0,
-        "Gradaly_6.2.4_arm64.deb": 0,
-        "Gradaly_6.2.4_universal.dmg": 0,
-        "Gradaly_6.2.4_x64-setup.exe": 0
+        "Gradaly_6.2.5_aarch64.AppImage": 0,
+        "Gradaly_6.2.5_amd64.AppImage": 0,
+        "Gradaly_6.2.5_amd64.deb": 0,
+        "Gradaly_6.2.5_arm64.deb": 0,
+        "Gradaly_6.2.5_universal.dmg": 0,
+        "Gradaly_6.2.5_x64-setup.exe": 0
+      }
+    }
+  },
+  {
+    "version": "6.2.4",
+    "tag": "v6.2.4",
+    "date": "2026-12-09",
+    "notes": "### New Features\n- **Automatic Canvas-Page Prefixing on Import**: When your exam canvas starts with unscanned question pages (making student copies or your reference solution shorter than the canvas), Gradaly now automatically detects the page difference during bulk scan splitting, individual PDF import, and reference solution import, and offers to prepend the missing canvas pages so every stored PDF matches the canvas page numbering.\n\n### Bug Fixes\n- **Reliable Answer-Zone Centering in Grading**: Clicking any question in **Question Overview** (including Question 1 or re-clicking the currently selected question) now always centers the PDF viewer directly on the student's answer box.",
+    "downloads": {
+      "total": 25,
+      "macos": 4,
+      "windows": 5,
+      "linux": 16,
+      "updated_at": "2026-12-10T08:20:26.366Z",
+      "assets": {
+        "Gradaly-6.2.4-1.aarch64.rpm": 1,
+        "Gradaly-6.2.4-1.x86_64.rpm": 3,
+        "gradaly-aarch64.rpm": 1,
+        "gradaly-amd64.deb": 1,
+        "gradaly-arm64.deb": 0,
+        "Gradaly-Linux-arm64.AppImage": 1,
+        "Gradaly-Linux.AppImage": 0,
+        "Gradaly-macOS.dmg": 1,
+        "Gradaly-Windows-Setup.exe": 0,
+        "gradaly-x86_64.rpm": 0,
+        "Gradaly_6.2.4_aarch64.AppImage": 1,
+        "Gradaly_6.2.4_amd64.AppImage": 4,
+        "Gradaly_6.2.4_amd64.deb": 2,
+        "Gradaly_6.2.4_arm64.deb": 2,
+        "Gradaly_6.2.4_universal.dmg": 3,
+        "Gradaly_6.2.4_x64-setup.exe": 5
       }
     }
   },
