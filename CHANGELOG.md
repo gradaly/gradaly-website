@@ -1,5 +1,12 @@
 # 📋 Gradaly — Release History & Changelog
 
+## [v6.2.6] - 2026-12-10
+
+### Smarter Student Copy Matching & 3-Tier Confidence Review
+- **Combined Name & Student ID Matching**: Automatic copy matching now evaluates handwritten names and student ID numbers together to resolve partial or noisy handwriting much more accurately while avoiding false matches.
+- **New "To Review" Tier**: Copies with moderate certainty are now pre-matched in a dedicated **To review** filter instead of being left completely unassigned, while high-certainty matches stay strictly verified.
+- **1-Click & Keyboard Confirmation**: Review pre-matched copies side-by-side and confirm them instantly with the **Confirm** button or by pressing **Enter** / **V** (automatically advancing to the next copy to review), or switch to a suggested student in one click.
+
 ## [v6.2.5] - 2026-12-10
 
 ### Improvements

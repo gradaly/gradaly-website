@@ -1,18 +1,18 @@
 [
   {
-    "version": "6.2.5",
-    "tag": "v6.2.5",
+    "version": "6.2.6",
+    "tag": "v6.2.6",
     "date": "2026-12-10",
-    "notes": "### Improvements\n- **Higher Accuracy & Near-Zero False Positives in Student Name Matching**:\n  - Restored native **Apple Vision** as the default offline handwriting recognition engine on macOS, with an optional switcher in **Settings → Advanced** (macOS only) to test the cross-platform embedded OCR engine used on Windows and Linux.\n  - Eliminated false matches on exams with short 2- or 3-digit student numbers by requiring name corroboration, while improving recall on cursive names with minor OCR typos.\n  - Enhanced student ID (NOMA / registration number) matching across macOS, Windows, and Linux to automatically rejoin spaced or punctuated digit groups (e.g. `98 59 26 00`) and leverage partial or near-exact long IDs alongside handwritten names.\n  - Improved offline handwriting recognition on Windows and Linux for ultra-wide single-line exam headers.",
+    "notes": "### Smarter Student Copy Matching & 3-Tier Confidence Review\n- **Combined Name & Student ID Matching**: Automatic copy matching now evaluates handwritten names and student ID numbers together to resolve partial or noisy handwriting much more accurately while avoiding false matches.\n- **New \"To Review\" Tier**: Copies with moderate certainty are now pre-matched in a dedicated **To review** filter instead of being left completely unassigned, while high-certainty matches stay strictly verified.\n- **1-Click & Keyboard Confirmation**: Review pre-matched copies side-by-side and confirm them instantly with the **Confirm** button or by pressing **Enter** / **V** (automatically advancing to the next copy to review), or switch to a suggested student in one click.",
     "downloads": {
       "total": 0,
       "macos": 0,
       "windows": 0,
       "linux": 0,
-      "updated_at": "2026-12-10T08:20:26.364Z",
+      "updated_at": "2026-12-11T09:32:29.224Z",
       "assets": {
-        "Gradaly-6.2.5-1.aarch64.rpm": 0,
-        "Gradaly-6.2.5-1.x86_64.rpm": 0,
+        "Gradaly-6.2.6-1.aarch64.rpm": 0,
+        "Gradaly-6.2.6-1.x86_64.rpm": 0,
         "gradaly-aarch64.rpm": 0,
         "gradaly-amd64.deb": 0,
         "gradaly-arm64.deb": 0,
@@ -21,12 +21,43 @@
         "Gradaly-macOS.dmg": 0,
         "Gradaly-Windows-Setup.exe": 0,
         "gradaly-x86_64.rpm": 0,
-        "Gradaly_6.2.5_aarch64.AppImage": 0,
-        "Gradaly_6.2.5_amd64.AppImage": 0,
-        "Gradaly_6.2.5_amd64.deb": 0,
-        "Gradaly_6.2.5_arm64.deb": 0,
-        "Gradaly_6.2.5_universal.dmg": 0,
-        "Gradaly_6.2.5_x64-setup.exe": 0
+        "Gradaly_6.2.6_aarch64.AppImage": 0,
+        "Gradaly_6.2.6_amd64.AppImage": 0,
+        "Gradaly_6.2.6_amd64.deb": 0,
+        "Gradaly_6.2.6_arm64.deb": 0,
+        "Gradaly_6.2.6_universal.dmg": 0,
+        "Gradaly_6.2.6_x64-setup.exe": 0
+      }
+    }
+  },
+  {
+    "version": "6.2.5",
+    "tag": "v6.2.5",
+    "date": "2026-12-10",
+    "notes": "### Improvements\n- **Higher Accuracy & Near-Zero False Positives in Student Name Matching**:\n  - Restored native **Apple Vision** as the default offline handwriting recognition engine on macOS, with an optional switcher in **Settings → Advanced** (macOS only) to test the cross-platform embedded OCR engine used on Windows and Linux.\n  - Eliminated false matches on exams with short 2- or 3-digit student numbers by requiring name corroboration, while improving recall on cursive names with minor OCR typos.\n  - Enhanced student ID (NOMA / registration number) matching across macOS, Windows, and Linux to automatically rejoin spaced or punctuated digit groups (e.g. `98 59 26 00`) and leverage partial or near-exact long IDs alongside handwritten names.\n  - Improved offline handwriting recognition on Windows and Linux for ultra-wide single-line exam headers.",
+    "downloads": {
+      "total": 22,
+      "macos": 4,
+      "windows": 5,
+      "linux": 13,
+      "updated_at": "2026-12-11T09:32:29.230Z",
+      "assets": {
+        "Gradaly-6.2.5-1.aarch64.rpm": 1,
+        "Gradaly-6.2.5-1.x86_64.rpm": 3,
+        "gradaly-aarch64.rpm": 1,
+        "gradaly-amd64.deb": 0,
+        "gradaly-arm64.deb": 0,
+        "Gradaly-Linux-arm64.AppImage": 1,
+        "Gradaly-Linux.AppImage": 1,
+        "Gradaly-macOS.dmg": 0,
+        "Gradaly-Windows-Setup.exe": 1,
+        "gradaly-x86_64.rpm": 0,
+        "Gradaly_6.2.5_aarch64.AppImage": 1,
+        "Gradaly_6.2.5_amd64.AppImage": 1,
+        "Gradaly_6.2.5_amd64.deb": 2,
+        "Gradaly_6.2.5_arm64.deb": 2,
+        "Gradaly_6.2.5_universal.dmg": 4,
+        "Gradaly_6.2.5_x64-setup.exe": 4
       }
     }
   },
