@@ -1,18 +1,18 @@
 [
   {
-    "version": "6.2.6",
-    "tag": "v6.2.6",
-    "date": "2026-12-10",
-    "notes": "### Smarter Student Copy Matching & 3-Tier Confidence Review\n- **Combined Name & Student ID Matching**: Automatic copy matching now evaluates handwritten names and student ID numbers together to resolve partial or noisy handwriting much more accurately while avoiding false matches.\n- **New \"To Review\" Tier**: Copies with moderate certainty are now pre-matched in a dedicated **To review** filter instead of being left completely unassigned, while high-certainty matches stay strictly verified.\n- **1-Click & Keyboard Confirmation**: Review pre-matched copies side-by-side and confirm them instantly with the **Confirm** button or by pressing **Enter** / **V** (automatically advancing to the next copy to review), or switch to a suggested student in one click.",
+    "version": "6.2.7",
+    "tag": "v6.2.7",
+    "date": "2026-12-11",
+    "notes": "### Bug Fixes\n- **Reliable Per-Student Prompt Variables in AI Grading**: Fixed an issue where AI grading could falsely report a matched copy as unmatched when using per-student variables (`{{variable}}`) right after importing or updating the student roster without reopening the project.",
     "downloads": {
       "total": 0,
       "macos": 0,
       "windows": 0,
       "linux": 0,
-      "updated_at": "2026-12-11T09:32:29.224Z",
+      "updated_at": "2026-12-11T14:31:36.791Z",
       "assets": {
-        "Gradaly-6.2.6-1.aarch64.rpm": 0,
-        "Gradaly-6.2.6-1.x86_64.rpm": 0,
+        "Gradaly-6.2.7-1.aarch64.rpm": 0,
+        "Gradaly-6.2.7-1.x86_64.rpm": 0,
         "gradaly-aarch64.rpm": 0,
         "gradaly-amd64.deb": 0,
         "gradaly-arm64.deb": 0,
@@ -21,12 +21,43 @@
         "Gradaly-macOS.dmg": 0,
         "Gradaly-Windows-Setup.exe": 0,
         "gradaly-x86_64.rpm": 0,
-        "Gradaly_6.2.6_aarch64.AppImage": 0,
-        "Gradaly_6.2.6_amd64.AppImage": 0,
-        "Gradaly_6.2.6_amd64.deb": 0,
-        "Gradaly_6.2.6_arm64.deb": 0,
-        "Gradaly_6.2.6_universal.dmg": 0,
-        "Gradaly_6.2.6_x64-setup.exe": 0
+        "Gradaly_6.2.7_aarch64.AppImage": 0,
+        "Gradaly_6.2.7_amd64.AppImage": 0,
+        "Gradaly_6.2.7_amd64.deb": 0,
+        "Gradaly_6.2.7_arm64.deb": 0,
+        "Gradaly_6.2.7_universal.dmg": 0,
+        "Gradaly_6.2.7_x64-setup.exe": 0
+      }
+    }
+  },
+  {
+    "version": "6.2.6",
+    "tag": "v6.2.6",
+    "date": "2026-12-10",
+    "notes": "### Smarter Student Copy Matching & 3-Tier Confidence Review\n- **Combined Name & Student ID Matching**: Automatic copy matching now evaluates handwritten names and student ID numbers together to resolve partial or noisy handwriting much more accurately while avoiding false matches.\n- **New \"To Review\" Tier**: Copies with moderate certainty are now pre-matched in a dedicated **To review** filter instead of being left completely unassigned, while high-certainty matches stay strictly verified.\n- **1-Click & Keyboard Confirmation**: Review pre-matched copies side-by-side and confirm them instantly with the **Confirm** button or by pressing **Enter** / **V** (automatically advancing to the next copy to review), or switch to a suggested student in one click.",
+    "downloads": {
+      "total": 17,
+      "macos": 3,
+      "windows": 3,
+      "linux": 11,
+      "updated_at": "2026-12-11T14:31:36.794Z",
+      "assets": {
+        "Gradaly-6.2.6-1.aarch64.rpm": 1,
+        "Gradaly-6.2.6-1.x86_64.rpm": 2,
+        "gradaly-aarch64.rpm": 0,
+        "gradaly-amd64.deb": 0,
+        "gradaly-arm64.deb": 0,
+        "Gradaly-Linux-arm64.AppImage": 0,
+        "Gradaly-Linux.AppImage": 0,
+        "Gradaly-macOS.dmg": 0,
+        "Gradaly-Windows-Setup.exe": 0,
+        "gradaly-x86_64.rpm": 0,
+        "Gradaly_6.2.6_aarch64.AppImage": 1,
+        "Gradaly_6.2.6_amd64.AppImage": 3,
+        "Gradaly_6.2.6_amd64.deb": 3,
+        "Gradaly_6.2.6_arm64.deb": 1,
+        "Gradaly_6.2.6_universal.dmg": 3,
+        "Gradaly_6.2.6_x64-setup.exe": 3
       }
     }
   },

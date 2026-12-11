@@ -1,5 +1,10 @@
 # 📋 Gradaly — Release History & Changelog
 
+## [v6.2.7] - 2026-12-11
+
+### Bug Fixes
+- **Reliable Per-Student Prompt Variables in AI Grading**: Fixed an issue where AI grading could falsely report a matched copy as unmatched when using per-student variables (`{{variable}}`) right after importing or updating the student roster without reopening the project.
+
 ## [v6.2.6] - 2026-12-10
 
 ### Smarter Student Copy Matching & 3-Tier Confidence Review
