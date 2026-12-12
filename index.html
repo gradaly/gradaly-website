@@ -649,6 +649,17 @@
                 </div>
             </div>
 
+            <!-- Integrity & SHA-256 Checksums Link -->
+            <div class="mt-5 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-xs text-slate-500">
+                <a href="https://github.com/gradaly/gradaly-website/releases/latest/download/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-50 hover:bg-indigo-50/70 text-slate-600 hover:text-indigo-700 border border-slate-200/80 transition font-medium">
+                    <i class="fas fa-fingerprint text-indigo-500 text-[11px]"></i>
+                    <span>SHA256SUMS.txt</span>
+                    <i class="fas fa-external-link-alt text-[9px] opacity-60"></i>
+                </a>
+                <span class="text-slate-400">·</span>
+                <span class="font-mono text-[11px] text-slate-400">sha256sum -c SHA256SUMS.txt</span>
+            </div>
+
             <!-- Installation Guide Accordion -->
             <div x-data="{ open: false }" class="mt-10 max-w-2xl mx-auto text-left">
                 <button @click="open = !open" type="button" class="mx-auto flex items-center space-x-2 text-xs text-slate-500 hover:text-slate-800 font-medium py-1.5 px-3 rounded-lg hover:bg-slate-50 transition cursor-pointer">
