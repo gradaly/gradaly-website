@@ -305,4 +305,7 @@ window.GRADALY_SITE_I18N.zh = {
     byok_gradaly_3: "完全自由选择模型：Gemini、OpenAI、Claude、OpenRouter、Ollama 并支持模型对比",
     byok_gradaly_4: "学生名单、OCR 与文件 100% 保留在您的本地电脑",
     byok_learn_more: "了解 BYOK 模式并获取您的 API 密钥",
+  tutorial_pack_title: "分步体验 Gradaly — 练习试卷包（20 份答卷）",
+  tutorial_pack_desc: "下载即用型空白试卷（几何与推理，4 题 / 20 分）、20 份手写答卷、学生名单 CSV 及参考答案，亲手体验完整批改流程。",
+  tutorial_pack_btn: "下载教程包 (.zip)",
 };

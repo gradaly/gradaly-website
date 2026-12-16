@@ -305,4 +305,7 @@ window.GRADALY_SITE_I18N.tr = {
     byok_gradaly_3: "Tam model özgürlüğü: Gemini, OpenAI, Claude, OpenRouter, Ollama ve model karşılaştırma",
     byok_gradaly_4: "Bilgisayarınızda %100 yerel öğrenci listesi, OCR ve dosyalar",
     byok_learn_more: "BYOK nasıl çalışır ve API anahtarınızı nasıl alırsınız",
+  tutorial_pack_title: "Gradaly’yi Adım Adım Deneyin — Örnek Sınav Paketi (20 Kağıt)",
+  tutorial_pack_desc: "Her adımı kendiniz denemek için kullanıma hazır boş sınavı (Geometri ve Akıl Yürütme, 4 soru / 20 puan), 20 el yazısı kağıdı, öğrenci listesi CSV’sini ve cevap anahtarını indirin.",
+  tutorial_pack_btn: "Eğitim Paketini İndir (.zip)",
 };

@@ -305,4 +305,7 @@ window.GRADALY_SITE_I18N.ja = {
     byok_gradaly_3: "モデル自由選択：Gemini / OpenAI / Claude / OpenRouter / Ollama & モデル比較",
     byok_gradaly_4: "学生名簿・OCR・ファイルはすべてお使いの PC 内に 100% ローカル保存",
     byok_learn_more: "BYOK の仕組みと API キーの取得方法",
+  tutorial_pack_title: "Gradaly をステップ別に体験 — 練習用試験パック（答案20枚）",
+  tutorial_pack_desc: "すぐ使える白紙問題（図形と論理、4問 / 20点）、手書き答案20枚、名簿 CSV、模範解答をダウンロードして全手順を実際に体験できます。",
+  tutorial_pack_btn: "チュートリアルパック (.zip)",
 };

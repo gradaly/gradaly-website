@@ -1,5 +1,8 @@
 const translations = {
     en: {
+        tutorial_pack_title: "Try Gradaly Step by Step — Practice Exam Pack (20 Copies)",
+        tutorial_pack_desc: "Download a ready-to-use blank exam (Geometry & Reasoning, 4 questions / 20 pts), 20 handwritten student copies, roster CSV, and answer key to practice every step yourself.",
+        tutorial_pack_btn: "Download Tutorial Pack (.zip)",
         nav_home: "Home",
         nav_exam_mode: "Exam Mode",
         nav_practice_mode: "Practice QR",
@@ -321,6 +324,9 @@ const translations = {
         wa_cta: "Join WhatsApp Community",
     },
     fr: {
+        tutorial_pack_title: "Essayer Gradaly pas à pas — Pack Examen Tutoriel (20 copies)",
+        tutorial_pack_desc: "Téléchargez un examen vierge prêt à l’emploi (Géométrie & Raisonnement, 4 questions / 20 pts), 20 copies manuscrites, la liste d’étudiants CSV et le corrigé pour tester chaque étape vous-même.",
+        tutorial_pack_btn: "Télécharger le Pack Tutoriel (.zip)",
         nav_home: "Accueil",
         nav_exam_mode: "Mode Examen",
         nav_practice_mode: "Entraînement QR",

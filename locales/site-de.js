@@ -305,4 +305,7 @@ window.GRADALY_SITE_I18N.de = {
     byok_gradaly_3: "Volle Modellfreiheit: Gemini, OpenAI, Claude, OpenRouter, Ollama — & direkter Modellvergleich",
     byok_gradaly_4: "100 % lokale Studierendenliste, OCR & Dateien auf Ihrem Rechner",
     byok_learn_more: "Wie BYOK funktioniert & API-Schlüssel erstellen",
+  tutorial_pack_title: "Gradaly Schritt für Schritt testen — Übungsprüfungspaket (20 Arbeiten)",
+  tutorial_pack_desc: "Laden Sie eine fertige Blanko-Prüfung (Geometrie & Begründen, 4 Aufgaben / 20 Pkt.), 20 handschriftliche Arbeiten, Teilnehmerliste CSV und Musterlösung herunter.",
+  tutorial_pack_btn: "Tutorial-Paket herunterladen (.zip)",
 };

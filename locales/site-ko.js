@@ -305,4 +305,7 @@ window.GRADALY_SITE_I18N.ko = {
     byok_gradaly_3: "완전한 모델 자유: Gemini, OpenAI, Claude, OpenRouter, Ollama 및 모델 비교",
     byok_gradaly_4: "학생 명단, OCR 및 파일은 100% 로컬 PC에 안전하게 보관",
     byok_learn_more: "BYOK 작동 방식 및 API 키 발급 안내",
+  tutorial_pack_title: "Gradaly 단계별 체험 — 연습 시험 패키지 (답안지 20부)",
+  tutorial_pack_desc: "바로 사용할 수 있는 빈 시험지(기하와 추론, 4문항 / 20점), 손글씨 답안지 20부, 학생 명단 CSV, 모범 답안을 다운로드해 모든 단계를 직접 체험해 보세요.",
+  tutorial_pack_btn: "튜토리얼 패키지 다운로드 (.zip)",
 };

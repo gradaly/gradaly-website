@@ -305,4 +305,7 @@ window.GRADALY_SITE_I18N.nl = {
     byok_gradaly_3: "Volledige modelvrijheid: Gemini, OpenAI, Claude, OpenRouter, Ollama — & vergelijk modellen",
     byok_gradaly_4: "100% lokale studentenlijst, OCR & bestanden op uw computer",
     byok_learn_more: "Hoe BYOK werkt & uw API-sleutel aanmaken",
+  tutorial_pack_title: "Probeer Gradaly stap voor stap — Oefenexamenpakket (20 kopieën)",
+  tutorial_pack_desc: "Download een gebruiksklaar blanco examen (Meetkunde & Redeneren, 4 vragen / 20 ptn), 20 handgeschreven kopieën, studentenlijst CSV en modeloplossing om elke stap zelf te testen.",
+  tutorial_pack_btn: "Tutorialpakket downloaden (.zip)",
 };

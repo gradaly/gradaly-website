@@ -305,4 +305,7 @@ window.GRADALY_SITE_I18N.es = {
     byok_gradaly_3: "Libertad total: Gemini, OpenAI, Claude, OpenRouter, Ollama — y comparación entre modelos",
     byok_gradaly_4: "Lista de estudiantes, OCR y archivos 100 % locales en tu ordenador",
     byok_learn_more: "Cómo funciona BYOK y cómo obtener tu clave API",
+  tutorial_pack_title: "Prueba Gradaly paso a paso — Paquete de Examen Tutorial (20 copias)",
+  tutorial_pack_desc: "Descarga un examen en blanco listo para usar (Geometría y Razonamiento, 4 preguntas / 20 pts), 20 copias manuscritas, lista CSV de estudiantes y solucionario.",
+  tutorial_pack_btn: "Descargar Paquete Tutorial (.zip)",
 };
