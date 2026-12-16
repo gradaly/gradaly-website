@@ -1,15 +1,15 @@
 {
   "format_version": 1,
-  "app_version": "4.5.0",
-  "generated_at": 1795021058,
+  "app_version": "6.2.7",
+  "generated_at": 1797458544,
   "demos": [
     {
       "lang": "de",
       "type": "exam",
       "file": "exam_de.gradaly",
       "name": "Demo Klausur DE",
-      "size": 2127584,
-      "sha256": "40f062fb2917cdc3e7813cc886c59d7d67dac6d289d4ad6a24d40a39c47d5d1f"
+      "size": 823718,
+      "sha256": "97a12f6d5e16feec9dedf160a141e01274d4fa7e12f860d4520fd7d7cc065ef0"
     },
     {
       "lang": "de",
@@ -24,8 +24,8 @@
       "type": "exam",
       "file": "exam_en.gradaly",
       "name": "Demo Exam EN",
-      "size": 3578222,
-      "sha256": "defe9ec8072b779c79d7c7ee41caf857fccb9f06cfc5e97ef05d5a590917580e"
+      "size": 795484,
+      "sha256": "3bc35299c411f8a2486951dbe23747f508f98dfcb968eefab61a313902002989"
     },
     {
       "lang": "en",
@@ -40,8 +40,8 @@
       "type": "exam",
       "file": "exam_es.gradaly",
       "name": "Demo Examen ES",
-      "size": 2100804,
-      "sha256": "ee867c7a062ea79678e39593e858416b96a36a80f4c82c930d0de5576f840d90"
+      "size": 790928,
+      "sha256": "d5261861f8a645682c589959fd846235f8fcfa057ee787c9101b88a676ba92e6"
     },
     {
       "lang": "es",
@@ -55,9 +55,9 @@
       "lang": "fr",
       "type": "exam",
       "file": "exam_fr.gradaly",
-      "name": "Demo Exam FR",
-      "size": 3531016,
-      "sha256": "34cb8847baefdff5f2cd50268f1b2a53ad75ebbae6dbbe46aa8af05c57215044"
+      "name": "Demo Examen FR",
+      "size": 808793,
+      "sha256": "7f8b4549d9f6568a004af9b5fabe2b8f9f5232e110fe706e91e247352917e702"
     },
     {
       "lang": "fr",
@@ -72,8 +72,8 @@
       "type": "exam",
       "file": "exam_it.gradaly",
       "name": "Demo Esame IT",
-      "size": 2082840,
-      "sha256": "b1db0c7c886e728a65472f93fa6383a280dba6d2e64a84c2da9e02026b2b9fc0"
+      "size": 771049,
+      "sha256": "1e0922154b84c9ef764e9a8da2141d3c89302892457ebcee4d7779c747d02f3d"
     },
     {
       "lang": "it",
@@ -87,9 +87,9 @@
       "lang": "ja",
       "type": "exam",
       "file": "exam_ja.gradaly",
-      "name": "Gradaly 試験デモ",
-      "size": 3547051,
-      "sha256": "7e2b8beb16d60fc959e6ab4cd9ee7ac3fa6cdb8c86d3569da758d2c3cc59c599"
+      "name": "デモ試験 JA",
+      "size": 1383339,
+      "sha256": "54444f3369496c6d3308df9c3071e0d831dc571918e9b1893655ded9abffb860"
     },
     {
       "lang": "ja",
@@ -103,9 +103,9 @@
       "lang": "ko",
       "type": "exam",
       "file": "exam_ko.gradaly",
-      "name": "Gradaly 시험 데모",
-      "size": 2795362,
-      "sha256": "aabfd27d626add60a549a1c836ef11a9689537c165ecabad62924c92efa0c064"
+      "name": "데모 시험 KO",
+      "size": 974764,
+      "sha256": "f2bbc560cc2e6707af183cd04ca6d789ef00cea4edf4ac32d5b737f5903fc349"
     },
     {
       "lang": "ko",
@@ -120,8 +120,8 @@
       "type": "exam",
       "file": "exam_nl.gradaly",
       "name": "Demo Examen NL",
-      "size": 2099677,
-      "sha256": "6b2af1e7e530e8726e86217eea35990cc241527d1069e8c9e5c150e3d64e71ae"
+      "size": 797581,
+      "sha256": "31a901f64ae98106084c32ed7abbacb5221d6da54c31c8d4b8ab511f4c2006bd"
     },
     {
       "lang": "nl",
@@ -136,8 +136,8 @@
       "type": "exam",
       "file": "exam_tr.gradaly",
       "name": "Demo Sınav TR",
-      "size": 2124058,
-      "sha256": "ec660ea579d61cd721f53a2030781d5137aa576174c4a47de2025e5e1b149bc9"
+      "size": 682121,
+      "sha256": "264c24ca3ba6a391f79a08fe345be921989076c8f0dc21fbf6ac938b925fbf05"
     },
     {
       "lang": "tr",
@@ -151,9 +151,9 @@
       "lang": "zh",
       "type": "exam",
       "file": "exam_zh.gradaly",
-      "name": "Gradaly 考试示例",
-      "size": 3672428,
-      "sha256": "86ed1f7a70ecffd2fe9c5dc060909fe1dd9abcb4765291eb6538ecaac83f2046"
+      "name": "演示考试 ZH",
+      "size": 1388785,
+      "sha256": "b1d002e6a2556e50950d991ebda3d47bdd4bd64dc6809979a88d2c54e2266c8c"
     },
     {
       "lang": "zh",
