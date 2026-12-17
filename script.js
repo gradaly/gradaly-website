@@ -48,6 +48,24 @@ const translations = {
         carousel_tab_exam: "1. Preview Exam Mode (Teacher • 7 screens)",
         carousel_tab_practice: "2. Preview Practice QR Mode (Student • 4 screens)",
 
+        ui_modes_kicker: "New in v7.0 · Two Interface Modes",
+        ui_modes_title: "Effortless for beginners, powerful for experts",
+        ui_modes_subtitle: "Start in Simple Mode with zero clutter and switch to Advanced Mode anytime in one click — both modes use the exact same workflow order and share your projects seamlessly.",
+        ui_mode_simple_badge: "Simple Mode",
+        ui_mode_simple_tag: "Default for new users",
+        ui_mode_simple_title: "Guided, distraction-free exam grading",
+        ui_mode_simple_desc: "A numbered step-by-step bar (Rubric → Copies → Students → Matching → Grading → Summary) showing both icons and labels, plus a free discovery AI trial with no API key required.",
+        ui_mode_simple_b1: "3-step visual Question Wizard & interactive file checklist",
+        ui_mode_simple_b2: "Essential exports highlighted: Excel, Moodle, Annotated PDFs & Web Portal",
+        ui_mode_simple_b3: "Free built-in AI discovery trial (2 rubric designs + 2 graded copies)",
+        ui_mode_adv_badge: "Advanced Mode",
+        ui_mode_adv_tag: "1-click switch anytime",
+        ui_mode_adv_title: "Full toolkit on a compact single-row bar",
+        ui_mode_adv_desc: "Unlocks every power-user feature while keeping the workspace spacious with compact icon-only tabs (with tooltips) matching the exact same order you learned in Simple Mode.",
+        ui_mode_adv_b1: "Practice QR mode, Comparison snapshots & general AI instructions",
+        ui_mode_adv_b2: "Configurable AI image resolution (72 / 144 / 216 DPI) & Query Inspector",
+        ui_mode_adv_b3: "Self-hosted HTML/ZIP exports, multi-model benchmarks & team merge",
+
         phil_title: "Our Philosophy",
         phil_text: "Repetitive grading is exhausting and adds little pedagogical value. Teachers spend countless hours tallying marks instead of exercising pedagogical judgment. Gradaly shifts your time and expertise to where they truly matter: designing a rigorous, fine-grained evaluation rubric so every student receives fair, thorough, and genuinely formative conceptual feedback — whether on official written exams or autonomous QR practice worksheets.",
         
@@ -66,9 +84,9 @@ const translations = {
         adv_cost_text: "BYOK (\"Bring Your Own Key\") works just like an unlocked smartphone where you choose your own carrier: Gradaly is the software, and you plug in your own AI provider (Google Gemini, OpenAI, Anthropic Claude, OpenRouter, or any OpenAI-compatible server). Unlike cloud grading SaaS platforms with expensive monthly subscriptions, you choose which AI you want and Gradaly takes 0% markup on your AI usage (~$5–$7 for 400 exams in batch mode), with zero vendor lock-in.",
 
         // Exam Carousel slides (7 slides)
-        carousel_slide1_badge: "Exam Mode • Step 1: Import Canvas",
-        carousel_slide1_title: "Load Blank Exam PDF & Student ID Zone",
-        carousel_slide1_desc: "Import your blank exam master sheet. Delineate the header box (name, student ID) for private 100% offline OCR.",
+        carousel_slide1_badge: "Exam Mode • Step 1: Rubric & Canvas",
+        carousel_slide1_title: "Load Blank Exam PDF & Guided 3-Step Question Wizard",
+        carousel_slide1_desc: "Import your blank exam master sheet and use the interactive checklist. Pick single-box or split question/answer layouts visually, then frame each question with color-coded guides.",
         
         carousel_slide2_badge: "Exam Mode • Step 2: Questions & Rubric",
         carousel_slide2_title: "Frame Zones, Criteria & AI Rubric Assistant",
@@ -78,13 +96,13 @@ const translations = {
         carousel_slide3_title: "Import Official Class Roster (CSV)",
         carousel_slide3_desc: "Load your enrolled students list (matricule IDs, names, emails, groups). All student records remain 100% confidential and local on your computer.",
         
-        carousel_slide4_badge: "Exam Mode • Step 4: Copies, Integrity Audit & OCR",
-        carousel_slide4_title: "Batch Import Scans, Integrity Check & Offline OCR",
-        carousel_slide4_desc: "Drop student exam PDF scans in batch or split a multi-copy document. Audit page integrity (upside-down, swapped, missing pages) with 1-click PDF repair, and match copies via 100% local OCR.",
+        carousel_slide4_badge: "Exam Mode • Step 4: ID Box & Offline OCR Matching",
+        carousel_slide4_title: "Frame the Student ID Zone & Match Copies 100% Offline",
+        carousel_slide4_desc: "As Step 1 of matching, draw the header box (name, student ID) on the canvas. Local offline OCR then extracts handwritten names and IDs to link each copy automatically — zero cloud transfer.",
         
         carousel_slide5_badge: "Exam Mode • Step 5: Grading Console",
-        carousel_slide5_title: "100% Human, AI Pre-Grading, or Hybrid Evaluation",
-        carousel_slide5_desc: "Grade manually with rapid keyboard shortcuts, or run AI pre-grading (Gemini, OpenAI, Claude, OpenRouter, Ollama) with selective override protection.",
+        carousel_slide5_title: "100% Human, High-Res AI Pre-Grading, or Hybrid",
+        carousel_slide5_desc: "Grade manually at keyboard speed, or run AI pre-grading (144 DPI default, up to 216 DPI for fine math formulas) with Gemini, OpenAI, Claude, OpenRouter, or Ollama — plus a free discovery AI trial with no API key required.",
         
         carousel_slide6_badge: "Exam Mode • Step 6: Statistics & Insights",
         carousel_slide6_title: "Mean, Median, Spread & Clear Histograms",
@@ -372,6 +390,24 @@ const translations = {
         carousel_tab_exam: "1. Aperçu Mode Examen (Enseignant • 7 écrans)",
         carousel_tab_practice: "2. Aperçu Mode Entraînement QR (Étudiant • 4 écrans)",
 
+        ui_modes_kicker: "Nouveau dans v7.0 · Deux modes d'interface",
+        ui_modes_title: "Simple pour débuter, complet pour les experts",
+        ui_modes_subtitle: "Démarrez en Mode Simplifié sans surcharge visuelle et passez en Mode Avancé à tout moment en un clic — les deux modes suivent exactement le même ordre d'étapes.",
+        ui_mode_simple_badge: "Mode Simplifié",
+        ui_mode_simple_tag: "Par défaut pour débuter",
+        ui_mode_simple_title: "Correction guidée et épurée",
+        ui_mode_simple_desc: "Une barre numérotée étape par étape (Barème → Copies → Étudiants → Appariement → Évaluation → Synthèse) avec icônes et libellés, plus un essai IA gratuit sans clé API.",
+        ui_mode_simple_b1: "Assistant visuel de question en 3 étapes & checklist interactive des fichiers",
+        ui_mode_simple_b2: "Exports essentiels directs : Excel, Moodle, PDF annotés & Portail Web",
+        ui_mode_simple_b3: "Essai IA découverte gratuit (2 créations de barème + 2 copies corrigées)",
+        ui_mode_adv_badge: "Mode Avancé",
+        ui_mode_adv_tag: "Bascule en 1 clic",
+        ui_mode_adv_title: "Tous les outils sur une barre compacte",
+        ui_mode_adv_desc: "Débloque toutes les fonctionnalités avancées tout en gardant un maximum d'espace grâce aux onglets en icônes seules (avec infobulles), dans le même ordre qu'en mode simplifié.",
+        ui_mode_adv_b1: "Mode Entraînement QR, instantanés de Comparaison & consignes IA générales",
+        ui_mode_adv_b2: "Résolution d'image IA réglable (72 / 144 / 216 DPI) & Inspecteur de requête",
+        ui_mode_adv_b3: "Exports HTML/ZIP auto-hébergés, benchmarks multi-modèles & fusion d'équipe",
+
         phil_title: "Notre Philosophie",
         phil_text: "Corriger des copies de manière répétitive est épuisant et n'apporte que peu de valeur ajoutée. Gradaly permet à l'enseignant de déplacer son expertise là où elle compte le plus : la conception d'un barème d'évaluation fin, juste et formateur. Chaque étudiant reçoit ainsi un feedback détaillé, transparent et véritablement utile pour progresser — tant lors des examens corrigés par l'enseignant que sur les feuilles d'exercices QR en autonomie.",
         
@@ -390,9 +426,9 @@ const translations = {
         adv_cost_text: "Le modèle BYOK (« Bring Your Own Key ») fonctionne comme un smartphone débloqué : Gradaly est le logiciel, et vous choisissez librement votre propre fournisseur d'IA (Google Gemini, OpenAI, Anthropic Claude, OpenRouter ou tout serveur compatible OpenAI). Contrairement aux plateformes de correction cloud à abonnements mensuels coûteux, vous payez directement votre fournisseur à prix coûtant et Gradaly ne prend aucune marge sur votre consommation IA (~5–7 $ pour 400 examens en mode Batch).",
 
         // Exam Carousel slides (7 slides)
-        carousel_slide1_badge: "Mode Examen • Étape 1 : Canevas & Zone ID",
-        carousel_slide1_title: "PDF vierge & Zone d'identification étudiant",
-        carousel_slide1_desc: "Chargez le PDF de votre sujet d'examen vierge et délimitez la zone d'en-tête (nom, prénom, matricule) pour l'appariement OCR 100 % hors-ligne.",
+        carousel_slide1_badge: "Mode Examen • Étape 1 : Barème & Canevas",
+        carousel_slide1_title: "PDF vierge & Assistant guidé en 3 étapes",
+        carousel_slide1_desc: "Importez votre sujet d'examen vierge avec la checklist interactive. Choisissez visuellement une zone unique ou séparée (énoncé / réponse), puis cadrez chaque question avec des repères colorés.",
         
         carousel_slide2_badge: "Mode Examen • Étape 2 : Questions & Barème",
         carousel_slide2_title: "Tracer les zones & Assistant IA de Barème",
@@ -402,13 +438,13 @@ const translations = {
         carousel_slide3_title: "Importer la liste des étudiants (CSV)",
         carousel_slide3_desc: "Chargez la liste officielle de votre promotion (matricules, noms, e-mails, groupes). Vos données nominatives restent 100 % locales et confidentielles sur votre machine.",
         
-        carousel_slide4_badge: "Mode Examen • Étape 4 : Copies, Audit & OCR",
-        carousel_slide4_title: "Import des scans, Vérification d'intégrité & OCR hors-ligne",
-        carousel_slide4_desc: "Déposez vos scans en lot ou découpez un scan groupé. Vérifiez l'intégrité des pages (pages à 180°, feuilles inversées, pages manquantes) avec réparation en 1 clic et appariement OCR 100 % local.",
+        carousel_slide4_badge: "Mode Examen • Étape 4 : Zone ID & Appariement OCR",
+        carousel_slide4_title: "Tracer la zone d'identité & Apparier 100 % hors-ligne",
+        carousel_slide4_desc: "Dès l'étape 1 de l'appariement, tracez le cadre d'en-tête (nom, prénom, matricule) sur le canevas. L'OCR local extrait les écritures manuscrites et associe chaque copie automatiquement, sans aucun envoi cloud.",
         
-        carousel_slide5_badge: "Mode Examen • Étape 5 : Console de Notation",
-        carousel_slide5_title: "Notation 100 % humaine, assistée par IA ou mixte",
-        carousel_slide5_desc: "Corrigez manuellement au clavier à haute vitesse, ou déléguez la pré-correction à Gemini, OpenAI, Claude, OpenRouter ou Ollama avec contrôle fin des écrasements.",
+        carousel_slide5_badge: "Mode Examen • Étape 5 : Console d'Évaluation",
+        carousel_slide5_title: "Notation 100 % humaine, IA haute résolution ou mixte",
+        carousel_slide5_desc: "Corrigez manuellement au clavier, ou lancez la pré-correction IA (144 DPI par défaut, jusqu'à 216 DPI pour les formules mathématiques fines) avec Gemini, OpenAI, Claude, OpenRouter ou Ollama — avec essai IA gratuit sans clé API.",
         
         carousel_slide6_badge: "Mode Examen • Étape 6 : Statistiques",
         carousel_slide6_title: "Moyenne, médiane & histogrammes précis [a, b[",

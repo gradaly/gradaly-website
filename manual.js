@@ -69,7 +69,11 @@ const manualTranslations = {
                 callouts: [
                     {
                         title: "Dedicated 6-Tab Exam Workspace",
-                        desc: "Canvas & Questions → Students → Copies → Offline OCR Matching → 3-Pane Grading Console → Cohort Analytics & Exports."
+                        desc: "Rubric → Copies → Students → Matching → Grading → Summary (identical order in both Simple and Advanced modes; Simple Mode shows icons + labels, Advanced Mode keeps compact icon-only tabs with tooltips)."
+                    },
+                    {
+                        title: "Simple & Advanced Modes + Free AI Trial (v7.0)",
+                        desc: "Start in guided Simple Mode (default for new users) with a built-in free discovery AI trial (2 rubric designs + 2 graded copies, no API key needed), or switch to Advanced Mode in one click from the top bar."
                     },
                     {
                         title: "Works 100% Offline & Manually",
@@ -93,8 +97,8 @@ const manualTranslations = {
                 tag: "Exam Mode • Step 2 — Canvas, ID Zone & Rubric",
                 badge: "Essential for Accurate Grading",
                 shortTitle: "Canvas, ID Zone & Criteria",
-                title: "Defining the Student ID Zone, Question Zones, Scoring Policy & Solutionnaire",
-                subtitle: "Import your blank exam PDF, frame the Student ID header for offline OCR, and define your questions and grading rubric.",
+                title: "Defining Question Zones (3-Step Wizard), Scoring Policy & Solutionnaire",
+                subtitle: "Import your blank exam PDF and use the guided 3-step Question Wizard to frame single or split question/answer zones. (Note: the Student ID box now lives in the Matching tab as Step 1 of automatic matching.)",
                 paragraphs: [
                     "In the <strong>1. Canvas &amp; Questions</strong> tab of an Exam project, begin by importing the blank exam PDF (<code>Canvas</code>). You will then draw two types of rectangular zones on the PDF pages:",
                     "<strong>1. Draw the Student Identification Zone (<code>ID</code>):</strong> Click the <strong>Student ID Zone (Name / ID)</strong> button in the left panel and draw a rectangle on Page 1 where students write their name and student ID number. Gradaly will later crop this exact area on every copy to run <strong>100% offline OCR matching</strong> against your class roster.",
@@ -242,6 +246,10 @@ const manualTranslations = {
                     {
                         title: "Recommended Flex Batch Mode (-50%)",
                         desc: "Available with direct Gemini, OpenAI, and Anthropic keys for 50%-discounted asynchronous cohort pre-grading."
+                    },
+                    {
+                        title: "Configurable AI Image Resolution (v7.0)",
+                        desc: "Under Settings → Advanced, choose between Economy (72 DPI), Standard (144 DPI, default — 4× sharper than before), or High (216 DPI) for fine handwritten math, superscripts, and subscripts. Preview exact pixels and compare DPIs with zoom in the optional AI Query Inspector."
                     }
                 ]
             },
@@ -828,7 +836,11 @@ const manualTranslations = {
                 callouts: [
                     {
                         title: "Flux Examen dédié en 6 onglets",
-                        desc: "Canevas & Questions → Étudiants → Copies → Appariement OCR hors-ligne → Console de Notation → Statistiques & Exports."
+                        desc: "Barème → Copies → Étudiants → Appariement → Évaluation → Synthèse (même ordre en modes Simplifié et Avancé : icônes + libellés en Simplifié, icônes seules avec infobulles en Avancé)."
+                    },
+                    {
+                        title: "Modes Simplifié / Avancé & Essai IA gratuit (v7.0)",
+                        desc: "Démarrez en Mode Simplifié guidé avec un essai IA découverte gratuit (2 créations de barème + 2 copies corrigées, sans clé API), ou basculez en Mode Avancé en 1 clic depuis la barre supérieure."
                     },
                     {
                         title: "Utilisable 100 % manuellement sans IA",
@@ -852,8 +864,8 @@ const manualTranslations = {
                 tag: "Mode Examen • Étape 2 — Canevas, Zone ID & Barème",
                 badge: "Essentiel pour la précision",
                 shortTitle: "Canevas, Zone ID & Critères",
-                title: "Définir la Zone d'ID Étudiant, les Zones de Questions, le Barème & le Solutionnaire",
-                subtitle: "Importez le sujet PDF vierge, tracez le cadre d'identification étudiant pour l'OCR hors-ligne, et créez vos questions et critères.",
+                title: "Définir les Zones de Questions (Assistant 3 étapes), le Barème & le Solutionnaire",
+                subtitle: "Importez le sujet PDF vierge et utilisez l'assistant guidé en 3 étapes pour cadrer vos questions (zone unique ou énoncé/réponse séparés). La zone d'identification étudiant se trouve désormais dans l'onglet Appariement (étape 1).",
                 paragraphs: [
                     "Dans l'onglet <strong>1. Canevas &amp; Questions</strong> d'un projet Examen, commencez par importer le PDF vierge de votre sujet (<code>Canevas</code>). Vous allez ensuite tracer deux types de zones rectangulaires sur le PDF :",
                     "<strong>1. Tracer la Zone d'Identification Étudiant (<code>ID</code>) :</strong> Cliquez sur le bouton <strong>Zone d'identification Étudiant (Nom / Matricule)</strong> dans le panneau de gauche et encadrez sur la Page 1 la zone où les étudiants inscrivent leur nom et numéro de matricule. Gradaly découpera cette zone sur chaque copie scannée pour effectuer l'<strong>appariement OCR 100 % hors-ligne</strong>.",
@@ -1001,6 +1013,10 @@ const manualTranslations = {
                     {
                         title: "Mode Batch / Flex Recommandé (-50 %)",
                         desc: "Disponible avec les clés directes Gemini, OpenAI et Claude pour pré-corriger toute une promotion à moitié prix."
+                    },
+                    {
+                        title: "Résolution d'image IA réglable (v7.0)",
+                        desc: "Dans Paramètres → Avancé, choisissez Économique (72 DPI), Standard (144 DPI, défaut — 4× plus de pixels) ou Haute (216 DPI) pour les écritures fines, exposants, indices et formules mathématiques. Zoomez sur les vrais pixels et comparez 72/144/216 DPI dans l'Inspecteur de Requête IA (optionnel)."
                     }
                 ]
             },
@@ -1545,7 +1561,7 @@ function manualApp() {
         search: '',
         t: manualTranslations.en,
         get assetLang() {
-            return this.lang === 'fr' ? 'fr' : 'en';
+            return 'en';
         },
         get currentLangObj() {
             return this.supportedLanguages.find((l) => l.code === this.lang) || this.supportedLanguages[1];

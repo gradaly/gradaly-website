@@ -1,5 +1,39 @@
 # 📋 Gradaly — Release History & Changelog
 
+## [v7.0.0] - 2026-12-17
+
+## What's New in Gradaly v7.0.0
+
+### Simple & Advanced Interface Modes
+- **Guided Simple Mode (default for new users)**: A streamlined, numbered workflow (*Rubric → Copies → Students → Matching → Grading → Summary*) that hides advanced options so anyone can grade their first exam in minutes.
+- **Advanced Mode**: Switch anytime from the top bar or Settings to unlock all power-user tools (comparison snapshots, general AI instructions, self-hosted exports, and Practice QR mode).
+- **Cleaner navigation bar**: Tabs now share the exact same order and names across both modes — showing both icons and labels in Simple Mode to help you learn, and staying compact on a single row with icons and tooltips in Advanced Mode. Project sharing, duplication, and merging now live solely on the home screen.
+
+### Free Discovery AI Trial (No API Key Required)
+- **Try AI immediately**: New users without an API key can now try the AI Rubric Assistant (up to 2 times) and AI single-question grading (up to 2 copies) right out of the box, with a clear indicator of remaining trial credits.
+
+### Step-by-Step Guided Question Wizard & Interactive Tutorial
+- **3-step Question Wizard** *(now default in both Simple and Advanced modes for exams)*: Pick your layout visually (single box vs. separate question & answer boxes), draw with color-coded guides and an inline confirmation card, then choose between AI rubric design or manual setup.
+- **Downloadable Step-by-Step Tutorial Packs (10 languages)**: Download a ready-to-use geometry exam (blank sheet, 20 handwritten copies, answer key, and student list) and practice every step yourself.
+- **Pre-flight file checklist**: Both the Tutorial and the New Exam dialog now include an interactive checklist explaining required files, accepted formats (PDF, CSV/Excel), page alignment, and how Gradaly automatically handles un-scanned prefix question pages.
+- **Refreshed 10-language demo projects**: Lighter, clearer geometry demos available across all 10 supported languages.
+
+### Sharper AI Grading & Easier Reviewing
+- **Configurable AI image resolution (Settings → Advanced)**: Default resolution is now upgraded from **72 DPI to 144 DPI** (*4× more pixels*) for much sharper reading of handwritten math, formulas, and superscripts — with **Economy (72 DPI)** and **High (216 DPI)** presets available globally.
+- **Zoom & resolution preview in AI Query Inspector**: Inspect the exact image sent to the AI with zoom controls (50%–400%, pixel-accurate 1:1 view) and instant 72 / 144 / 216 DPI comparison.
+- **Safer target copy selection when grading**: Checking specific copies in the list now properly defaults to grading those checked copies (showing the student names explicitly) instead of switching back to the currently displayed copy.
+- **Streamlined interface & unified editing**:
+  - The student identification box now lives exclusively in the **Matching** tab (Step 1 of automatic matching) in both Simple and Advanced modes.
+  - Consistent click-to-edit and pencil/check toggle across rubrics, AI rubric proposals, justifications, and feedback, plus resizable criterion description fields.
+  - Full-width student names in the grading panel and full-width criterion titles in the rubric editor.
+  - Benchmarking and AI Query Inspector are now opt-in under *Settings → Advanced*.
+  - Simple Mode exports now directly highlight Excel, Moodle, Annotated PDFs, and the Online Web Portal.
+
+### Fixes & Reliability
+- **Online Web Portal reliability & security**: Prevents valid publishing sessions from being invalidated on republish or cancellation, clearly warns when a local management key is missing or mismatched (with a guided option to publish under a new exam ID), and distinguishes temporary storage issues from expired exams.
+- **Histogram labels**: Fixed clipped score range labels underneath histogram bars.
+- **Clearer button label**: Renamed the single-question AI grading button from *"Re-run AI for this question"* to *"AI grading for this question"*.
+
 ## [v6.2.7] - 2026-12-11
 
 ### Bug Fixes
