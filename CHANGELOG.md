@@ -1,5 +1,18 @@
 # 📋 Gradaly — Release History & Changelog
 
+## [v7.1.1] - 2026-12-21
+
+## What's New in Gradaly v7.1.1
+
+### ✨ New Features & Improvements
+- **Customizable Exam Reference Denominator ("Graded out of")**: In Advanced Mode under *Summary & Stats*, you can now set a reference denominator different from the sum of question maximums (for example, an exam with 22 reachable points graded out of `/20`, allowing grades like `21/20` or `22/20`). When export score scaling is also enabled (e.g., scaling to `/5`), it scales directly from this reference denominator.
+- **Live 50% Pass Rate KPI**: The *Summary & Stats* tab now displays the cohort pass rate (proportion of copies reaching at least 50% of the reference denominator) alongside mean, median, standard deviation, and min/max.
+- **Complete 7-Step Guided Flow in Simple Mode**: Step 6 (*Summary*) now displays a green completion badge once reviewed, includes a direct **Publish & Exports →** button, and guides you seamlessly to Step 7 (*Publication & Exports*).
+- **Clearer Step-by-Step Tutorial Badges**: Step numbers in the interactive tutorial modal are now displayed as crisp, readable numbered badges.
+
+### 🐛 Bug Fixes
+- **Project Settings Persistence**: Fixed an issue where custom student-facing exam titles, export scaling targets, reference denominators, and overflow-criteria settings were not restored when reopening a project.
+
 ## [v7.1.0] - 2026-12-21
 
 ## What's New in Gradaly v7.1.0

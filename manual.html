@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gradaly.io — User Manual / Manuel Utilisateur (v7.1.0)</title>
+    <title>Gradaly.io — User Manual / Manuel Utilisateur (v7.1.1)</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,7 +35,7 @@
                         <span class="font-semibold text-lg tracking-tight text-slate-900">Gradaly<span class="text-indigo-600">.io</span></span>
                     </a>
                     <span class="hidden sm:inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-indigo-50 text-indigo-700 border border-indigo-100" x-text="t.badge_manual"></span>
-                    <span class="hidden md:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-medium font-mono bg-slate-100 text-slate-600 border border-slate-200/80">v7.1.0</span>
+                    <span class="hidden md:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-medium font-mono bg-slate-100 text-slate-600 border border-slate-200/80">v7.1.1</span>
                 </div>
 
                 <div class="flex items-center space-x-3 sm:space-x-4">
@@ -177,8 +177,8 @@
                         <template x-for="(sec, idx) in filteredSections" :key="sec.id">
                             <div>
                                 <template x-if="sec.partHeader">
-                                    <div class="pt-2.5 pb-1 px-2 text-[11px] font-semibold uppercase tracking-wider"
-                                         :class="sec.partColor === 'teal' ? 'text-teal-700' : sec.partColor === 'indigo' ? 'text-indigo-600' : 'text-slate-400'"
+                                    <div class="pt-3 pb-1 px-2 text-[11px] font-semibold uppercase tracking-wider"
+                                         :class="sec.partColor === 'teal' ? 'text-teal-700' : sec.partColor === 'violet' ? 'text-violet-700' : sec.partColor === 'indigo' ? 'text-indigo-600' : 'text-slate-400'"
                                          x-text="sec.partHeader"></div>
                                 </template>
                                 <!-- Special Sidebar Styling for FAQ -->
@@ -199,7 +199,7 @@
                                     <a :href="'#' + sec.id"
                                        class="flex items-center gap-2.5 px-3 py-1.5 rounded-xl text-slate-600 hover:bg-slate-50 hover:text-slate-900 font-medium transition">
                                         <span class="w-1.5 h-1.5 rounded-full shrink-0"
-                                              :class="sec.partColor === 'teal' ? 'bg-teal-500' : 'bg-indigo-500'"></span>
+                                              :class="sec.partColor === 'teal' ? 'bg-teal-500' : sec.partColor === 'violet' ? 'bg-violet-500' : 'bg-indigo-500'"></span>
                                         <span class="truncate text-xs sm:text-sm" x-text="sec.shortTitle"></span>
                                     </a>
                                 </template>
@@ -227,10 +227,10 @@
                         <template x-if="sec.partBanner">
                             <div class="pt-1">
                                 <div class="p-5 sm:p-6 rounded-2xl border flex flex-col sm:flex-row sm:items-center justify-between gap-4"
-                                     :class="sec.partColor === 'teal' ? 'bg-teal-50/60 border-teal-200/80' : sec.partColor === 'indigo' ? 'bg-indigo-50/60 border-indigo-200/80' : 'bg-slate-100/70 border-slate-200/80'">
+                                     :class="sec.partColor === 'teal' ? 'bg-teal-50/60 border-teal-200/80' : sec.partColor === 'violet' ? 'bg-violet-50/60 border-violet-200/80' : sec.partColor === 'indigo' ? 'bg-indigo-50/60 border-indigo-200/80' : 'bg-slate-100/70 border-slate-200/80'">
                                     <div class="space-y-1">
                                         <div class="text-[11px] font-semibold uppercase tracking-[0.14em]"
-                                             :class="sec.partColor === 'teal' ? 'text-teal-700' : sec.partColor === 'indigo' ? 'text-indigo-600' : 'text-slate-500'"
+                                             :class="sec.partColor === 'teal' ? 'text-teal-700' : sec.partColor === 'violet' ? 'text-violet-700' : sec.partColor === 'indigo' ? 'text-indigo-600' : 'text-slate-500'"
                                              x-text="sec.partBanner.kicker"></div>
                                         <h2 class="text-lg sm:text-xl font-semibold text-slate-900" x-text="sec.partBanner.title"></h2>
                                         <p class="text-xs sm:text-sm text-slate-600 leading-relaxed" x-text="sec.partBanner.desc"></p>
@@ -408,7 +408,7 @@
             <div class="flex items-center space-x-2">
                 <div class="w-7 h-7 bg-indigo-600 rounded-md flex items-center justify-center text-white font-semibold text-sm">G</div>
                 <span class="font-semibold tracking-tight text-slate-900">Gradaly<span class="text-indigo-600">.io</span></span>
-                <span class="text-xs text-slate-400">— v7.1.0</span>
+                <span class="text-xs text-slate-400">— v7.1.1</span>
             </div>
             <div class="flex items-center gap-6 text-xs sm:text-sm font-medium">
                 <a :href="'index.html?lang=' + lang" class="text-slate-600 hover:text-indigo-600 transition" x-text="t.back_home"></a>
@@ -417,14 +417,14 @@
         </div>
     </footer>
 
-    <script src="locales/manual-nl.js?v=7.1.0"></script>
-    <script src="locales/manual-de.js?v=7.1.0"></script>
-    <script src="locales/manual-es.js?v=7.1.0"></script>
-    <script src="locales/manual-it.js?v=7.1.0"></script>
-    <script src="locales/manual-tr.js?v=7.1.0"></script>
-    <script src="locales/manual-zh.js?v=7.1.0"></script>
-    <script src="locales/manual-ja.js?v=7.1.0"></script>
-    <script src="locales/manual-ko.js?v=7.1.0"></script>
-    <script src="manual.js?v=7.1.0"></script>
+    <script src="locales/manual-nl.js?v=7.1.1"></script>
+    <script src="locales/manual-de.js?v=7.1.1"></script>
+    <script src="locales/manual-es.js?v=7.1.1"></script>
+    <script src="locales/manual-it.js?v=7.1.1"></script>
+    <script src="locales/manual-tr.js?v=7.1.1"></script>
+    <script src="locales/manual-zh.js?v=7.1.1"></script>
+    <script src="locales/manual-ja.js?v=7.1.1"></script>
+    <script src="locales/manual-ko.js?v=7.1.1"></script>
+    <script src="manual.js?v=7.1.1"></script>
 </body>
 </html>

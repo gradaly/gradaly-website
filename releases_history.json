@@ -1,18 +1,53 @@
 [
   {
-    "version": "7.1.0",
-    "tag": "v7.1.0",
+    "version": "7.1.1",
+    "tag": "v7.1.1",
     "date": "2026-12-21",
-    "notes": "## What's New in Gradaly v7.1.0\n\n*A warm thank you to **François Glineur** for his many insightful suggestions that helped shape this release!*\n\n### Grading Workspace & Ergonomics\n- **Flexible Grading Layout**: The live score and human validation header stay pinned at the top while rubric criteria scroll independently. Toggle an optional side-by-side 4th column dedicated to Justification & Feedback (with resizable splitters), while the single-question AI Grading panel stays pinned and always visible at the bottom of the main column.\n- **Stale Feedback & Justification Tracking**: Manually adjusting criteria automatically flags existing AI justification and feedback as needing an update (persisted across copies), with a dedicated filter pill and one-click or bulk AI regeneration that keeps your selected criteria untouched.\n- **Auto-Advance on Human Validation & \"To Validate\" Filter**: Validating a copy automatically moves to the next copy in the list, and a new **To validate** filter isolates AI-graded copies still awaiting human validation for the active question.\n- **Smarter Copy Selection & Filtering**: Larger copy checkboxes with Shift+Click range selection, one-click selection inversion, per-question To Grade / Graded filters, and a multi-criteria filter popup.\n- **Natural Copy Sorting**: Copies like `copy_2` now sort before `copy_10`.\n- **Persistent Zoom in Matching**: Zoom in on student name areas during matching and keep the zoom level as you step through copies with the arrow keys.\n- **Duplicate Student Assignment Warnings**: Clear alerts and conflict resolution when multiple copies are assigned to the same student.\n\n### Dedicated Publication & Exports Tab\n- **New Publication & Exports Tab**: Manage the Online Web Portal and all file exports (Excel, Moodle, PDF ZIP, Static Web, Review Web) from one dedicated workspace, with updated contextual tips across all 7 workflow steps.\n- **Custom Student-Facing Exam Title**: Set a clear display title for published portals and exports without renaming your project folder.\n- **Optional Cohort Histograms**: Let students see how their score compares to the class distribution (overall and/or per question) in the Online Web Portal, static web export, and PDF reports.\n- **Global Export Score Scaling (Advanced Mode)**: Scale exported grades to a custom target maximum score across all export formats.\n\n### AI Workflow, Reliability & Seasonal Touch\n- **Quick AI Switcher & Favorites (Advanced Mode)**: Pin your favorite AI providers/models (including Python code execution preference) and switch between them in one click from the header or the Rubric Assistant.\n- **Intentional Score Cap Option**: For questions whose compatible criteria sum above the maximum score, an optional setting lets the AI check every genuinely met criterion factually while Gradaly automatically caps the final score without false overflow warnings.\n- **Batch Grading Recovery & Resume**: Interrupt a stalled batch run while saving already-completed sub-batches, then resume only the remaining ungraded questions. Batch mode is now an opt-in advanced setting supporting Gemini, OpenAI, and Anthropic Claude.\n- **Safer Rubric Assistant & Clearer Student Feedback**: Unapplied changes warning when closing the Rubric Assistant after chatting or editing criteria, a wider Rubric Assistant window with a taller global prompt editor, improved default feedback guidance explaining why points were missed, and customizable short labels for question pills.\n- **Universal `Esc` Shortcut & Subtle Holiday Theme**: Press `Esc` to close dialogs and popovers across the app, safer post-grading dialog actions, a stabilized histogram bin-count control, and a subtle seasonal holiday theme (Dec 15 – Jan 15) that can be toggled off in one click.",
+    "notes": "## What's New in Gradaly v7.1.1\n\n### ✨ New Features & Improvements\n- **Customizable Exam Reference Denominator (\"Graded out of\")**: In Advanced Mode under *Summary & Stats*, you can now set a reference denominator different from the sum of question maximums (for example, an exam with 22 reachable points graded out of `/20`, allowing grades like `21/20` or `22/20`). When export score scaling is also enabled (e.g., scaling to `/5`), it scales directly from this reference denominator.\n- **Live 50% Pass Rate KPI**: The *Summary & Stats* tab now displays the cohort pass rate (proportion of copies reaching at least 50% of the reference denominator) alongside mean, median, standard deviation, and min/max.\n- **Complete 7-Step Guided Flow in Simple Mode**: Step 6 (*Summary*) now displays a green completion badge once reviewed, includes a direct **Publish & Exports →** button, and guides you seamlessly to Step 7 (*Publication & Exports*).\n- **Clearer Step-by-Step Tutorial Badges**: Step numbers in the interactive tutorial modal are now displayed as crisp, readable numbered badges.\n\n### 🐛 Bug Fixes\n- **Project Settings Persistence**: Fixed an issue where custom student-facing exam titles, export scaling targets, reference denominators, and overflow-criteria settings were not restored when reopening a project.",
     "downloads": {
       "total": 0,
       "macos": 0,
       "windows": 0,
       "linux": 0,
-      "updated_at": "2026-12-21T13:38:55.790Z",
+      "updated_at": "2026-12-21T18:32:18.902Z",
       "assets": {
         "Gradaly-macOS.dmg": 0,
-        "Gradaly_7.1.0_universal.dmg": 0
+        "Gradaly_7.1.1_universal.dmg": 0
+      }
+    }
+  },
+  {
+    "version": "7.1.0",
+    "tag": "v7.1.0",
+    "date": "2026-12-21",
+    "notes": "## What's New in Gradaly v7.1.0\n\n*A warm thank you to **François Glineur** for his many insightful suggestions that helped shape this release!*\n\n### Grading Workspace & Ergonomics\n- **Flexible Grading Layout**: The live score and human validation header stay pinned at the top while rubric criteria scroll independently. Toggle an optional side-by-side 4th column dedicated to Justification & Feedback (with resizable splitters), while the single-question AI Grading panel stays pinned and always visible at the bottom of the main column.\n- **Stale Feedback & Justification Tracking**: Manually adjusting criteria automatically flags existing AI justification and feedback as needing an update (persisted across copies), with a dedicated filter pill and one-click or bulk AI regeneration that keeps your selected criteria untouched.\n- **Auto-Advance on Human Validation & \"To Validate\" Filter**: Validating a copy automatically moves to the next copy in the list, and a new **To validate** filter isolates AI-graded copies still awaiting human validation for the active question.\n- **Smarter Copy Selection & Filtering**: Larger copy checkboxes with Shift+Click range selection, one-click selection inversion, per-question To Grade / Graded filters, and a multi-criteria filter popup.\n- **Natural Copy Sorting**: Copies like `copy_2` now sort before `copy_10`.\n- **Persistent Zoom in Matching**: Zoom in on student name areas during matching and keep the zoom level as you step through copies with the arrow keys.\n- **Duplicate Student Assignment Warnings**: Clear alerts and conflict resolution when multiple copies are assigned to the same student.\n\n### Dedicated Publication & Exports Tab\n- **New Publication & Exports Tab**: Manage the Online Web Portal and all file exports (Excel, Moodle, PDF ZIP, Static Web, Review Web) from one dedicated workspace, with updated contextual tips across all 7 workflow steps.\n- **Custom Student-Facing Exam Title**: Set a clear display title for published portals and exports without renaming your project folder.\n- **Optional Cohort Histograms**: Let students see how their score compares to the class distribution (overall and/or per question) in the Online Web Portal, static web export, and PDF reports.\n- **Global Export Score Scaling (Advanced Mode)**: Scale exported grades to a custom target maximum score across all export formats.\n\n### AI Workflow, Reliability & Seasonal Touch\n- **Quick AI Switcher & Favorites (Advanced Mode)**: Pin your favorite AI providers/models (including Python code execution preference) and switch between them in one click from the header or the Rubric Assistant.\n- **Intentional Score Cap Option**: For questions whose compatible criteria sum above the maximum score, an optional setting lets the AI check every genuinely met criterion factually while Gradaly automatically caps the final score without false overflow warnings.\n- **Batch Grading Recovery & Resume**: Interrupt a stalled batch run while saving already-completed sub-batches, then resume only the remaining ungraded questions. Batch mode is now an opt-in advanced setting supporting Gemini, OpenAI, and Anthropic Claude.\n- **Safer Rubric Assistant & Clearer Student Feedback**: Unapplied changes warning when closing the Rubric Assistant after chatting or editing criteria, a wider Rubric Assistant window with a taller global prompt editor, improved default feedback guidance explaining why points were missed, and customizable short labels for question pills.\n- **Universal `Esc` Shortcut & Subtle Holiday Theme**: Press `Esc` to close dialogs and popovers across the app, safer post-grading dialog actions, a stabilized histogram bin-count control, and a subtle seasonal holiday theme (Dec 15 – Jan 15) that can be toggled off in one click.",
+    "downloads": {
+      "total": 22,
+      "macos": 2,
+      "windows": 3,
+      "linux": 16,
+      "updated_at": "2026-12-21T18:32:18.904Z",
+      "assets": {
+        "Gradaly-7.1.0-1.aarch64.rpm": 2,
+        "Gradaly-7.1.0-1.x86_64.rpm": 2,
+        "gradaly-aarch64.rpm": 0,
+        "gradaly-amd64.deb": 0,
+        "gradaly-arm64.deb": 0,
+        "Gradaly-Linux-arm64.AppImage": 1,
+        "Gradaly-Linux.AppImage": 0,
+        "Gradaly-macOS.dmg": 0,
+        "Gradaly-Windows-Setup.exe": 0,
+        "gradaly-x86_64.rpm": 0,
+        "Gradaly_7.1.0_aarch64.AppImage": 1,
+        "Gradaly_7.1.0_amd64.AppImage": 2,
+        "Gradaly_7.1.0_amd64.deb": 2,
+        "Gradaly_7.1.0_arm64.deb": 2,
+        "Gradaly_7.1.0_universal.dmg": 2,
+        "Gradaly_7.1.0_x64-setup.exe": 2,
+        "SHA256SUMS-linux-arm64.txt": 2,
+        "SHA256SUMS-linux-x86_64.txt": 2,
+        "SHA256SUMS-windows.txt": 1,
+        "SHA256SUMS.txt": 1
       }
     }
   },

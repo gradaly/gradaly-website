@@ -37,24 +37,23 @@ const manualTranslations = {
                 id: "exam-getting-started",
                 guide: "exam",
                 stepNumber: "E1",
-                partHeader: "Manual 1 — Exam Mode (Teacher)",
+                partHeader: "Essential Guide — 7 Steps (Simple Mode)",
                 partColor: "indigo",
                 partBanner: {
-                    kicker: "Manual 1 • Product 1: Exam Grading Mode",
-                    title: "Complete Guide to Exam Grading by the Teacher (100% Human, AI-Assisted & Team Mode)",
-                    desc: "Self-contained guide for evaluating scanned student exam booklets — covering rubric design, offline OCR matching, manual or AI-assisted grading, team merging, and student restitution."
+                    kicker: "Manual 1 • Essential Workflow (7 Guided Steps)",
+                    title: "Exam Grading Essentials: From Blank Exam to Student Restitution",
+                    desc: "Everything you need to grade your first exam in minutes (100% Human or AI-Assisted) — following the exact 7-step order of Gradaly's Simple Mode. Power-user options (custom denominators, export scaling, per-student variables, Python, team merge, benchmarks) are grouped cleanly in the Advanced section below."
                 },
-                tag: "Exam Mode • Step 1 — Creating an Exam Project",
+                tag: "Exam Mode • Step 1 — Getting Started",
                 badge: "100% Human or AI-Assisted",
-                shortTitle: "Creating an Exam Project",
-                title: "Creating an Exam Project & 100% Human vs. AI Workflows",
-                subtitle: "Start a new Exam project (or launch the 20-copy Exam Demo) to evaluate scanned student booklets on your computer.",
+                shortTitle: "1. Getting Started & Modes",
+                title: "Creating an Exam Project, Simple vs. Advanced Mode & Free AI Trial",
+                subtitle: "Start in guided Simple Mode (7 steps), try the Step-by-Step Tutorial Pack or 20-copy Exam Demo, and switch to Advanced Mode whenever you want.",
                 paragraphs: [
-                    "<strong>What is an Exam Project (<code>Exam</code> badge)?</strong> An Exam project is designed for any written evaluation where the teacher collects student papers, scans them into PDFs, and evaluates the cohort — including <strong>finals, midterms, and in-class written assessments</strong>. It provides <strong>6 dedicated workflow tabs</strong> in the top bar: <code>1. Canvas &amp; Questions</code>, <code>2. Students</code>, <code>3. Copies</code>, <code>4. Matching</code>, <code>5. Grading</code>, and <code>6. Summary</code>.",
-                    "<strong>100% Human Mode or AI-Assisted Mode:</strong> You do <strong>not</strong> need an AI API key to grade an exam in Gradaly. Out of the box, Gradaly works in <strong>100% Human Mode</strong> with rapid keyboard shortcuts (<code>1–9</code> to toggle criteria, <code>J</code>/<code>K</code> to navigate between students), dynamic score recalculation across the entire cohort whenever you adjust criterion weights, and rich Markdown &amp; KaTeX feedback. Whenever you wish, you can connect an AI API key to unlock the <strong>AI Rubric Assistant</strong> and <strong>Multimodal AI Pre-Grading</strong> while always keeping the final human decision.",
-                    "<strong>Dedicated Project Language (Independent of UI Language):</strong> When creating a new project, choose its explicit <strong>Project Language</strong> (e.g. English, French, Dutch, German, Spanish, etc.) — you can also view or change it anytime by clicking the language flag badge next to the project name in the header or opening <strong>Project AI Settings</strong>. This project language governs generated rubrics, AI grading instructions, student feedback, and all student/course exports (annotated PDFs, Excel, Moodle CSV, QR slips, Web Portal, and Practice QR mode), even when your Gradaly desktop interface is set to a different language.",
-                    "From the <strong>Welcome Screen</strong>, click <strong>New project</strong> and select <strong>Exam Project (Teacher Grading)</strong>, or click <strong>Create demo project → Exam Project</strong> to explore a complete ready-made Physics exam with 20 handwritten student copies and a Reference Solution.",
-                    "<strong>Workspaces &amp; Where Your Projects Are Stored (Important):</strong> By default, Gradaly saves all your projects locally inside <code>Documents/Gradaly</code> and displays the active workspace path at the top of the Welcome Screen (and in the project header). <strong>Do not manually rename, move, or delete project subfolders inside your workspace from Finder or Explorer</strong> — doing so will cause them to disappear from Gradaly; always use Gradaly's built-in <strong>Rename</strong>, <strong>Duplicate</strong>, or <strong>Delete</strong> buttons instead. You can also manage <strong>multiple workspaces</strong> (e.g., one folder per academic year, semester, or course) via the <strong>Switch</strong> button on the Welcome Screen (<code>Open existing folder...</code>, <code>Create new workspace...</code>, recent workspaces, or <code>Reset to default folder</code>). If a custom workspace folder is ever moved or on a disconnected external drive, Gradaly warns you and lets you reconnect it in one click via <strong>Locate folder</strong>. Global settings (API keys, Pro license, UI language) remain shared across all workspaces."
+                    "<strong>The 7-Tab Exam Workflow:</strong> An Exam project (<code>Exam</code> badge) is built for written exams, midterms, and quizzes collected on paper and scanned into PDFs. Both Simple Mode and Advanced Mode follow the exact same <strong>7-step order</strong> in the top bar: <code>1. Rubric</code>, <code>2. Copies</code>, <code>3. Students</code> (optional), <code>4. Matching</code> (optional), <code>5. Grading</code>, <code>6. Summary</code>, and <code>7. Publication</code>.",
+                    "<strong>Simple Mode vs. Advanced Mode &amp; Free Discovery AI Trial:</strong> New users start in <strong>Simple Mode</strong> (numbered tabs with icons + labels, guided next-step bar, zero clutter) and get a built-in <strong>Free Discovery AI Trial</strong> (2 AI rubric designs + 2 AI-graded copies, no API key required). Switch to <strong>Advanced Mode</strong> anytime in one click from the top bar (compact icon-only tabs with tooltips) to unlock power-user tools. You can also grade <strong>100% manually</strong> with fast keyboard shortcuts without ever configuring an AI key.",
+                    "<strong>Step-by-Step Tutorial Pack &amp; Pre-Flight Checklist:</strong> From the Welcome Screen, click <strong>Step-by-Step Tutorial</strong> to download a ready-to-use geometry exam pack (blank sheet, 20 handwritten copies, roster CSV, and answer key) with an interactive file checklist explaining required formats and page alignment — or click <strong>Create demo project</strong> to inspect an already-graded exam.",
+                    "<strong>Workspaces &amp; Local Storage (Important):</strong> Projects are saved locally in <code>Documents/Gradaly</code> by default (and you can switch workspaces per course or academic year via <strong>Switch</strong>). Always rename, duplicate, or delete projects inside Gradaly — never manually in Finder/Explorer."
                 ],
                 screenshots: [
                     {
@@ -68,8 +67,8 @@ const manualTranslations = {
                 ],
                 callouts: [
                     {
-                        title: "Dedicated 6-Tab Exam Workspace",
-                        desc: "Rubric → Copies → Students → Matching → Grading → Summary (identical order in both Simple and Advanced modes; Simple Mode shows icons + labels, Advanced Mode keeps compact icon-only tabs with tooltips)."
+                        title: "Dedicated 7-Tab Exam Workspace",
+                        desc: "Rubric → Copies → Students → Matching → Grading → Summary → Publication (identical order in both Simple and Advanced modes; Simple Mode shows icons + labels, Advanced Mode keeps compact icon-only tabs with tooltips)."
                     },
                     {
                         title: "Simple & Advanced Modes + Free AI Trial (v7.0)",
@@ -94,30 +93,27 @@ const manualTranslations = {
                 guide: "exam",
                 stepNumber: "E2",
                 partColor: "indigo",
-                tag: "Exam Mode • Step 2 — Canvas, ID Zone & Rubric",
-                badge: "Essential for Accurate Grading",
-                shortTitle: "Canvas, ID Zone & Criteria",
-                title: "Defining Question Zones (3-Step Wizard), Scoring Policy & Solutionnaire",
-                subtitle: "Import your blank exam PDF and use the guided 3-step Question Wizard to frame single or split question/answer zones. (Note: the Student ID box now lives in the Matching tab as Step 1 of automatic matching.)",
+                tag: "Exam Mode • Step 2 — Rubric & Question Zones",
+                badge: "3-Step Guided Wizard",
+                shortTitle: "2. Rubric & Question Zones",
+                title: "Defining Question Zones (3-Step Wizard), Criteria & Reference Solution",
+                subtitle: "Import your blank exam PDF and use the guided 3-step Question Wizard to frame single or split question/answer zones. (The Student ID box is drawn later in Step 4: Matching.)",
                 paragraphs: [
-                    "In the <strong>1. Canvas &amp; Questions</strong> tab of an Exam project, begin by importing the blank exam PDF (<code>Canvas</code>). You will then draw two types of rectangular zones on the PDF pages:",
-                    "<strong>1. Draw the Student Identification Zone (<code>ID</code>):</strong> Click the <strong>Student ID Zone (Name / ID)</strong> button in the left panel and draw a rectangle on Page 1 where students write their name and student ID number. Gradaly will later crop this exact area on every copy to run <strong>100% offline OCR matching</strong> against your class roster.",
-                    "<strong>2. Draw Each Question Zone &amp; Choose the AI Statement Source (<code>Student Copy</code> vs. <code>Canvas</code>):</strong> When you trigger AI grading on a student's copy, Gradaly crops the rectangle zone you drew for that question and sends it to your chosen Vision AI model together with your rubric criteria.<br>• <strong>Single Combined Zone (Default):</strong> Whenever the layout allows, frame both the printed question statement and the student's answer box in a single rectangle. By default (<code>AI Statement: Student Copy</code>), Gradaly crops that rectangle <strong>directly from the student's copy (<code>copies/copie_XXX.pdf</code>)</strong> — so if each student has individualized numerical values on their sheet, the AI sees that student's own parameters and answer.<br>• <strong>Dissociating Statement &amp; Answer (<code>Dissocier énoncé / réponse</code>) &amp; <code>AI Statement</code> Selector:</strong> If the question statement and the answer box are on different pages or separated by other content, click <strong>Dissociate statement / answer</strong> to define two zones (<code>Statement</code> and <code>Copy Answer</code>), and select where the statement part should be cropped from:<br>&nbsp;&nbsp;– <strong><code>Student Copy</code> (<code>Copie étudiant</code>):</strong> Both the statement zone and the answer zone are cropped from <strong>each student's own copy</strong> and stitched vertically (essential when copies have student-specific numerical values or individualized questions).<br>&nbsp;&nbsp;– <strong><code>Canvas</code> (<code>Canevas</code>):</strong> The statement zone is cropped from the blank template (<code>canvas.pdf</code>) and stitched above the student's answer zone (ideal when students write on separate answer sheets that do not repeat the printed question).",
-                    "<strong>3. Understand Base Score (<code>Note de base</code>), Max Score (<code>Score max</code>), Clamping &amp; <code>Max possible</code>:</strong><br>• <strong>Score formula:</strong> Gradaly starts from the question's <strong>Base Score</strong>, adds the points of all checked criteria (<code>Raw Score = Base Score + Σ checked criteria</code>), and <strong>clamps the final question grade between <code>0</code> and <code>Max Score</code></strong>.<br>• <strong>Purely Additive OR Purely Diminutive Scheme:</strong> For an <strong>additive scheme</strong>, set <code>Base Score = 0</code> and use only positive criteria (<code>+1</code>, <code>+1.5</code>). For a <strong>diminutive / subtractive scheme</strong>, set <code>Base Score = Max Score</code> and use only negative criteria (<code>-0.5</code>, <code>-1</code>). <strong>Avoid mixing positive and negative points within the same question</strong> — a pure scheme is much clearer for both the AI and the student.<br>• <strong><code>Max possible</code> helper:</strong> Displays <code>Base Score + Σ (positive criteria)</code> so you can immediately spot if your criteria weights don't add up to <code>Max Score</code>.",
-                    "<strong>4. Bottom General Instructions Field (<code>Consignes &amp; Logique de correction / Prompt IA</code>):</strong> Use the bottom text box of each question to specify how to handle edge cases (e.g. error carried forward, equivalent forms) — and if the printed question statement is outside the cropped box, paste the plain-text question here.",
-                    "<strong>5. Import &amp; Test Your Reference Solution (<code>Solutionnaire</code> / <code>⭐ Solutionnaire</code>):</strong> Use the <strong>Statement (Canvas) / Solutionnaire</strong> toggle at the top of the PDF viewer to import your model solution PDF. It appears at the very top of the Grading tab as <strong><code>⭐ Reference Solution</code></strong>: always verify that your own Solutionnaire obtains the <strong>maximum score (<code>Max/Max</code>)</strong> on every question!",
-                    "<strong>6. Mutually Exclusive Criteria (<code>OR</code> Groups), Gap-Insertion Reordering &amp; <code>Render / Edit</code> Toggle:</strong><br>• <strong>Mutually Exclusive <code>OR</code> Criteria:</strong> Click the <strong><code>OR</code></strong> link control between two consecutive positive criteria (e.g., partial credit <em>OR</em> full credit tiers) or negative malus criteria to group them as mutually exclusive alternatives (also configurable by the AI Rubric Assistant). Checking one criterion in an <code>OR</code> group automatically unchecks the others, <code>Max possible</code> / <code>Min possible</code> bounds account for only the strongest option per group, and <code>OR</code> alternatives remain clearly visible in Annotated PDFs and Student Web Portals.<br>• <strong>Gap-Insertion Reordering:</strong> Drag and drop questions, pages, single criteria, or an entire <code>OR</code> group block together with an explicit gap-insertion indicator.<br>• <strong>Unified <code>Render / Edit</code> Toggle:</strong> Switch seamlessly between live Markdown + KaTeX math preview and raw source editing on every criterion description, question instruction, and project AI prompt."
+                    "In the <strong>1. Rubric</strong> tab, import your blank exam PDF (<code>canvas.pdf</code>), then click <strong>+ Add Question</strong> to launch the <strong>3-step Question Wizard</strong>:",
+                    "<strong>1. Frame Each Question Zone:</strong> Choose visually whether the question prompt and student answer are in a <strong>Single Combined Box</strong> (default) or in <strong>Separate Statement &amp; Answer Boxes</strong> (e.g., printed questions on prefix pages and answers on separate sheets). Draw the rectangle(s) on the blank PDF and confirm inline. Whenever possible, include both the printed question statement and the answer area so the AI has full context.",
+                    "<strong>2. Set Criteria, Max Score &amp; Mutually Exclusive <code>OR</code> Groups:</strong><br>• <strong>Score formula:</strong> Gradaly computes <code>Base Score + Σ checked criteria</code> and automatically clamps every question score between <code>0</code> and <code>Max Score</code>.<br>• <strong>Purely Additive or Subtractive:</strong> Start from <code>0</code> with positive criteria (<code>+1</code>, <code>+1.5</code>), or from <code>Max Score</code> with penalties (<code>-0.5</code>, <code>-1</code>).<br>• <strong>Mutually Exclusive <code>OR</code> Groups:</strong> Link consecutive criteria (e.g. partial vs. full credit tiers) with <code>OR</code> so checking one automatically unchecks the others.<br>• <strong>Custom Short Pill Labels &amp; Resizable Fields:</strong> Give questions optional 1–4 character short labels (e.g. <code>1a</code>, <code>2b</code>) for compact pills in Grading, drag-and-drop to reorder, and click any criterion or instruction to edit Markdown + KaTeX math.",
+                    "<strong>3. Optional Reference Solution (<code>⭐ Solutionnaire</code>):</strong> Switch to the <strong>Solution</strong> toggle at the top of the PDF viewer to import your model solution PDF. It appears pinned at the top of the Grading tab so you can verify that your own solution scores <code>Max/Max</code> on every question."
                 ],
                 screenshots: [
                     {
                         filePrefix: "02_questions",
-                        caption: "Exam Mode — Canvas & Questions Tab: Student ID Zone button, Base/Max/Max-possible scores, checkable criteria, bottom AI instructions, and Statement / Solutionnaire toggle"
+                        caption: "Exam Mode — Rubric Tab: Question list, Base/Max/Max-possible scores, checkable criteria with OR groups, AI instructions, and Statement / Solution toggle"
                     }
                 ],
                 callouts: [
                     {
-                        title: "Student ID Zone for Offline OCR",
-                        desc: "Frame the header box on Page 1 once; Gradaly will extract it on all scanned copies for local name/matricule recognition."
+                        title: "3-Step Question Wizard",
+                        desc: "Pick single-box or split question/answer layout visually, draw with color-coded guides, then design criteria manually or with AI."
                     },
                     {
                         title: "Purely Additive or Diminutive Rubric",
@@ -140,14 +136,14 @@ const manualTranslations = {
                 partColor: "indigo",
                 tag: "Exam Mode • Step 3 — AI Rubric Assistant",
                 badge: "Interactive Chat & Calibration",
-                shortTitle: "AI Rubric Assistant",
+                shortTitle: "3. AI Rubric Assistant",
                 title: "Co-Designing & Calibrating Exam Criteria with the AI Rubric Assistant",
-                subtitle: "Generate or refine your grading rubric from the question and solutionnaire PDF, iterate via chat, and paste screenshots of real student copies.",
+                subtitle: "Generate or refine your grading rubric from the question and solutionnaire PDF, edit criteria directly, and paste screenshots of real student copies.",
                 paragraphs: [
-                    "On any question in <strong>Canvas &amp; Questions</strong>, click <strong>Design / Edit with AI</strong> (<code>Concevoir / Modifier avec l'IA</code>) to open the interactive <strong>AI Rubric Assistant</strong>.",
-                    "<strong>1. Configure Your Rubric Preferences:</strong> Specify the question's <code>Max Score</code>, choose an <strong>Additive</strong> or <strong>Subtractive</strong> policy, and pick your target <strong>number of criteria</strong> (3, 4, 5, or free). If you loaded a <code>Solutionnaire</code> PDF, check <em>\"Use the reference solution answer as reference\"</em> so the AI inspects both the question and your model solution.",
-                    "<strong>2. Iterate in Chat Mode &amp; Paste Student Screenshots (<code>Cmd+V</code> / <code>Ctrl+V</code>):</strong> Refine the proposed criteria in natural language on the right. Even better: take a screenshot of an actual student's handwritten answer, <strong>paste it directly into the chat</strong>, and write: <em>\"I think this student answer deserves full credit, please adapt the criteria and grading instructions accordingly.\"</em>",
-                    "<strong>3. Apply &amp; Calibrate on a Few Copies:</strong> Click <strong>Validate and apply to question</strong>, then test the rubric on your <code>⭐ Reference Solution</code> and on 2–3 student copies in the Grading tab before launching a full-cohort batch."
+                    "On any question in <strong>1. Rubric</strong>, click <strong>Design / Edit with AI</strong> to open the full-width <strong>AI Rubric Assistant</strong>.",
+                    "<strong>1. Configure &amp; Generate:</strong> Set the <code>Max Score</code>, pick Additive or Subtractive scoring, and optionally check <em>\"Use the reference solution answer as reference\"</em>.",
+                    "<strong>2. Refine by Chat or Direct Editing (<code>Cmd+V</code> / <code>Ctrl+V</code>):</strong> Edit any criterion, point weight, or global instruction directly on the left, or chat on the right — you can even <strong>paste screenshots of real student answers</strong> so the AI adapts the rubric to valid alternative methods.",
+                    "<strong>3. Apply Safely:</strong> Click <strong>Validate and apply to question</strong> to save the rubric into your question. If you close the window (or press <code>Esc</code>) after chatting or editing without applying, Gradaly warns you so you never lose your work."
                 ],
                 screenshots: [
                     {
@@ -171,16 +167,15 @@ const manualTranslations = {
                 guide: "exam",
                 stepNumber: "E4",
                 partColor: "indigo",
-                tag: "Exam Mode • Step 4 — Roster, Copies & Offline OCR",
+                tag: "Exam Mode • Steps 2–4 — Copies, Students & Offline Matching",
                 badge: "100% Local & Offline",
-                shortTitle: "Roster, Copies & OCR Matching",
-                title: "Student Roster (CSV / Excel), Per-Student Prompt Variables, PDF Splitting & Offline OCR",
-                subtitle: "Import your class list from CSV or Excel, inject per-student rubric variables for individualized exams, slice bulk PDFs, and match identities locally.",
+                shortTitle: "4. Copies, Students & Matching",
+                title: "Importing Scans, Class Roster & 100% Offline OCR Matching",
+                subtitle: "Split bulk PDF scans, import your CSV/Excel class roster, draw the Student ID box right inside Matching, and verify identities with persistent zoom.",
                 paragraphs: [
-                    "In the <strong>2. Students</strong> tab, import your class roster directly from a <strong>CSV or Excel file (<code>.xlsx</code>, <code>.xls</code>, <code>.ods</code>, with multi-sheet selection)</strong> exported from Moodle, Canvas, Excel, or ADE. Gradaly maps <strong>Student ID (Matricule)</strong>, <strong>Last Name</strong>, <strong>First Name</strong>, <strong>Email</strong>, and <strong>Group</strong>, automatically handles <strong>headerless files</strong> and <strong>combined Full-Name columns</strong>, and lets you opt in to keep arbitrary extra columns (including multi-sentence texts, editable inline in the Students table).",
-                    "<strong>Per-Student Prompt Variables (<code>{{COLUMN}}</code> &amp; <code>{{COLUMN | default}}</code>) for Individualized / Parameterized Exams:</strong> Any non-identifying extra column imported in your CSV/Excel roster (e.g. <code>{{CORRIGE_Q1}}</code>, <code>{{VARIANT}}</code>, <code>{{EXPECTED_ANSWER}}</code>) can be referenced directly inside a question's <strong>AI Instructions</strong> or a criterion's <strong>Description</strong> (via clickable variable chips in the Questions tab). Before grading each copy, Gradaly substitutes the matched student's exact values in memory — while <strong>strictly blocking student identity fields (Name, Email, ID) for GDPR safety</strong> and defensively skipping/warning if a copy is unmatched or a variable cell is empty.",
-                    "In the <strong>3. Copies</strong> tab, import either individual student PDFs or a <strong>single multi-student bulk PDF</strong> from the photocopy scanner. Specify the page count per booklet (e.g. 4 pages per student) to slice the batch into <code>copie_01.pdf</code>, <code>copie_02.pdf</code>, etc. If your canvas starts with <strong>unscanned exam question pages</strong> (making student copies or your reference solution shorter than the canvas), Gradaly automatically detects the difference on import and offers to <strong>prepend the first pages of the canvas</strong> so every stored PDF has the exact same page count and page numbers as the canvas. If your scanner produced heavy high-resolution files (<strong>&gt; 220 DPI</strong>), Gradaly also detects it on import and offers a <strong>1-click native optimization to 200 DPI</strong> (cutting project size by up to 4× for faster sharing and cloud sync). You can also run the <strong>on-demand Copy Integrity Audit</strong> to detect upside-down (180°), swapped, or missing pages with 1-click PDF repair.",
-                    "In the <strong>4. Matching</strong> tab, click <strong>Auto-match Copies</strong>. Gradaly crops the Student ID Zone from Page 1 of each copy, runs <strong>100% offline handwriting recognition</strong> on your computer (zero student data ever leaves your machine), and combines both handwritten <strong>names and student ID numbers</strong> to classify every copy into three clear categories: <strong>Confirmed</strong> (high certainty), <strong>To review</strong> (pre-matched for 1-click or <code>Enter</code>/<code>V</code> confirmation, with alternative suggestions ready if needed), and <strong>Unmatched</strong> (for manual assignment)."
+                    "<strong>Step 2 — Copies (<code>2. Copies</code>):</strong> Import individual student PDFs or a <strong>single bulk PDF</strong> from your scanner and specify the number of pages per booklet to slice it automatically (with natural sorting: <code>copy_2</code> before <code>copy_10</code>). If your blank exam starts with <strong>unscanned prefix question pages</strong>, Gradaly detects the page-count difference and offers to prepend those pages automatically. High-resolution scans (&gt; 220 DPI) can be optimized to 200 DPI in 1 click, and the <strong>Copy Integrity Audit</strong> detects upside-down or swapped pages.",
+                    "<strong>Step 3 — Students (<code>3. Students</code>, optional):</strong> Import your class roster from <strong>CSV or Excel (<code>.xlsx</code>, <code>.xls</code>, <code>.ods</code>)</strong> exported from Moodle, Canvas, Excel, or ADE (mapping Student ID, Name, Email, and Group). <em>(Need individualized per-student variables like <code>{{EXPECTED_ANSWER}}</code>? See the Advanced section below.)</em>",
+                    "<strong>Step 4 — Matching (<code>4. Matching</code>, optional):</strong><br>• <strong>1. Draw the Student ID Zone right here:</strong> Click <strong>Define Student ID Zone</strong> at the top of the Matching tab and frame the name/ID header box on Page 1.<br>• <strong>2. Run 100% Offline OCR:</strong> Click <strong>Auto-match Copies</strong>. Gradaly recognizes handwritten names and IDs completely offline (zero cloud upload) and sorts copies into <strong>Confirmed</strong>, <strong>To review</strong> (confirm in 1 click or with <code>Enter</code>/<code>V</code>), and <strong>Unmatched</strong>.<br>• <strong>3. Persistent Zoom &amp; Duplicate Alerts:</strong> Zoom in on the handwritten name area and keep that zoom level as you step through copies with <code>↑</code>/<code>↓</code>. If two copies are ever assigned to the same student, Gradaly displays a clear warning banner to resolve the conflict immediately."
                 ],
                 screenshots: [
                     {
@@ -214,16 +209,14 @@ const manualTranslations = {
                 partColor: "indigo",
                 tag: "Exam Mode • Step 5 — The Grading Console",
                 badge: "100% Human, Standard AI or Batch Flex (-50%)",
-                shortTitle: "Manual & AI-Assisted Grading",
-                title: "The 3-Pane Grading Console: Manual Speed, AI Calibration & Batch Mode",
-                subtitle: "Navigate question-by-question across the cohort, understand the 3-color status code, calibrate on single copies, and run Batch AI pre-grading.",
+                shortTitle: "5. Grading Console",
+                title: "The Flexible Grading Console: Manual Speed, AI Calibration & Smart Filters",
+                subtitle: "Navigate question-by-question across the cohort, review AI pre-grading with an optional 4th column, and validate copies effortlessly.",
                 paragraphs: [
-                    "The <strong>5. Grading</strong> tab features three synchronized panes: the <strong>Student List</strong> on the left (with the pinned <code>⭐ Reference Solution</code> at the top), the <strong>Interactive PDF Viewer</strong> in the center, and the <strong>Question &amp; Criteria Workstation</strong> on the right.",
-                    "<strong>1. Question Circles &amp; 2D Keyboard Navigation:</strong> Click any numbered question circle (<code>1</code>, <code>2</code>, <code>3</code>...) at the top right or press <code>←</code> / <code>→</code> (or <code>H</code> / <code>L</code>) to jump from one question to another. Use <code>↑</code> / <code>↓</code> (or <code>K</code> / <code>J</code>) to move across students on the same question, toggle rubric criteria #1–#9 with keys <code>1–9</code>, validate manually with <code>V</code>, and press <code>?</code> (or click the <code>⌨️</code> icon in the top bar) at any time to display the built-in keyboard shortcuts cheat sheet.",
-                    "<strong>2. The 3-Color Status Code:</strong><br>• 🟢 <strong>Green (<code>AI</code>):</strong> Pre-graded by the AI (awaiting your human review).<br>• 🔵 <strong>Blue (<code>Human</code>):</strong> Graded, modified, or explicitly validated by a human teacher.<br>• ⚪ <strong>Grey (<code>To grade</code>):</strong> Not graded yet.",
-                    "<strong>3. Calibrating on a Single Copy, Inspecting the AI Query &amp; Launching Full-Cohort Batch AI:</strong><br>• <strong>Single-Question Calibration &amp; Instant Interrupt (<code>✕ Stop</code>):</strong> At the bottom right, click <strong>Re-run AI for this question</strong> to test your rubric on the current student only. If a reasoning model takes too long, click the red <strong><code>✕ Stop</code> (<code>Interrompre</code>)</strong> button right next to the spinner to abort the evaluation immediately.<br>• <strong>Live AI Query &amp; Image Inspector (<code>👁️ AI Query</code> / <code>Requête IA</code>):</strong> Click the <strong><code>👁️ AI Query</code></strong> button next to the single-question evaluation button to open the interactive <strong>AI Query Inspector Modal</strong>. It shows you in real time: (1) the <strong>exact cropped/stitched JPEG image</strong> sent to the Vision model and whether the question statement part comes from the <strong>Student Copy</strong> or the <strong>Blank Canvas (<code>canvas.pdf</code>)</strong> (with a 1-click toggle to switch between both), (2) the complete <strong>System Prompt &amp; User Prompt</strong>, and (3) the <strong>exact HTTP JSON Payload structure</strong> (including active tools like <code>code_execution</code> and the JSON response schema).<br>• <strong>Multi-Copy Batch Launch (<code>▶ AI Grading</code>):</strong> Click <strong>▶ AI Grading</strong> at the top left to grade selected copies and questions. Choose between <strong>⚡ Standard Mode</strong> (question-level <code>(copy, question)</code> parallel workers with shared PDF caching) and <strong>🌿 Flex / Asynchronous Batch Mode (-50% cost discount)</strong>, recommended for full cohorts with direct Gemini, OpenAI, or Anthropic keys.<br>• <strong>Optional Grading Anomaly Detection (<code>⚠️ Anomalies</code>):</strong> Enabled by default in AI Settings, the AI automatically flags physical or visual anomalies during grading (answer written outside the box, crossed-out/ambiguous work, illegible handwriting, or mismatched page) so you can filter by <code>⚠️ Anomalies</code> and resolve or dismiss each alert in 1 click.",
-                    "<strong>4. Flexible Layout, Stale Feedback Tracking &amp; Smart Filters (New in v7.1):</strong><br>• <strong>Pinned Score &amp; Optional Side-by-Side 4th Column:</strong> The live score and human validation header stay pinned at the top while rubric criteria scroll independently, and the single-question <strong>AI grading for this question</strong> panel stays pinned at the bottom. Click the layout toggle to open a dedicated, resizable <strong>4th column for Justification &amp; Feedback</strong>.<br>• <strong>Auto-Advance &amp; \"To Validate\" Filter:</strong> Clicking <strong>Human Validation</strong> (or pressing <code>V</code>) automatically advances to the next copy, and the <strong>To validate</strong> filter isolates AI-graded copies still awaiting your validation for the active question.<br>• <strong>Persistent Stale Feedback Detection:</strong> Manually adjusting criteria automatically flags existing AI justification and feedback as needing an update (persisted across copies), with a dedicated <strong>Needs update</strong> filter and one-click or bulk AI regeneration that preserves your selected criteria.<br>• <strong>Smarter Copy Selection &amp; Multi-Criteria Filter:</strong> Larger copy checkboxes with <code>Shift+Click</code> range selection, one-click selection inversion, per-question <em>To grade</em> / <em>Graded</em> filters, a multi-criteria filter popup (<code>AND</code>/<code>OR</code>), and natural copy sorting (<code>copy_2</code> before <code>copy_10</code>).<br>• <strong>Quick AI Switcher &amp; Batch Recovery (Advanced Mode):</strong> Pin favorite AI models (with Python code execution preference) in the top bar or Rubric Assistant, enable opt-in <strong>Batch Mode (-50%)</strong> in <em>Settings → Advanced</em> (Gemini, OpenAI, Anthropic), interrupt a stalled batch while saving completed sub-batches, and resume only ungraded questions. For rubrics whose compatible criteria sum above <code>MAX_SCORE</code>, enable <strong>Intentional cap</strong> on the question so the AI checks all met criteria factually while Gradaly caps the score automatically.",
-                    "<strong>5. <code>Render / Edit</code> Preview &amp; Multi-Model Benchmark / Regression Suites:</strong><br>• <strong>Unified <code>Render / Edit</code> Toggle:</strong> Toggle live Markdown + KaTeX rendering vs. direct editing right inside <em>AI Justification</em> and <em>Student Feedback</em>.<br>• <strong>Multi-Model Benchmark &amp; Regression Suites (<code>⭐</code>):</strong> Capture human-validated student answers into reusable benchmark suites and launch multi-model comparison campaigns (Gemini, GPT, Claude, OpenRouter, institutional servers, local Ollama) from the Welcome Screen's <strong>Benchmark</strong> workspace. Configure provider/model presets from guided dropdowns, run mandatory pre-flight Vision and Python sandbox checks before execution, parallelize across <code>1–16</code> workers (with local Ollama VRAM protection) under a live multi-phase progress bar, compare MAE, exact match rates, per-criterion F1, latency, and tokens, or open any suite directly as a full Gradaly project to refine ground truth."
+                    "The <strong>5. Grading</strong> tab synchronizes the <strong>Student List</strong> (left, with <code>⭐ Reference Solution</code> pinned at the top), the <strong>Interactive PDF Viewer</strong> (center), and the <strong>Question &amp; Criteria Workstation</strong> (right).",
+                    "<strong>1. Flexible Layout &amp; Keyboard Speed:</strong> The live score and validation header stay pinned at the top while rubric criteria scroll independently, and the single-question <strong>AI grading for this question</strong> panel stays pinned at the bottom. Toggle the <strong>side-by-side 4th column</strong> to display Justification &amp; Feedback next to the criteria. Use <code>↑</code>/<code>↓</code> to step across copies, <code>←</code>/<code>→</code> across questions, <code>1–9</code> to toggle criteria, <code>V</code> for Human Validation (auto-advancing to the next copy), <code>Esc</code> to close any popup, and <code>?</code> for all shortcuts.",
+                    "<strong>2. Status Code &amp; Smart Filters:</strong><br>• 🟢 <strong>AI</strong> (awaiting human validation) · 🔵 <strong>Human</strong> (validated) · ⚪ <strong>To grade</strong>.<br>• Filter per question by <strong>To grade</strong>, <strong>Graded</strong>, <strong>To validate</strong> (isolating AI-graded copies still awaiting your validation), <strong>Needs update</strong> (copies whose criteria you edited manually so their AI feedback/justification should be refreshed), or open the <strong>Multi-Criteria Filter</strong> (<code>AND</code>/<code>OR</code>). Use larger checkboxes with <code>Shift+Click</code> range selection and one-click selection inversion.",
+                    "<strong>3. Single-Question Calibration &amp; Bulk AI Grading:</strong> Click <strong>AI grading for this question</strong> at the bottom right to calibrate on the displayed copy (with instant <code>✕ Stop</code>), or click <strong>▶ AI Grading</strong> at the top left to grade selected copies and questions in parallel — including a bulk option to regenerate only stale feedback/justifications while keeping your manually checked criteria untouched."
                 ],
                 screenshots: [
                     {
@@ -232,7 +225,7 @@ const manualTranslations = {
                     },
                     {
                         filePrefix: "07b_grading_single_ai",
-                        caption: "Bottom of Right Pane: AI Justification, Student Feedback (Markdown + KaTeX), Override protection checkboxes, and 'Re-run AI for this question'"
+                        caption: "Bottom of Right Pane: AI Justification, Student Feedback (Markdown + KaTeX), Override protection checkboxes, and 'AI grading for this question'"
                     },
                     {
                         filePrefix: "07c_grading_launch_modal",
@@ -255,11 +248,84 @@ const manualTranslations = {
                 ]
             },
             {
+                id: "exam-analytics-and-exports",
+                guide: "exam",
+                stepNumber: "E6–E7",
+                partColor: "indigo",
+                tag: "Exam Mode • Steps 6 & 7 — Summary, Publication & Exports",
+                badge: "Statistics • Web Portal • Excel • Moodle • PDF",
+                shortTitle: "6–7. Summary & Publication",
+                title: "Cohort Summary (with 50% Pass Rate) & Dedicated Publication & Exports Tab",
+                subtitle: "Review cohort distributions and pass rate in Step 6 (Summary), then publish to the Online Web Portal or export files in Step 7 (Publication & Exports).",
+                paragraphs: [
+                    "<strong>Step 6 — Summary (<code>6. Summary</code>):</strong> Computes real-time cohort KPIs — <strong>Mean</strong>, <strong>Median</strong>, <strong>Pass rate (≥ 50%)</strong>, standard deviation, min/max, adjustable <code>[a, b[</code> histograms, and per-criterion success rates. Click <strong>Publication &amp; Exports →</strong> at the top right (or Step 7 in the top bar) when you are ready to return results.",
+                    "<strong>Step 7 — Publication &amp; Exports (<code>7. Publication</code>):</strong> Brings together the <strong>Online Web Portal</strong> (left) and all <strong>File Exports</strong> (right), plus a shared <strong>Custom Student-Facing Exam Title</strong> and optional <strong>Cohort Score Histograms</strong> (overall and/or per question) so students can see where they stand:<br>1) <strong>Online Web Portal (Zero-Knowledge):</strong> Publish encrypted graded copies online and notify students via direct cloud email, mail merge (<code>.xlsx</code>/<code>.csv</code> from your own university email), Moodle link, or printable QR slips.<br>2) <strong>Multi-Sheet Excel Gradebook</strong> (global summary + 1 tab per question).<br>3) <strong>Moodle Export (Gradebook CSV &amp; Assignment Grading Worksheet)</strong> embedding both the grade and each student's clickable personal consultation URL.<br>4) <strong>Individual Annotated PDFs (ZIP)</strong> with customizable filename templates (<code>{nom}_{prenom}_{projet}.pdf</code>) and optional cohort histograms."
+                ],
+                screenshots: [
+                    {
+                        filePrefix: "08_stats",
+                        caption: "Step 6 — Summary Tab: Cohort KPIs (Mean, Median, 50% Pass Rate), score distribution histograms, and per-criterion success rates"
+                    },
+                    {
+                        filePrefix: "08b_publish",
+                        caption: "Step 7 — Publication & Exports Tab: Online Web Portal on the left, 1-click File Exports on the right, and shared Exam Title / Scaling controls at the top"
+                    }
+                ],
+                callouts: [
+                    {
+                        title: "Excel Gradebook & Annotated PDFs",
+                        desc: "Export official university gradebooks and individual PDF copies with detailed criterion breakdowns and KaTeX math."
+                    },
+                    {
+                        title: "Moodle CSV Export & Online Copy Links",
+                        desc: "Import grades and clickable personal consultation URLs directly into Moodle (Gradebook CSV import or Assignment offline grading worksheet)."
+                    },
+                    {
+                        title: "Encrypted Student Consultation Portal",
+                        desc: "Students view their graded copy, checked criteria, and personalized feedback via Moodle, email magic link, or individual QR slip."
+                    }
+                ]
+            },
+            {
+                id: "exam-advanced-scoring",
+                guide: "exam",
+                stepNumber: "A1",
+                partHeader: "Advanced Features (Advanced Mode)",
+                partColor: "violet",
+                partBanner: {
+                    kicker: "Advanced Mode • Optional Power-User Scenarios",
+                    title: "Advanced Scoring, Individualized Exams, Python & Team Workflows",
+                    desc: "Switch to Advanced Mode from the top bar whenever you need these specialized features — beginners can safely skip this section."
+                },
+                tag: "Advanced • Real-World Scoring Scenarios",
+                badge: "Advanced Mode Only",
+                shortTitle: "A1. Advanced Scoring & Scenarios",
+                title: "Advanced Scenarios: Custom Denominators, Bonus Caps, Per-Student Variables & Python",
+                subtitle: "Concrete recipes for bonus-point exams (22 pts graded /20 → /5), intentionally capped rubrics, individualized exams, and Python verification.",
+                paragraphs: [
+                    "<strong>Scenario 1 — Exam Totaling 22 pts Graded Out of /20, Then Scaled to /5:</strong> Suppose your exam questions add up to <strong>22 reachable points</strong> (e.g., 2 bonus points or a difficulty cushion), and you want students to see grades out of <code>/20</code> (allowing <code>21/20</code> or <code>22/20</code>). In <strong>6. Summary</strong> (Advanced Mode), set <strong>Exam reference denominator (Graded out of)</strong> to <code>20</code>: the Mean, Median, and <strong>50% Pass rate (≥ 10)</strong> update live, and histograms automatically extend to include scores above 20. If you then set <strong>Export Score Scaling</strong> to <code>/5</code> in <strong>7. Publication</strong>, Gradaly divides by <code>20</code> (×0.25, not ÷22) — so <code>20/20 → 5/5</code>, <code>21/20 → 5.3/5</code>, and <code>22/20 → 5.5/5</code> across Excel, Moodle, PDF, and the Web Portal.",
+                    "<strong>Scenario 2 — Rubric With Compatible Bonus Criteria (Intentional Cap):</strong> When a single question's compatible criteria sum above its <code>Max Score</code> (e.g., 5 items worth +1 pt on a <code>/4</code> question), enable <strong>Intentional cap: evaluate all criteria factually</strong> right below the score bar in <strong>1. Rubric</strong>. The AI then checks every genuinely met criterion factually (outside Exclusive <code>OR</code> groups) while Gradaly automatically caps the final score at <code>Max Score</code> without false overflow warnings.",
+                    "<strong>Scenario 3 — Individualized / Parameterized Exams (Per-Student Variables):</strong> Import extra non-identifying columns in your CSV/Excel roster (e.g. <code>EXPECTED_ANSWER</code>, <code>VARIANT</code>) and reference them as <code>{{EXPECTED_ANSWER}}</code> inside question instructions or criterion descriptions. Gradaly substitutes each matched student's values locally in memory before grading while strictly blocking identity fields (Name, Email, ID). For separate question/answer layouts where each student has custom numbers printed on their sheet, keep <code>AI Statement: Student Copy</code>.",
+                    "<strong>Scenario 4 — Python Code Execution, AI Image Resolution &amp; Quick AI Favorites:</strong><br>• <strong>Python Sandbox:</strong> Enable Python code execution in AI Settings (Gemini / OpenAI) so the AI verifies algebra, integrals, and numerical derivations programmatically.<br>• <strong>AI Image Resolution (Settings → Advanced):</strong> Choose <strong>Economy (72 DPI)</strong>, <strong>Standard (144 DPI, default)</strong>, or <strong>High (216 DPI)</strong> for dense handwritten math, and inspect exact pixels in the opt-in <strong>AI Query Inspector</strong>.<br>• <strong>Quick AI Switcher:</strong> Pin your favorite models (including Python preference) to switch in 1 click from the top bar or Rubric Assistant."
+                ],
+                screenshots: [],
+                callouts: [
+                    {
+                        title: "22 pts → Graded /20 → Scaled /5",
+                        desc: "Set the reference denominator in Summary to simulate the 50% pass rate live; export scaling divides by /20 (÷4) so bonus points are preserved."
+                    },
+                    {
+                        title: "Intentional Cap & Per-Student Variables",
+                        desc: "Let the AI evaluate all bonus criteria factually, or inject per-student CSV columns ({{VAR}}) for individualized exams with strict GDPR protection."
+                    }
+                ]
+            },
+            {
                 id: "exam-collaborative-sharing",
                 guide: "exam",
-                stepNumber: "E6",
-                partColor: "indigo",
-                tag: "Exam Mode • Step 6 — Team Grading (Gradaly Pro)",
+                stepNumber: "A2",
+                partColor: "violet",
+                tag: "Advanced • Team Grading (Gradaly Pro)",
                 badge: "Collaborative Share & Merge • PRO",
                 shortTitle: "Team Share & Merge (PRO)",
                 title: "Collaborative Project Sharing & Selective Per-Question Merge",
@@ -292,9 +358,9 @@ const manualTranslations = {
             {
                 id: "exam-snapshots-comparison",
                 guide: "exam",
-                stepNumber: "E7",
-                partColor: "indigo",
-                tag: "Exam Mode • Step 7 — Grading Archives & Comparison (Gradaly Pro)",
+                stepNumber: "A3",
+                partColor: "violet",
+                tag: "Advanced • Grading Archives & Comparison (Gradaly Pro)",
                 badge: "Archives & Pairwise Comparison • PRO",
                 shortTitle: "Archives & Comparison (PRO)",
                 title: "Grading Archives, Safe Restore & Pairwise Comparison (Gradaly Pro)",
@@ -322,46 +388,11 @@ const manualTranslations = {
                 ]
             },
             {
-                id: "exam-analytics-and-exports",
-                guide: "exam",
-                stepNumber: "E8",
-                partColor: "indigo",
-                tag: "Exam Mode • Step 8 — Statistics & Restitution",
-                badge: "Excel • Moodle CSV • Annotated PDFs • Web Portal",
-                shortTitle: "Statistics, Moodle, PDF & Web Portal",
-                title: "Cohort Analytics, Moodle Export, Annotated PDFs & Student Consultation Portal",
-                subtitle: "Analyze score distributions, import grades and personal consultation links into Moodle, and return rich individual feedback to your students.",
-                paragraphs: [
-                    "The <strong>6. Summary</strong> tab computes real-time cohort statistics: mean, median, standard deviation, min/max, unambiguous histograms <code>[a, b[</code>, and per-criterion validation rates.",
-                    "The dedicated <strong>7. Publication &amp; Exports</strong> tab brings together the <strong>Online Web Portal</strong> (left) and all <strong>File Exports</strong> (right), along with shared controls to set a <strong>Custom Student-Facing Exam Title</strong>, optionally include <strong>Cohort Score Histograms</strong> (overall and/or per question) so students can see where they stand, and — in Advanced Mode — apply <strong>Global Export Score Scaling</strong> to rescale all exported grades to a target maximum (e.g. <code>/20</code> → <code>/5</code>). Choose among four restitution channels (1-copy preview in Free mode; full cohort in Gradaly Pro):<br>1) <strong>Multi-Sheet Excel Gradebook</strong> (global summary + 1 tab per question, for all copies or a selected subset).<br>2) <strong>Moodle Export (Gradebook CSV &amp; Assignment Grading Worksheet)</strong>: generate a standard UTF-8 CSV for <em>Moodle Gradebook → Import → CSV file</em> or automatically fill in an offline grading worksheet downloaded from a <em>Moodle Assignment</em> (matching by Student ID / Matricule or Email), embedding both the scaled grade and each student's clickable <strong>personal encrypted consultation URL</strong> inside the Moodle <em>Feedback</em> column!<br>3) <strong>Individual Annotated PDFs (ZIP or Single Copy) with Customizable Filename Format</strong>: combines a summary cover sheet (with optional cohort histograms) and the student's handwritten pages, with flexible filename placeholders (<code>{nom}</code>, <code>{prenom}</code>, <code>{id}</code>, <code>{projet}</code>, <code>{copie}</code>, <code>{groupe}</code>) and live preview.<br>4) <strong>Zero-Knowledge Student Consultation Web Portal</strong>: publish and sync encrypted graded copies online at high speed (hardware-aware multi-core CPU pipeline + 10 parallel HTTP/2 binary streams), notify students either via <strong>Direct Cloud Email (<code>@gradaly.io</code>)</strong> or via <strong>Mail Merge Export (<code>Publipostage</code> — your own university email address in Outlook Web / Microsoft 365, Word + Outlook Desktop, or Thunderbird)</strong> using a ready-to-use Excel <code>.xlsx</code> table or <code>.csv</code> file, export directly for <strong>Moodle</strong>, or print <strong>cut-out individual QR code slips</strong> to hand out in class."
-                ],
-                screenshots: [
-                    {
-                        filePrefix: "08_stats",
-                        caption: "Summary Tab (Exam Mode): Cohort KPIs, score distribution histograms, per-criterion success rates, and Export Hub"
-                    }
-                ],
-                callouts: [
-                    {
-                        title: "Excel Gradebook & Annotated PDFs",
-                        desc: "Export official university gradebooks and individual PDF copies with detailed criterion breakdowns and KaTeX math."
-                    },
-                    {
-                        title: "Moodle CSV Export & Online Copy Links",
-                        desc: "Import grades and clickable personal consultation URLs directly into Moodle (Gradebook CSV import or Assignment offline grading worksheet)."
-                    },
-                    {
-                        title: "Encrypted Student Consultation Portal",
-                        desc: "Students view their graded copy, checked criteria, and personalized feedback via Moodle, email magic link, or individual QR slip."
-                    }
-                ]
-            },
-            {
                 id: "exam-ai-settings",
                 guide: "exam",
-                stepNumber: "E9",
-                partColor: "indigo",
-                tag: "Exam Mode • Step 9 — AI Configuration (Optional • BYOK)",
+                stepNumber: "A4",
+                partColor: "violet",
+                tag: "Advanced • AI Providers, Batch (-50%) & Benchmarks",
                 badge: "BYOK • OpenRouter • Gemini • GPT • Claude • OpenAI-Compatible",
                 shortTitle: "BYOK, API Keys & Choosing an AI Model",
                 title: "Bring Your Own Key (BYOK), API Keys & Choosing the Right AI Model",
@@ -476,7 +507,7 @@ const manualTranslations = {
                 faqs: [
                     {
                         q: "How does Gradaly's AI grading work under the hood, and does the question image come from the student's copy or the blank canvas?",
-                        a: "<p>When you ask the AI to grade a question on a student's paper, Gradaly extracts the <strong>cropped image of the rectangle zone</strong> you drew for that question and sends it to your chosen Vision AI model together with a structured prompt containing your rubric criteria (<code>CRITERIA</code>) and general grading instructions (<code>PROMPT_TEXT</code>).</p><p><strong>Does the question statement come from the student's copy or the blank canvas?</strong><ul><li><strong>Single combined zone (default):</strong> When you draw a single zone per question, Gradaly crops that zone <strong>entirely from the student's copy (<code>copies/copie_XXX.pdf</code>)</strong>. The blank canvas (<code>canvas.pdf</code>) is not used, so if each student has different numerical values printed on their copy, the AI sees that student's exact numbers and answer.</li><li><strong>Dissociated zones (<code>Dissocier énoncé / réponse</code>) &amp; <code>AI Statement</code> option:</strong> In the <em>1. Canvas &amp; Questions</em> tab, the <strong><code>AI Statement: [Student Copy] / [Canvas]</code></strong> selector lets you choose whether the statement part comes from each <strong>Student Copy</strong> (essential when copies are individualized across students) or from the <strong>Blank Canvas (<code>canvas.pdf</code>)</strong> (useful when students answer on separate sheets without the printed question).</li></ul></p><p><strong>Inspecting the exact image &amp; JSON query:</strong> At any time in the <em>5. Grading</em> tab, click the <strong><code>👁️ AI Query</code> (<code>Requête IA</code>)</strong> button next to <em>Re-run AI for this question</em> (or enable <em>AI Debug Mode</em> in <em>Settings → Advanced Settings</em> to open <code>.debug/grading/inspect.html</code>) to view the exact JPEG image sent to the AI, its origin breakdown, the System &amp; User prompts, the full HTTP JSON payload structure, and any Python code executed by the model.</p>"
+                        a: "<p>When you ask the AI to grade a question on a student's paper, Gradaly extracts the <strong>cropped image of the rectangle zone</strong> you drew for that question and sends it to your chosen Vision AI model together with a structured prompt containing your rubric criteria (<code>CRITERIA</code>) and general grading instructions (<code>PROMPT_TEXT</code>).</p><p><strong>Does the question statement come from the student's copy or the blank canvas?</strong><ul><li><strong>Single combined zone (default):</strong> When you draw a single zone per question, Gradaly crops that zone <strong>entirely from the student's copy (<code>copies/copie_XXX.pdf</code>)</strong>. The blank canvas (<code>canvas.pdf</code>) is not used, so if each student has different numerical values printed on their copy, the AI sees that student's exact numbers and answer.</li><li><strong>Dissociated zones (<code>Dissocier énoncé / réponse</code>) &amp; <code>AI Statement</code> option:</strong> In the <em>1. Canvas &amp; Questions</em> tab, the <strong><code>AI Statement: [Student Copy] / [Canvas]</code></strong> selector lets you choose whether the statement part comes from each <strong>Student Copy</strong> (essential when copies are individualized across students) or from the <strong>Blank Canvas (<code>canvas.pdf</code>)</strong> (useful when students answer on separate sheets without the printed question).</li></ul></p><p><strong>Inspecting the exact image &amp; JSON query:</strong> At any time in the <em>5. Grading</em> tab, click the <strong><code>👁️ AI Query</code> (<code>Requête IA</code>)</strong> button next to <em>AI grading for this question</em> (or enable <em>AI Debug Mode</em> in <em>Settings → Advanced Settings</em> to open <code>.debug/grading/inspect.html</code>) to view the exact JPEG image sent to the AI, its origin breakdown, the System &amp; User prompts, the full HTTP JSON payload structure, and any Python code executed by the model.</p>"
                     },
                     {
                         q: "Can I trust AI pre-grading, and how should I supervise it?",
@@ -805,24 +836,23 @@ const manualTranslations = {
                 id: "exam-getting-started",
                 guide: "exam",
                 stepNumber: "E1",
-                partHeader: "Manuel 1 — Mode Examen (Enseignant)",
+                partHeader: "Parcours Essentiel — 7 étapes (Mode Simplifié)",
                 partColor: "indigo",
                 partBanner: {
-                    kicker: "Manuel 1 • Produit 1 : Mode Examen",
-                    title: "Guide Complet du Mode Examen : Évaluation par l'Enseignant (100 % Humain, Assisté par IA ou en Équipe)",
-                    desc: "Ce manuel autonome couvre de A à Z l'évaluation des copies papier scannées d'une promotion : conception du barème, appariement OCR hors-ligne, notation manuelle ou assistée par IA, travail en équipe et restitution."
+                    kicker: "Manuel 1 • Parcours Essentiel (7 étapes guidées)",
+                    title: "L'Essentiel du Mode Examen : du Sujet Vierge à la Restitution aux Étudiants",
+                    desc: "Tout ce qu'il faut pour corriger votre premier examen en quelques minutes (100 % Humain ou Assisté par IA) en suivant l'ordre exact des 7 étapes du Mode Simplifié. Les fonctions expertes (note de référence, scaling, variables par étudiant, Python, travail en équipe, benchmarks) sont regroupées plus bas dans la partie Fonctions Avancées."
                 },
-                tag: "Mode Examen • Étape 1 — Créer un Projet d'Examen",
+                tag: "Mode Examen • Étape 1 — Démarrage & Modes",
                 badge: "100 % Humain ou Assisté par IA",
-                shortTitle: "Créer un Projet d'Examen",
-                title: "Créer un Projet d'Examen & Fonctionnement 100 % Humain ou Assisté par IA",
-                subtitle: "Créez un projet Examen (ou lancez la démo Examen de 20 copies) pour évaluer les copies scannées de votre promotion.",
+                shortTitle: "1. Démarrage & Modes",
+                title: "Créer un Projet d'Examen, Modes Simplifié / Avancé & Essai IA Gratuit",
+                subtitle: "Démarrez en Mode Simplifié guidé (7 étapes), essayez le Tutoriel pas à pas ou la Démo 20 copies, et passez en Mode Avancé quand vous le souhaitez.",
                 paragraphs: [
-                    "<strong>Qu'est-ce qu'un Projet d'Examen (badge <code>Examen</code>) ?</strong> Ce premier mode est conçu pour toutes les évaluations écrites où l'enseignant ramasse et scanne les copies papier des étudiants : <strong>examens finaux, partiels et interrogations écrites</strong>. L'interface comporte <strong>6 onglets séquentiels</strong> dans la barre supérieure : <code>1. Canevas &amp; Questions</code>, <code>2. Étudiants</code>, <code>3. Copies</code>, <code>4. Appariement</code>, <code>5. Notation</code> et <code>6. Statistiques</code>.",
-                    "<strong>Mode 100 % Humain ou Mode Assisté par IA :</strong> Vous n'avez <strong>pas besoin de clé API IA</strong> pour utiliser le Mode Examen. Par défaut, Gradaly fonctionne en <strong>Mode 100 % Humain</strong> avec navigation rapide au clavier (touches <code>1–9</code> pour cocher les critères, <code>J</code>/<code>K</code> pour changer d'étudiant), recalcul dynamique des notes de toute la promotion si vous ajustez le poids d'un critère, et commentaires riches en Markdown &amp; KaTeX. Si vous le souhaitez, connectez une clé API IA pour activer l'<strong>Assistant IA de Barème</strong> et la <strong>Pré-correction IA Multimodale</strong> tout en gardant systématiquement le dernier mot.",
-                    "<strong>Langue dédiée par projet (indépendante de la langue de l'interface) :</strong> Lors de la création d'un nouveau projet, choisissez explicitement sa <strong>Langue du projet</strong> (français, anglais, néerlandais, allemand, espagnol, etc.) — vous pouvez également la consulter ou la modifier à tout moment via le badge drapeau affiché à côté du nom du projet dans l'en-tête ou dans les <strong>Instructions générales du prompt</strong>. Cette langue gouverne la génération des barèmes, les consignes de correction IA, le feedback élève et tous les exports (PDF annotés, Excel, CSV Moodle, coupons QR, Portail Web et Entraînement QR), même si votre interface Gradaly est affichée dans une autre langue.",
-                    "Depuis l'<strong>Écran d'accueil</strong>, cliquez sur <strong>Nouveau projet → Projet d'Examen (Correction par l'enseignant)</strong>, ou cliquez sur <strong>Créer projet de démo → Projet d'Examen</strong> pour explorer immédiatement un examen complet de Physique contenant 20 copies manuscrites et un corrigé de référence.",
-                    "<strong>Espaces de travail &amp; Stockage local de vos projets (Important) :</strong> Par défaut, Gradaly enregistre automatiquement tous vos projets localement dans <code>Documents/Gradaly</code> et affiche en permanence le chemin de l'espace de travail actif en haut de l'Écran d'accueil (ainsi que dans l'en-tête d'un projet ouvert). <strong>Ne renommez, ne déplacez et ne supprimez pas manuellement les sous-dossiers de projets depuis le Finder ou l'Explorateur</strong> — cela les ferait disparaître de Gradaly ; utilisez toujours les boutons <strong>Renommer</strong>, <strong>Dupliquer</strong> ou <strong>Supprimer</strong> intégrés à l'application. Vous pouvez également gérer <strong>plusieurs espaces de travail</strong> (par ex. un dossier par année académique, quadrimestre ou cours) via le bouton <strong>Changer</strong> (<code>Ouvrir un dossier existant...</code>, <code>Créer un nouvel espace de travail...</code>, espaces récents ou <code>Revenir au dossier par défaut</code>). Si un dossier personnalisé est déplacé ou situé sur un disque externe débranché, Gradaly vous prévient et vous permet de le reconnecter en 1 clic via <strong>Localiser le dossier</strong>. Vos paramètres globaux (clés API, licence Pro, langue de l'interface) restent partagés entre tous vos espaces de travail."
+                    "<strong>Le parcours Examen en 7 onglets :</strong> Un projet d'Examen (badge <code>Examen</code>) est conçu pour les examens, partiels et interrogations papier scannés en PDF. Les modes Simplifié et Avancé partagent exactement le <strong>même ordre en 7 étapes</strong> dans la barre supérieure : <code>1. Barème</code>, <code>2. Copies</code>, <code>3. Étudiants</code> (optionnel), <code>4. Appariement</code> (optionnel), <code>5. Évaluation</code>, <code>6. Synthèse</code> et <code>7. Publication</code>.",
+                    "<strong>Mode Simplifié vs Mode Avancé &amp; Essai IA Découverte gratuit :</strong> Les nouveaux utilisateurs démarrent en <strong>Mode Simplifié</strong> (onglets numérotés avec icônes + libellés, barre guidée « Étape suivante » et options expertes masquées) avec un <strong>Essai IA gratuit intégré</strong> (2 conceptions de barème + 2 copies corrigées, sans aucune clé API). Basculez en <strong>Mode Avancé</strong> à tout moment en 1 clic depuis la barre supérieure (onglets compacts à icônes avec infobulles). Gradaly fonctionne aussi <strong>100 % manuellement au clavier</strong> sans jamais configurer d'IA.",
+                    "<strong>Tutoriel pas à pas &amp; Checklist des fichiers :</strong> Depuis l'Écran d'accueil, cliquez sur <strong>Tutoriel pas à pas</strong> pour télécharger un pack d'entraînement prêt à l'emploi (examen de géométrie, 20 copies manuscrites, CSV étudiants et solutionnaire) accompagné d'une checklist interactive des formats attendus — ou cliquez sur <strong>Créer projet de démo</strong> pour explorer un examen déjà corrigé.",
+                    "<strong>Espaces de travail &amp; Stockage local (Important) :</strong> Vos projets sont stockés localement dans <code>Documents/Gradaly</code> par défaut (avec possibilité de changer d'espace par année ou cours via <strong>Changer</strong>). Renommez, dupliquez ou supprimez toujours vos projets depuis Gradaly, jamais manuellement dans le Finder ou l'Explorateur."
                 ],
                 screenshots: [
                     {
@@ -836,8 +866,8 @@ const manualTranslations = {
                 ],
                 callouts: [
                     {
-                        title: "Flux Examen dédié en 6 onglets",
-                        desc: "Barème → Copies → Étudiants → Appariement → Évaluation → Synthèse (même ordre en modes Simplifié et Avancé : icônes + libellés en Simplifié, icônes seules avec infobulles en Avancé)."
+                        title: "Flux Examen dédié en 7 onglets",
+                        desc: "Barème → Copies → Étudiants → Appariement → Évaluation → Synthèse → Publication (même ordre en modes Simplifié et Avancé : icônes + libellés en Simplifié, icônes seules avec infobulles en Avancé)."
                     },
                     {
                         title: "Modes Simplifié / Avancé & Essai IA gratuit (v7.0)",
@@ -862,30 +892,27 @@ const manualTranslations = {
                 guide: "exam",
                 stepNumber: "E2",
                 partColor: "indigo",
-                tag: "Mode Examen • Étape 2 — Canevas, Zone ID & Barème",
-                badge: "Essentiel pour la précision",
-                shortTitle: "Canevas, Zone ID & Critères",
-                title: "Définir les Zones de Questions (Assistant 3 étapes), le Barème & le Solutionnaire",
-                subtitle: "Importez le sujet PDF vierge et utilisez l'assistant guidé en 3 étapes pour cadrer vos questions (zone unique ou énoncé/réponse séparés). La zone d'identification étudiant se trouve désormais dans l'onglet Appariement (étape 1).",
+                tag: "Mode Examen • Étape 2 — Barème & Zones de Questions",
+                badge: "Assistant guidé en 3 étapes",
+                shortTitle: "2. Barème & Zones de Questions",
+                title: "Définir les Zones de Questions (Assistant 3 étapes), Critères & Solutionnaire",
+                subtitle: "Importez le sujet PDF vierge et utilisez l'assistant guidé en 3 étapes pour cadrer vos questions. (La zone d'identification étudiant se trace désormais à l'étape 4 : Appariement.)",
                 paragraphs: [
-                    "Dans l'onglet <strong>1. Canevas &amp; Questions</strong> d'un projet Examen, commencez par importer le PDF vierge de votre sujet (<code>Canevas</code>). Vous allez ensuite tracer deux types de zones rectangulaires sur le PDF :",
-                    "<strong>1. Tracer la Zone d'Identification Étudiant (<code>ID</code>) :</strong> Cliquez sur le bouton <strong>Zone d'identification Étudiant (Nom / Matricule)</strong> dans le panneau de gauche et encadrez sur la Page 1 la zone où les étudiants inscrivent leur nom et numéro de matricule. Gradaly découpera cette zone sur chaque copie scannée pour effectuer l'<strong>appariement OCR 100 % hors-ligne</strong>.",
-                    "<strong>2. Tracer chaque Zone de Question &amp; Choisir la Source de l'Énoncé IA (<code>Copie étudiant</code> vs <code>Canevas</code>) :</strong> Lorsque vous lancez la correction IA sur une copie, Gradaly découpe la zone rectangulaire tracée pour la question et l'envoie au modèle Vision avec votre barème.<br>• <strong>Zone unique combinée (par défaut) :</strong> Dès que la mise en page le permet, englobez l'énoncé imprimé et le cadre de réponse de l'étudiant dans un même rectangle. Par défaut (<code>Énoncé IA : Copie étudiant</code>), ce rectangle est découpé <strong>intégralement depuis la copie de l'étudiant (<code>copies/copie_XXX.pdf</code>)</strong> : si chaque étudiant possède des valeurs numériques différentes sur sa feuille, l'IA voit directement ses paramètres propres et sa réponse.<br>• <strong>Dissocier énoncé / réponse &amp; sélecteur <code>Énoncé IA</code> :</strong> Si l'énoncé et la réponse se trouvent sur des pages différentes ou sont séparés par d'autres questions, cliquez sur <strong>Dissocier énoncé / réponse</strong> pour définir deux zones distinctes (<code>Énoncé</code> et <code>Réponse copie</code>), et choisissez d'où provient la partie Énoncé :<br>&nbsp;&nbsp;– <strong><code>Copie étudiant</code> :</strong> La zone d'énoncé ET la zone de réponse sont toutes deux découpées sur la <strong>copie de chaque étudiant</strong> et assemblées verticalement (indispensable lorsque les copies comportent des valeurs numériques ou énoncés différents d'un étudiant à l'autre).<br>&nbsp;&nbsp;– <strong><code>Canevas</code> :</strong> La zone d'énoncé est découpée sur le sujet vierge (<code>canvas.pdf</code>) et collée au-dessus de la réponse de l'étudiant (idéal lorsque les étudiants composent sur des feuilles de réponse séparées ne reprenant pas l'énoncé).",
-                    "<strong>3. Comprendre la Note de base, le Score max, le bornage et le <code>Max possible</code> :</strong><br>• <strong>Formule de calcul :</strong> Gradaly part de la <strong>Note de base</strong> de la question, y ajoute les points des critères cochés (<code>Score brut = Note de base + Σ critères cochés</code>), puis <strong>borne strictement la note finale entre <code>0</code> et <code>Score max</code></strong>.<br>• <strong>Barème purement additif OU purement diminutif :</strong> Pour un barème <strong>additif</strong>, fixez <code>Note de base = 0</code> et utilisez uniquement des critères positifs (<code>+1</code>, <code>+1.5</code>). Pour un barème <strong>diminutif / soustractif</strong>, fixez <code>Note de base = Score max</code> et utilisez uniquement des pénalités négatives (<code>-0.5</code>, <code>-1</code>). <strong>Évitez de mélanger des points positifs et négatifs dans une même question</strong> : un schéma pur est beaucoup plus clair pour l'IA comme pour l'étudiant.<br>• <strong>Indicateur <code>Max possible</code> :</strong> Affiche <code>Note de base + Σ (critères positifs)</code> pour vous permettre de repérer immédiatement un oubli dans le total de vos critères.",
-                    "<strong>4. Champ du bas — Consignes générales pour l'IA (<code>Consignes &amp; Logique de correction / Prompt IA</code>) :</strong> Précisez dans ce champ comment gérer les cas particuliers (erreur reportée, forme équivalente) — et si l'énoncé ne figure pas dans la zone découpée, collez-y l'énoncé en texte plein.",
-                    "<strong>5. Importer et tester le Solutionnaire (<code>Solutionnaire</code> / <code>⭐ Corrigé de référence</code>) :</strong> Utilisez la bascule <strong>Énoncé (Canevas) / Solutionnaire</strong> en haut du PDF pour importer votre corrigé type. Il apparaît tout en haut de la liste des copies dans l'onglet Notation (<code>⭐ Corrigé de référence</code>) : vérifiez toujours que votre propre solutionnaire obtient bien la <strong>note maximale (<code>Max/Max</code>)</strong> à chaque question !",
-                    "<strong>6. Critères mutuellement exclusifs (groupes <code>OU</code>), réordonnancement par insertion &amp; bascule <code>Render / Edit</code> :</strong><br>• <strong>Groupes mutuellement exclusifs (<code>OU</code>) :</strong> Cliquez sur le lien <strong><code>OU</code></strong> entre deux critères consécutifs positifs (par ex. réussite partielle <em>OU</em> réussite complète) ou entre des critères malus négatifs pour former un groupe d'alternatives exclusives (également pris en charge par l'Assistant IA de barème). Cocher un critère dans un groupe <code>OU</code> décoche automatiquement les autres, l'indicateur <code>Max possible</code> / <code>Min possible</code> tient compte uniquement de l'option la plus forte par groupe, et les groupes <code>OU</code> sont restitués clairement dans les PDF annotés et les portails web.<br>• <strong>Glisser-déposer avec insertion visuelle :</strong> Réorganisez questions, pages, critères individuels ou blocs complets de critères <code>OU</code> avec une ligne d'insertion explicite entre les éléments.<br>• <strong>Bascule unifiée <code>Render / Edit</code> :</strong> Basculez en 1 clic entre l'aperçu Markdown + formules KaTeX et l'édition source sur les descriptions de critères, les consignes de question et les prompts globaux du projet."
+                    "Dans l'onglet <strong>1. Barème</strong>, importez votre sujet PDF vierge (<code>canvas.pdf</code>), puis cliquez sur <strong>+ Ajouter une question</strong> pour lancer l'<strong>Assistant en 3 étapes</strong> :",
+                    "<strong>1. Encadrer chaque question :</strong> Choisissez visuellement si l'énoncé et la réponse se trouvent dans un <strong>Cadre unique</strong> (défaut) ou dans des <strong>Zones séparées Énoncé / Réponse</strong> (ex. pages d'énoncé en préfixe et feuilles de réponses séparées). Tracez le(s) rectangle(s) sur le PDF et validez directement. Dès que possible, englobez l'énoncé et la zone de réponse pour donner tout le contexte à l'IA.",
+                    "<strong>2. Définir les critères, le Score max et les Groupes Exclusifs (<code>OU</code>) :</strong><br>• <strong>Calcul de la note :</strong> Gradaly calcule <code>Note de base + Σ critères cochés</code> et borne automatiquement chaque question entre <code>0</code> et <code>Score max</code>.<br>• <strong>Additif ou Diminutif :</strong> Partez de <code>0</code> avec des critères positifs (<code>+1</code>, <code>+1.5</code>), ou de <code>Score max</code> avec des pénalités (<code>-0.5</code>, <code>-1</code>).<br>• <strong>Groupes Exclusifs (<code>OU</code>) :</strong> Reliez deux critères consécutifs (ex. réussite partielle <em>OU</em> complète) afin que cocher l'un décoche automatiquement l'autre.<br>• <strong>Titres courts &amp; champs redimensionnables :</strong> Attribuez un titre court optionnel (ex. <code>1a</code>, <code>2b</code>) pour les pastilles de Notation, réorganisez par glisser-déposer et cliquez sur n'importe quel champ pour éditer en Markdown + LaTeX.",
+                    "<strong>3. Importer un Solutionnaire optionnel (<code>⭐ Corrigé de référence</code>) :</strong> Basculez sur <strong>Solutionnaire</strong> en haut du PDF pour charger votre corrigé type. Il reste épinglé tout en haut de l'onglet Notation pour vérifier que votre corrigé obtient bien <code>Max/Max</code>."
                 ],
                 screenshots: [
                     {
                         filePrefix: "02_questions",
-                        caption: "Mode Examen — Onglet Canevas & Questions : Bouton Zone d'ID Étudiant, Note de base / Score max / Max possible, critères, consignes IA de bas de page et bascule Énoncé / Solutionnaire"
+                        caption: "Mode Examen — Onglet Barème : Liste des questions, Note de base / Score max / Max possible, critères avec groupes OU, consignes IA et bascule Énoncé / Solutionnaire"
                     }
                 ],
                 callouts: [
                     {
-                        title: "Zone d'ID Étudiant pour l'OCR local",
-                        desc: "Encadrez une seule fois l'en-tête sur la Page 1 ; Gradaly l'extraira sur toutes les copies pour reconnaître les noms hors-ligne."
+                        title: "Assistant Question en 3 étapes",
+                        desc: "Choisissez visuellement cadre unique ou énoncé/réponse séparés, tracez avec des repères colorés, puis créez vos critères à la main ou avec l'IA."
                     },
                     {
                         title: "Schéma purement Additif ou Diminutif",
@@ -908,14 +935,14 @@ const manualTranslations = {
                 partColor: "indigo",
                 tag: "Mode Examen • Étape 3 — Assistant IA de Barème",
                 badge: "Mode Chat & Calibrage",
-                shortTitle: "Assistant IA de Barème",
+                shortTitle: "3. Assistant IA de Barème",
                 title: "Concevoir et Calibrer ses Critères d'Examen avec l'Assistant IA",
-                subtitle: "Générez ou affinez votre barème à partir de l'énoncé et du solutionnaire PDF, dialoguez en mode chat et collez des captures de vraies copies.",
+                subtitle: "Générez ou affinez votre barème à partir de l'énoncé et du solutionnaire PDF, éditez directement les critères et collez des captures de vraies copies.",
                 paragraphs: [
-                    "Sur n'importe quelle question de l'onglet <strong>Canevas &amp; Questions</strong>, cliquez sur <strong>Concevoir / Modifier avec l'IA</strong> pour ouvrir l'<strong>Assistant IA de Barème</strong>.",
-                    "<strong>1. Choisir vos paramètres (et cocher l'option Solutionnaire) :</strong> Indiquez le <code>Score max</code>, la politique <strong>Additive</strong> ou <strong>Soustractive</strong>, et le <strong>nombre de critères</strong> souhaité (3, 4, 5 ou libre). Si vous avez chargé un PDF <code>Solutionnaire</code>, cochez <em>« Utiliser la réponse du solutionnaire comme référence »</em> pour que l'IA s'appuie sur votre démonstration attendue.",
-                    "<strong>2. Affiner par Chat &amp; Coller des captures de copies d'étudiants (<code>Cmd+V</code> / <code>Ctrl+V</code>) :</strong> Demandez des ajustements en langage naturel dans le chat à droite, ou collez directement la capture d'écran d'une vraie réponse d'étudiant en écrivant : <em>« Je pense que cette réponse mérite le maximum, adapte les critères et la logique de notation en conséquence. »</em>",
-                    "<strong>3. Appliquer et calibrer sur quelques copies :</strong> Cliquez sur <strong>Valider et appliquer à la question</strong>, puis testez le barème sur votre <code>⭐ Corrigé de référence</code> et sur 2 ou 3 copies dans l'onglet Notation."
+                    "Sur n'importe quelle question de l'onglet <strong>1. Barème</strong>, cliquez sur <strong>Concevoir / Modifier avec l'IA</strong> pour ouvrir l'<strong>Assistant IA de Barème</strong> en grand format.",
+                    "<strong>1. Paramétrer &amp; Générer :</strong> Indiquez le <code>Score max</code>, la politique Additive ou Soustractive, et cochez si besoin <em>« Utiliser la réponse du solutionnaire comme référence »</em>.",
+                    "<strong>2. Affiner par Chat ou Édition directe (<code>Cmd+V</code> / <code>Ctrl+V</code>) :</strong> Modifiez directement les critères, points ou consignes à gauche, ou dialoguez avec l'IA à droite — vous pouvez même <strong>coller la capture d'une vraie copie d'étudiant</strong> pour que l'IA adapte le barème à une méthode alternative valable.",
+                    "<strong>3. Appliquer en toute sécurité :</strong> Cliquez sur <strong>Valider et appliquer à la question</strong>. Si vous fermez la fenêtre (ou appuyez sur <code>Échap</code>) après avoir discuté ou modifié le barème sans l'appliquer, Gradaly vous prévient pour ne jamais perdre votre travail."
                 ],
                 screenshots: [
                     {
@@ -939,16 +966,15 @@ const manualTranslations = {
                 guide: "exam",
                 stepNumber: "E4",
                 partColor: "indigo",
-                tag: "Mode Examen • Étape 4 — Étudiants, Copies & OCR Hors-Ligne",
+                tag: "Mode Examen • Étapes 2 à 4 — Copies, Étudiants & Appariement OCR",
                 badge: "100 % Local & Hors-Ligne",
-                shortTitle: "Étudiants, Copies & OCR",
-                title: "Liste d'Étudiants (CSV / Excel), Variables de Prompt par Étudiant, Copies & OCR Hors-Ligne",
-                subtitle: "Importez votre promotion depuis CSV ou Excel, injectez des corrigés/paramètres individuels par étudiant, découpez vos PDF et appariez 100 % hors-ligne.",
+                shortTitle: "4. Copies, Étudiants & Appariement",
+                title: "Importer les Scans, la Liste Étudiants & Apparier 100 % Hors-Ligne",
+                subtitle: "Découpez vos PDF scannés, importez votre liste CSV/Excel, tracez la zone d'identification directement dans Appariement et vérifiez les noms avec zoom persistant.",
                 paragraphs: [
-                    "Dans l'onglet <strong>2. Étudiants</strong>, importez la liste officielle de votre promotion depuis un fichier <strong>CSV ou Excel (<code>.xlsx</code>, <code>.xls</code>, <code>.ods</code>, avec sélecteur de feuille)</strong> issu de Moodle, Excel ou ADE. Gradaly mappe automatiquement <strong>Matricule (ID)</strong>, <strong>Nom</strong>, <strong>Prénom</strong>, <strong>E-mail</strong> et <strong>Groupe</strong>, gère les <strong>fichiers sans en-tête</strong> et les colonnes <strong>Nom &amp; Prénom combinés</strong>, et permet en un clic de conserver des colonnes supplémentaires arbitraires (y compris des textes longs multi-phrases, éditables directement dans le tableau).",
-                    "<strong>Variables de prompt par étudiant (<code>{{COLONNE}}</code> &amp; <code>{{COLONNE | défaut}}</code>) pour examens individualisés / paramétrés :</strong> Toute colonne supplémentaire pédagogique importée dans votre CSV/Excel (ex. <code>{{CORRIGE_Q1}}</code>, <code>{{VARIANTE}}</code>, <code>{{VALEUR_ATTENDUE}}</code>) peut être référencée dans les <strong>Consignes IA</strong> d'une question ou la <strong>description d'un critère</strong> (via des puces cliquables dans l'onglet Questions). Avant d'évaluer chaque copie, Gradaly injecte localement les valeurs propres à l'étudiant apparié — tout en <strong>bloquant strictement les champs d'identité (Nom, Prénom, E-mail, Matricule) par garantie RGPD</strong> et en protégeant la correction si une copie n'est pas encore appariée ou qu'une cellule est vide.",
-                    "Dans l'onglet <strong>3. Copies</strong>, importez soit des PDF individuels, soit un <strong>fichier PDF unique issu du scanner</strong> regroupant toute la pile de copies. Indiquez le nombre de pages par copie (ex: 4 pages par étudiant) pour découper automatiquement le lot en <code>copie_01.pdf</code>, <code>copie_02.pdf</code>, etc. Si votre canevas est <strong>préfixé par des pages d'énoncé non scannées</strong> (rendant les copies étudiantes ou le solutionnaire plus courts que le canevas), Gradaly détecte automatiquement cet écart à l'importation et vous propose de <strong>préfixer les premières pages du canevas</strong> afin que tous les PDF stockés aient exactement le même nombre et la même numérotation de pages. Si vos scans ont une résolution excessive (<strong>&gt; 220 DPI</strong>), Gradaly le détecte également à l'importation et vous propose de <strong>réduire la résolution à 200 DPI en un clic</strong> (divisant la taille du projet jusqu'à 4× pour fluidifier les partages et synchronisations). Vous pouvez également lancer à la demande la <strong>Vérification d'intégrité des copies</strong> (pages à 180°, feuilles permutées ou manquantes) avec réparation PDF en un clic.",
-                    "Dans l'onglet <strong>4. Appariement</strong>, cliquez sur <strong>Appariement automatique</strong>. Gradaly découpe la zone d'identification (<code>ID</code>) sur la Page 1 de chaque copie, exécute la <strong>reconnaissance manuscrite 100 % hors-ligne</strong> sur votre ordinateur (aucune donnée étudiant ne quitte votre machine) et combine à la fois le <strong>nom/prénom et le numéro d'identifiant</strong> pour classer automatiquement chaque copie en trois niveaux : <strong>Prêtes</strong> (haute certitude), <strong>À vérifier</strong> (pré-associées et validables en 1 clic ou via la touche <code>Entrée</code> / <code>V</code>, avec suggestions alternatives affichées si besoin) et <strong>À faire</strong> (à associer manuellement)."
+                    "<strong>Étape 2 — Copies (<code>2. Copies</code>) :</strong> Importez des PDF individuels ou un <strong>PDF unique groupé</strong> issu du scanner et indiquez le nombre de pages par copie pour le découper automatiquement (tri naturel : <code>copie_2</code> avant <code>copie_10</code>). Si votre canevas contient des <strong>pages d'énoncé en préfixe non scannées</strong>, Gradaly détecte l'écart et propose de les préfixer automatiquement. Les scans très lourds (&gt; 220 DPI) peuvent être optimisés à 200 DPI en 1 clic, et l'<strong>Audit d'intégrité</strong> repère les pages à l'envers ou permutées.",
+                    "<strong>Étape 3 — Étudiants (<code>3. Étudiants</code>, optionnel) :</strong> Importez la liste officielle de votre promotion depuis un fichier <strong>CSV ou Excel (<code>.xlsx</code>, <code>.xls</code>, <code>.ods</code>)</strong> issu de Moodle, Excel ou ADE (Matricule, Nom, Prénom, E-mail, Groupe). <em>(Besoin de variables individualisées par étudiant comme <code>{{CORRIGE_Q1}}</code> ? Voir la partie Fonctions Avancées ci-dessous.)</em>",
+                    "<strong>Étape 4 — Appariement (<code>4. Appariement</code>, optionnel) :</strong><br>• <strong>1. Tracer la zone d'identification ici :</strong> Cliquez sur <strong>Zone d'identification étudiant</strong> en haut de l'onglet Appariement et encadrez la zone Nom/Matricule sur la Page 1.<br>• <strong>2. Lancer l'OCR 100 % hors-ligne :</strong> Cliquez sur <strong>Appariement automatique</strong>. Gradaly reconnaît noms et matricules localement (zéro envoi cloud) et classe les copies en <strong>Prêtes</strong>, <strong>À vérifier</strong> (validation en 1 clic ou via <code>Entrée</code>/<code>V</code>) et <strong>À faire</strong>.<br>• <strong>3. Zoom persistant &amp; Alertes de doublons :</strong> Zoomez sur la zone du nom et conservez ce zoom en naviguant avec <code>↑</code>/<code>↓</code>. Si deux copies sont affectées au même étudiant, un bandeau d'alerte vous permet de résoudre le conflit immédiatement."
                 ],
                 screenshots: [
                     {
@@ -982,16 +1008,14 @@ const manualTranslations = {
                 partColor: "indigo",
                 tag: "Mode Examen • Étape 5 — Console de Notation",
                 badge: "100 % Humain, IA Standard ou Batch Flex (-50 %)",
-                shortTitle: "Notation Manuelle & IA",
-                title: "Console de Notation à 3 Panneaux : Vitesse au Clavier, Calibrage & Lot IA",
-                subtitle: "Naviguez question par question sur toute la promotion, maîtrisez les codes couleurs, calibrez sur une copie et lancez la pré-correction IA en mode Batch.",
+                shortTitle: "5. Console de Notation",
+                title: "Console de Notation Flexible : Vitesse au Clavier, Calibrage & Filtres",
+                subtitle: "Naviguez question par question sur toute la promotion, relisez avec la 4ᵉ colonne optionnelle et validez vos copies en un clic.",
                 paragraphs: [
-                    "L'onglet <strong>5. Notation</strong> réunit trois colonnes synchronisées : la <strong>Liste des copies</strong> à gauche (avec le <code>⭐ Corrigé de référence</code> épinglé tout en haut), la <strong>Visionneuse PDF interactive</strong> au centre et le <strong>Poste de notation par critères</strong> à droite.",
-                    "<strong>1. Petits ronds de questions &amp; Navigation 2D au clavier :</strong> Cliquez sur un rond numéroté (<code>1</code>, <code>2</code>, <code>3</code>...) en haut à droite ou utilisez les flèches <code>←</code> / <code>→</code> (ou <code>H</code> / <code>L</code>) pour passer d'une question à l'autre. Naviguez d'une copie à l'autre avec <code>↑</code> / <code>↓</code> (ou <code>K</code> / <code>J</code>), cochez/décochez les critères avec les touches <code>1–9</code>, validez manuellement avec <code>V</code>, et appuyez sur <code>?</code> (ou sur l'icône <code>⌨️</code> en haut à droite) à tout moment pour afficher l'aide-mémoire des raccourcis clavier.",
-                    "<strong>2. Code couleur des statuts :</strong><br>• 🟢 <strong>Vert (<code>IA</code>) :</strong> Question pré-corrigée par l'IA (en attente de relecture/validation par l'enseignant).<br>• 🔵 <strong>Bleu (<code>Humain</code>) :</strong> Question corrigée, modifiée ou validée manuellement par un humain.<br>• ⚪ <strong>Gris (<code>À corriger</code>) :</strong> Question non encore évaluée.",
-                    "<strong>3. Calibrage sur l'élève courant, Inspection de la Requête IA &amp; Lancement par lot (<code>▶ Correction IA</code>) :</strong><br>• <strong>Calibrer sur 1 copie &amp; Interruption immédiate (<code>✕ Interrompre</code>) :</strong> En bas à droite, cliquez sur <strong>« Relancer l'IA pour cette question »</strong> pour tester votre barème sur l'étudiant affiché. Si l'évaluation prend trop de temps, cliquez sur le bouton rouge <strong><code>✕ Interrompre</code></strong> qui s'affiche à côté de l'indicateur pour stopper immédiatement la requête.<br>• <strong>Inspecteur en direct de la Requête IA (<code>👁️ Requête IA</code>) :</strong> Cliquez sur le bouton <strong><code>👁️ Requête IA</code></strong> situé à droite du bouton d'évaluation unitaire pour ouvrir la fenêtre d'inspection de la requête IA. Elle vous montre en toute transparence : (1) <strong>l'image JPEG exacte</strong> envoyée au modèle Vision et la provenance de chaque partie (<strong>Copie étudiant</strong> vs <strong>Canevas <code>canvas.pdf</code></strong>, avec bascule directe en 1 clic), (2) le <strong>System Prompt et le User Prompt</strong> complets, et (3) la <strong>structure exacte du Payload JSON HTTP</strong> envoyé à l'API (incluant les outils comme <code>code_execution</code> et le schéma JSON).<br>• <strong>Lancer sur toute la promotion (<code>▶ Correction IA</code>) :</strong> Cliquez sur <strong>▶ Correction IA</strong> en haut à gauche et choisissez entre le <strong>⚡ Mode Standard</strong> (parallélisme fin par couple <code>(copie, question)</code> avec cache PDF partagé) et le <strong>🌿 Mode Flex / Lot Asynchrone (-50 % sur le coût API)</strong>, vivement recommandé avec une clé directe Gemini, OpenAI ou Anthropic.<br>• <strong>Détection automatique d'anomalies de copie (<code>⚠️ Anomalies</code>) :</strong> Activée par défaut dans les Paramètres IA, l'IA signale automatiquement les anomalies physiques ou visuelles lors de la correction (réponse hors cadre / renvoi vers une autre page, rature ambiguë, écriture illisible) afin de filtrer les copies concernées et de résoudre ou ignorer chaque alerte en un clic.",
-                    "<strong>4. Mise en page flexible, suivi des feedbacks obsolètes &amp; filtres avancés (Nouveau dans v7.1) :</strong><br>• <strong>Score épinglé &amp; 4ᵉ colonne côte à côte optionnelle :</strong> L'en-tête de score et de validation humaine reste épinglé en haut pendant que les critères défilent indépendamment, et le panneau <strong>Correction IA pour cette question</strong> reste épinglé en bas. Activez la vue côte à côte en un clic pour afficher <em>Justificatif &amp; Feedback</em> dans une 4ᵉ colonne dédiée et redimensionnable.<br>• <strong>Passage automatique &amp; filtre « À valider » :</strong> Cliquer sur <strong>Validation humaine</strong> (ou appuyer sur <code>V</code>) passe automatiquement à la copie suivante, et le filtre <strong>À valider</strong> isole les copies pré-corrigées par l'IA encore en attente de validation pour la question active.<br>• <strong>Suivi persistant des commentaires à mettre à jour :</strong> Modifier manuellement les critères signale automatiquement en rouge que le justificatif et le feedback IA doivent être mis à jour (état persistant d'une copie à l'autre), avec un filtre <strong>À mettre à jour</strong> et une régénération IA unitaire ou par lot qui conserve vos critères cochés intacts.<br>• <strong>Sélection rapide &amp; filtre multi-critères :</strong> Cases à cocher agrandies avec sélection de plage <code>Maj+Clic</code>, inversion de sélection en un clic, filtres <em>À corriger</em> / <em>Corrigées</em> par question, popup de filtre multi-critères (<code>ET</code>/<code>OU</code>) et tri naturel des copies (<code>copie_2</code> avant <code>copie_10</code>).<br>• <strong>Sélecteur rapide d'IA &amp; reprise de lot (Mode Avancé) :</strong> Épinglez vos modèles d'IA favoris (avec préférence Python) dans la barre d'en-tête ou l'Assistant Barème, activez le <strong>Mode Batch (-50 %)</strong> dans <em>Paramètres → Avancé</em> (Gemini, OpenAI, Anthropic), interrompez un lot bloqué en intégrant les sous-lots déjà terminés, puis reprenez uniquement les questions restantes. Pour les barèmes dont la somme des critères compatibles dépasse <code>MAX_SCORE</code>, l'option <strong>Plafonnement volontaire</strong> demande à l'IA d'évaluer tous les critères factuellement pendant que Gradaly plafonne automatiquement la note.",
-                    "<strong>5. Aperçu <code>Render / Edit</code> &amp; Suites de Benchmark et Tests de Régression Multi-Modèles :</strong><br>• <strong>Bascule unifiée <code>Render / Edit</code> :</strong> Passez à tout moment de l'aperçu Markdown + KaTeX à l'édition directe directement dans le <em>Justificatif IA</em> et le <em>Feedback étudiant</em>.<br>• <strong>Suites Benchmark &amp; Tests de Régression (<code>⭐</code>) :</strong> Capturez des réponses déjà validées par un humain dans des suites de benchmark réutilisables et comparez différents modèles d'IA côte à côte (Gemini, GPT, Claude, OpenRouter, serveur universitaire ou Ollama local) depuis l'espace <strong>Benchmark</strong> sur l'écran d'accueil. Sélectionnez vos modèles dans des listes guidées, exécutez des vérifications préalables obligatoires (Vision &amp; bac à sable Python) avant le lancement, parallélisez de <code>1 à 16</code> threads avec protection VRAM pour Ollama local sous une barre de progression multi-étapes, comparez l'erreur moyenne (MAE), le taux d'accord exact, le score F1 par critère, la latence et les jetons, ou ouvrez n'importe quelle suite comme un projet Gradaly complet pour inspecter et affiner sa vérité terrain."
+                    "L'onglet <strong>5. Notation</strong> synchronise la <strong>Liste des copies</strong> (à gauche, avec <code>⭐ Corrigé de référence</code> épinglé en haut), la <strong>Visionneuse PDF interactive</strong> (au centre) et le <strong>Poste de notation par critères</strong> (à droite).",
+                    "<strong>1. Mise en page flexible &amp; Vitesse au clavier :</strong> L'en-tête de score et de validation humaine reste épinglé en haut pendant que les critères défilent indépendamment, et le panneau <strong>Correction IA pour cette question</strong> reste épinglé en bas. Activez la <strong>4ᵉ colonne côte à côte</strong> pour afficher Justificatif &amp; Feedback à côté des critères. Utilisez <code>↑</code>/<code>↓</code> pour changer de copie, <code>←</code>/<code>→</code> de question, <code>1–9</code> pour cocher les critères, <code>V</code> pour la Validation humaine (passage auto à la copie suivante), <code>Échap</code> pour fermer les fenêtres et <code>?</code> pour l'aide-mémoire.",
+                    "<strong>2. Statuts &amp; Filtres intelligents :</strong><br>• 🟢 <strong>IA</strong> (en attente de validation humaine) · 🔵 <strong>Humain</strong> (validée) · ⚪ <strong>À corriger</strong>.<br>• Filtrez par question via <strong>À corriger</strong>, <strong>Corrigées</strong>, <strong>À valider</strong> (copies IA en attente de validation humaine), <strong>À mettre à jour</strong> (copies dont vous avez modifié les critères manuellement afin de rafraîchir le feedback/justificatif), ou le <strong>Filtre multi-critères</strong> (<code>ET</code>/<code>OU</code>). Cases agrandies avec plage <code>Maj+Clic</code> et inversion de sélection en 1 clic.",
+                    "<strong>3. Calibrage unitaire &amp; Lancement par lot :</strong> Cliquez sur <strong>Correction IA pour cette question</strong> en bas à droite pour calibrer sur la copie affichée (avec <code>✕ Interrompre</code>), ou sur <strong>▶ Correction IA</strong> en haut à gauche pour traiter un lot de copies — avec une option dédiée pour régénérer uniquement les feedbacks/justificatifs obsolètes sans toucher à vos critères cochés."
                 ],
                 screenshots: [
                     {
@@ -1000,7 +1024,7 @@ const manualTranslations = {
                     },
                     {
                         filePrefix: "07b_grading_single_ai",
-                        caption: "Bas de la colonne de droite : Justificatif IA, Feedback élève (Markdown + KaTeX), options « Ne pas écraser » et bouton « Relancer l'IA pour cette question »"
+                        caption: "Bas de la colonne de droite : Justificatif IA, Feedback élève (Markdown + KaTeX), options « Ne pas écraser » et bouton « Corriger cette question par IA »"
                     },
                     {
                         filePrefix: "07c_grading_launch_modal",
@@ -1023,11 +1047,84 @@ const manualTranslations = {
                 ]
             },
             {
+                id: "exam-analytics-and-exports",
+                guide: "exam",
+                stepNumber: "E6–E7",
+                partColor: "indigo",
+                tag: "Mode Examen • Étapes 6 & 7 — Synthèse, Publication & Exports",
+                badge: "Statistiques • Portail Web • Excel • Moodle • PDF",
+                shortTitle: "6–7. Synthèse & Publication",
+                title: "Synthèse (avec Taux de réussite 50 %) & Onglet dédié Publication & Exports",
+                subtitle: "Analysez la distribution des notes et le taux de réussite à l'étape 6 (Synthèse), puis publiez sur le Portail Web ou exportez vos fichiers à l'étape 7 (Publication & Exports).",
+                paragraphs: [
+                    "<strong>Étape 6 — Synthèse (<code>6. Synthèse</code>) :</strong> Calcule en temps réel les indicateurs de la promotion : <strong>Moyenne</strong>, <strong>Médiane</strong>, <strong>Taux de réussite (≥ 50 %)</strong>, écart-type, min/max, histogrammes <code>[a, b[</code> ajustables et taux de réussite par critère. Cliquez sur <strong>Publication &amp; Exports →</strong> en haut à droite (ou sur l'étape 7) dès que vous êtes prêt à restituer les copies.",
+                    "<strong>Étape 7 — Publication &amp; Exports (<code>7. Publication</code>) :</strong> Regroupe le <strong>Portail Web en ligne</strong> (à gauche) et tous les <strong>Exports de fichiers</strong> (à droite), avec un <strong>Titre d'examen personnalisé</strong> affiché aux étudiants et l'affichage optionnel des <strong>Histogrammes de la cohorte</strong> (global et/ou par question) :<br>1) <strong>Portail Web Étudiant (Zero-Knowledge) :</strong> Publiez les copies chiffrées en ligne et prévenez vos étudiants par e-mail cloud, publipostage (<code>.xlsx</code>/<code>.csv</code> depuis votre adresse universitaire), lien Moodle ou coupons QR imprimables.<br>2) <strong>Tableur Excel multi-feuilles</strong> (synthèse + 1 onglet détaillé par question).<br>3) <strong>Export Moodle (Carnet de notes CSV &amp; Feuille d'évaluation de Devoir)</strong> injectant la note et le lien personnel cliquable vers la copie.<br>4) <strong>Copies PDF annotées (ZIP)</strong> avec format de nommage personnalisable (<code>{nom}_{prenom}_{projet}.pdf</code>) et histogrammes optionnels."
+                ],
+                screenshots: [
+                    {
+                        filePrefix: "08_stats",
+                        caption: "Étape 6 — Onglet Synthèse : Indicateurs de promotion (Moyenne, Médiane, Taux de réussite 50 %), histogrammes [a, b[ et réussite par critère"
+                    },
+                    {
+                        filePrefix: "08b_publish",
+                        caption: "Étape 7 — Onglet Publication & Exports : Portail Web en ligne à gauche, Exports de fichiers en 1 clic à droite, Titre personnalisé et Scaling en haut"
+                    }
+                ],
+                callouts: [
+                    {
+                        title: "Tableur Excel & Copies PDF Annotées",
+                        desc: "Générez le fichier Excel officiel des notes ainsi qu'un PDF annoté individuel par étudiant avec formules KaTeX."
+                    },
+                    {
+                        title: "Export Moodle CSV & Liens de Consultation",
+                        desc: "Importez les notes et le lien personnel cliquable vers la copie corrigée directement dans Moodle (Carnet de notes ou Feuille d'évaluation de Devoir)."
+                    },
+                    {
+                        title: "Portail Web de Consultation de Copie",
+                        desc: "Chaque étudiant consulte sa copie corrigée, son barème détaillé et ses commentaires via Moodle, lien e-mail ou coupon QR individuel."
+                    }
+                ]
+            },
+            {
+                id: "exam-advanced-scoring",
+                guide: "exam",
+                stepNumber: "A1",
+                partHeader: "Fonctions Avancées (Mode Avancé)",
+                partColor: "violet",
+                partBanner: {
+                    kicker: "Mode Avancé • Scénarios Experts Optionnels",
+                    title: "Barèmes Avancés, Conversions d'Échelle, Examens Individualisés & Python",
+                    desc: "Basculez en Mode Avancé depuis la barre supérieure dès que vous avez besoin de ces options pointues — les débutants peuvent ignorer cette partie sans souci."
+                },
+                tag: "Avancé • Scénarios Concrets de Notation",
+                badge: "Mode Avancé uniquement",
+                shortTitle: "A1. Barèmes Avancés & Scénarios",
+                title: "Scénarios Avancés : Noté sur /20, Plafonnement volontaire, Variables & Python",
+                subtitle: "Recettes concrètes pour noter sur /20 un examen de 22 pts (puis convertir sur /5), gérer des critères bonus plafonnés, des sujets individualisés et le calcul Python.",
+                paragraphs: [
+                    "<strong>Scénario 1 — Examen de 22 pts noté sur /20, puis converti sur /5 :</strong> Si la somme de vos questions atteint <strong>22 points</strong> (2 points de marge/bonus) et que vous souhaitez afficher des notes sur <code>/20</code> (y compris <code>21/20</code> ou <code>22/20</code>), indiquez simplement <code>20</code> dans <strong>Note de référence de l'examen (Noté sur)</strong> dans <strong>6. Synthèse</strong> (Mode Avancé). La moyenne, la médiane et le <strong>Taux de réussite à 50 % (≥ 10)</strong> se mettent à jour en direct et l'histogramme englobe automatiquement les copies &gt; 20. Si vous appliquez ensuite une <strong>Mise à l'échelle à l'export</strong> sur <code>/5</code> dans <strong>7. Publication</strong>, Gradaly divise par <code>20</code> (×0,25 et non ÷22) : <code>20/20 → 5/5</code>, <code>21/20 → 5,3/5</code> et <code>22/20 → 5,5/5</code> partout (Excel, Moodle, PDF, Portail Web).",
+                    "<strong>Scénario 2 — Barème à options / points bonus plafonnés (Plafonnement volontaire) :</strong> Quand la somme des critères compatibles d'une question dépasse son <code>Score max</code> (ex. 5 éléments à +1 pt sur une question <code>/4</code>), cochez <strong>Plafonnement volontaire : évaluer tous les critères factuellement</strong> sous la barre de score dans <strong>1. Barème</strong>. L'IA coche alors tous les critères réellement réussis (hors Groupes Exclusifs) et Gradaly plafonne automatiquement la note à <code>Score max</code> sans lever de faux avertissement.",
+                    "<strong>Scénario 3 — Examens individualisés / paramétrés (Variables par étudiant) :</strong> Importez des colonnes pédagogiques supplémentaires dans votre CSV/Excel (ex. <code>VALEUR_ATTENDUE</code>, <code>VARIANTE</code>) et insérez-les via <code>{{VALEUR_ATTENDUE}}</code> dans les consignes ou descriptions de critères. Gradaly remplace les valeurs localement en mémoire pour chaque étudiant apparié tout en bloquant strictement les champs d'identité (Nom, E-mail, Matricule) par garantie RGPD. Si chaque étudiant a ses propres valeurs imprimées sur la copie, conservez <code>Énoncé IA : Copie étudiant</code>.",
+                    "<strong>Scénario 4 — Calcul Python, Résolution d'image IA &amp; Favoris IA :</strong><br>• <strong>Bac à sable Python :</strong> Activez l'exécution de code Python (Gemini / OpenAI) pour vérifier calculs numériques, intégrales et dérivations.<br>• <strong>Résolution d'image IA (Paramètres → Avancé) :</strong> Choisissez <strong>Économique (72 DPI)</strong>, <strong>Standard (144 DPI, défaut)</strong> ou <strong>Haute (216 DPI)</strong> pour les écritures fines, et vérifiez les vrais pixels dans l'<strong>Inspecteur de Requête IA</strong> (optionnel).<br>• <strong>Sélecteur rapide d'IA :</strong> Épinglez vos modèles favoris (avec préférence Python) pour basculer en 1 clic depuis l'en-tête ou l'Assistant Barème."
+                ],
+                screenshots: [],
+                callouts: [
+                    {
+                        title: "22 pts → Noté /20 → Converti /5",
+                        desc: "Réglez le dénominateur dans Synthèse pour simuler en direct le taux de réussite à 50 % ; la conversion d'export divise par /20 (÷4) pour préserver les points bonus."
+                    },
+                    {
+                        title: "Plafonnement volontaire & Variables étudiant",
+                        desc: "Laissez l'IA cocher tous les critères bonus factuellement, ou injectez des colonnes CSV par étudiant ({{VAR}}) avec garantie RGPD stricte."
+                    }
+                ]
+            },
+            {
                 id: "exam-collaborative-sharing",
                 guide: "exam",
-                stepNumber: "E6",
-                partColor: "indigo",
-                tag: "Mode Examen • Étape 6 — Correction en Équipe (Gradaly Pro)",
+                stepNumber: "A2",
+                partColor: "violet",
+                tag: "Avancé • Correction en Équipe (Gradaly Pro)",
                 badge: "Partage & Fusion Sélective • PRO",
                 shortTitle: "Partage Collaboratif & Fusion (PRO)",
                 title: "Partage Collaboratif de Projet & Fusion Sélective par Question",
@@ -1060,9 +1157,9 @@ const manualTranslations = {
             {
                 id: "exam-snapshots-comparison",
                 guide: "exam",
-                stepNumber: "E7",
-                partColor: "indigo",
-                tag: "Mode Examen • Étape 7 — Archives & Comparaison (Gradaly Pro)",
+                stepNumber: "A3",
+                partColor: "violet",
+                tag: "Avancé • Archives & Comparaison (Gradaly Pro)",
                 badge: "Archives & Comparaison • PRO",
                 shortTitle: "Archives & Comparaison (PRO)",
                 title: "Archives de Correction, Restauration Sécurisée & Comparaison Deux à Deux (Gradaly Pro)",
@@ -1090,46 +1187,11 @@ const manualTranslations = {
                 ]
             },
             {
-                id: "exam-analytics-and-exports",
-                guide: "exam",
-                stepNumber: "E8",
-                partColor: "indigo",
-                tag: "Mode Examen • Étape 8 — Statistiques & Restitution",
-                badge: "Excel • CSV Moodle • PDF Annotés • Portail Web",
-                shortTitle: "Statistiques, Moodle, PDF & Portail",
-                title: "Statistiques de Promotion, Export Moodle, PDF Annotés & Portail Web de Consultation",
-                subtitle: "Analysez la distribution des notes, importez les notes et les liens de consultation dans Moodle, et restituez à chaque étudiant sa copie corrigée et commentée.",
-                paragraphs: [
-                    "L'onglet <strong>6. Synthèse</strong> calcule en temps réel les indicateurs de la promotion : moyenne, médiane, écart-type, notes min/max, histogrammes par tranches <code>[a, b[</code>, et taux de validation de chaque critère.",
-                    "Le nouvel onglet dédié <strong>7. Publication &amp; Exports</strong> regroupe le <strong>Portail Web en ligne</strong> (à gauche) et tous les <strong>Exports de fichiers</strong> (à droite), avec des options partagées pour définir un <strong>Titre d'examen personnalisé</strong> affiché aux étudiants, inclure en option les <strong>Histogrammes de la cohorte</strong> (global et/ou par question) afin que chaque étudiant puisse se situer, et — en Mode Avancé — appliquer un <strong>Redimensionnement global de la note maximale</strong> (ex. ramener <code>/20</code> sur <code>/5</code>) à tous vos exports. Quatre canaux de restitution sont disponibles (aperçu 1 copie en version gratuite ; promotion complète avec Gradaly Pro) :<br>1) <strong>Tableur Excel multi-feuilles</strong> (synthèse officielle + 1 onglet détaillé par question, sur toutes les copies ou une sélection).<br>2) <strong>Export Moodle (Carnet de notes CSV &amp; Feuille d'évaluation de Devoir)</strong> : générez un CSV UTF-8 prêt pour <em>Carnet de notes Moodle → Importer → Fichier CSV</em> ou complétez automatiquement une feuille d'évaluation hors-ligne téléchargée depuis un <em>Devoir Moodle</em> (appariement par Matricule ou E-mail), en injectant à la fois la note et le <strong>lien cliquable personnel vers la copie chiffrée</strong> dans la colonne <em>Feedback / Commentaires</em> de Moodle !<br>3) <strong>Copies PDF annotées individuelles (ZIP ou copie unique) avec format de nommage flexible</strong> : combine une page de garde récapitulative (avec histogrammes de cohorte optionnels) et les pages manuscrites de l'étudiant, avec balises de nommage personnalisables (<code>{nom}</code>, <code>{prenom}</code>, <code>{id}</code>, <code>{projet}</code>, <code>{copie}</code>, <code>{groupe}</code>) et aperçu en direct.<br>4) <strong>Portail Web Étudiant Zero-Knowledge</strong> : publiez et synchronisez les copies corrigées chiffrées à très haute vitesse (pipeline multi-cœurs CPU + 10 flux binaires HTTP/2 parallèles), notifiez les étudiants soit par <strong>Envoi direct Cloud (<code>@gradaly.io</code>)</strong>, soit par <strong>Publipostage avec votre propre adresse e-mail universitaire (Outlook Web / Microsoft 365, Word + Outlook Desktop, ou Thunderbird)</strong> grâce à l'export d'un classeur Excel <code>.xlsx</code> structuré ou d'un fichier <code>.csv</code>, exportez directement pour <strong>Moodle</strong>, ou imprimez des <strong>planches de coupons QR codes individuels</strong> à distribuer en auditoire."
-                ],
-                screenshots: [
-                    {
-                        filePrefix: "08_stats",
-                        caption: "Onglet Statistiques (Mode Examen) : Indicateurs de promotion, histogrammes [a, b[, réussite par critère et centre d'exportation"
-                    }
-                ],
-                callouts: [
-                    {
-                        title: "Tableur Excel & Copies PDF Annotées",
-                        desc: "Générez le fichier Excel officiel des notes ainsi qu'un PDF annoté individuel par étudiant avec formules KaTeX."
-                    },
-                    {
-                        title: "Export Moodle CSV & Liens de Consultation",
-                        desc: "Importez les notes et le lien personnel cliquable vers la copie corrigée directement dans Moodle (Carnet de notes ou Feuille d'évaluation de Devoir)."
-                    },
-                    {
-                        title: "Portail Web de Consultation de Copie",
-                        desc: "Chaque étudiant consulte sa copie corrigée, son barème détaillé et ses commentaires via Moodle, lien e-mail ou coupon QR individuel."
-                    }
-                ]
-            },
-            {
                 id: "exam-ai-settings",
                 guide: "exam",
-                stepNumber: "E9",
-                partColor: "indigo",
-                tag: "Mode Examen • Étape 9 — Configuration IA (Optionnel • BYOK)",
+                stepNumber: "A4",
+                partColor: "violet",
+                tag: "Avancé • Fournisseurs IA, Batch (-50 %) & Benchmarks",
                 badge: "BYOK • OpenRouter • Gemini • GPT • Claude • Compatible OpenAI",
                 shortTitle: "BYOK, Clés API & Choix du Modèle IA",
                 title: "Modèle BYOK, Clés API & Choix du Modèle d'IA",
@@ -1244,7 +1306,7 @@ const manualTranslations = {
                 faqs: [
                     {
                         q: "Comment fonctionne concrètement la correction par IA dans Gradaly, et la partie question vient-elle de la copie étudiant ou du canevas ?",
-                        a: "<p>Lorsque vous lancez l'IA sur une question pour une copie donnée, Gradaly extrait <strong>l'image découpée de la zone rectangulaire</strong> que vous avez tracée pour cette question, et l'envoie au modèle d'IA Vision accompagnée d'un prompt structuré contenant vos critères de barème (<code>CRITERIA</code>) et vos consignes générales pour la question (<code>PROMPT_TEXT</code>).</p><p><strong>D'où provient la partie relative à l'énoncé de la question (Copie étudiant vs Canevas) ?</strong><ul><li><strong>Zone unique combinée (par défaut) :</strong> Lorsque vous tracez un seul cadre englobant l'énoncé et la réponse, Gradaly découpe ce cadre <strong>intégralement depuis la copie de l'étudiant (<code>copies/copie_XXX.pdf</code>)</strong>. Le canevas vierge (<code>canvas.pdf</code>) n'est pas utilisé : si chaque étudiant possède des valeurs numériques différentes imprimées sur sa copie, l'IA voit directement les valeurs propres à cet étudiant et sa réponse.</li><li><strong>Zones dissociées (<code>Dissocier énoncé / réponse</code>) &amp; option <code>Énoncé IA</code> :</strong> Dans l'onglet <em>1. Canevas &amp; Questions</em>, le sélecteur <strong><code>Énoncé IA : [Copie étudiant] / [Canevas]</code></strong> vous permet de choisir si la partie Énoncé doit être lue sur la <strong>Copie de chaque étudiant</strong> (indispensable lorsque les copies sont individualisées d'un étudiant à l'autre) ou sur le <strong>Canevas vierge (<code>canvas.pdf</code>)</strong> (utile lorsque les étudiants répondent sur une feuille séparée qui ne contient pas l'énoncé).</li></ul></p><p><strong>Inspecter exactement ce qui est envoyé à l'IA :</strong> À tout moment dans l'onglet <em>5. Notation</em>, cliquez sur le bouton <strong><code>👁️ Requête IA</code></strong> à côté de <em>« Relancer l'IA pour cette question »</em> (ou activez le <em>Mode Débogage IA</em> dans <em>Paramètres → Paramètres avancés</em> pour ouvrir <code>.debug/grading/inspect.html</code>) afin de visualiser l'image JPEG exacte transmise à l'IA, l'origine de chaque zone, le System Prompt, le User Prompt, la structure complète du JSON envoyé à l'API et le code Python éventuellement exécuté par le modèle.</p>"
+                        a: "<p>Lorsque vous lancez l'IA sur une question pour une copie donnée, Gradaly extrait <strong>l'image découpée de la zone rectangulaire</strong> que vous avez tracée pour cette question, et l'envoie au modèle d'IA Vision accompagnée d'un prompt structuré contenant vos critères de barème (<code>CRITERIA</code>) et vos consignes générales pour la question (<code>PROMPT_TEXT</code>).</p><p><strong>D'où provient la partie relative à l'énoncé de la question (Copie étudiant vs Canevas) ?</strong><ul><li><strong>Zone unique combinée (par défaut) :</strong> Lorsque vous tracez un seul cadre englobant l'énoncé et la réponse, Gradaly découpe ce cadre <strong>intégralement depuis la copie de l'étudiant (<code>copies/copie_XXX.pdf</code>)</strong>. Le canevas vierge (<code>canvas.pdf</code>) n'est pas utilisé : si chaque étudiant possède des valeurs numériques différentes imprimées sur sa copie, l'IA voit directement les valeurs propres à cet étudiant et sa réponse.</li><li><strong>Zones dissociées (<code>Dissocier énoncé / réponse</code>) &amp; option <code>Énoncé IA</code> :</strong> Dans l'onglet <em>1. Canevas &amp; Questions</em>, le sélecteur <strong><code>Énoncé IA : [Copie étudiant] / [Canevas]</code></strong> vous permet de choisir si la partie Énoncé doit être lue sur la <strong>Copie de chaque étudiant</strong> (indispensable lorsque les copies sont individualisées d'un étudiant à l'autre) ou sur le <strong>Canevas vierge (<code>canvas.pdf</code>)</strong> (utile lorsque les étudiants répondent sur une feuille séparée qui ne contient pas l'énoncé).</li></ul></p><p><strong>Inspecter exactement ce qui est envoyé à l'IA :</strong> À tout moment dans l'onglet <em>5. Notation</em>, cliquez sur le bouton <strong><code>👁️ Requête IA</code></strong> à côté de <em>« Corriger cette question par IA »</em> (ou activez le <em>Mode Débogage IA</em> dans <em>Paramètres → Paramètres avancés</em> pour ouvrir <code>.debug/grading/inspect.html</code>) afin de visualiser l'image JPEG exacte transmise à l'IA, l'origine de chaque zone, le System Prompt, le User Prompt, la structure complète du JSON envoyé à l'API et le code Python éventuellement exécuté par le modèle.</p>"
                     },
                     {
                         q: "Peut-on faire confiance à la pré-correction par l'IA ?",
