@@ -1,5 +1,33 @@
 # 📋 Gradaly — Release History & Changelog
 
+## [v7.1.0] - 2026-12-21
+
+## What's New in Gradaly v7.1.0
+
+*A warm thank you to **François Glineur** for his many insightful suggestions that helped shape this release!*
+
+### Grading Workspace & Ergonomics
+- **Flexible Grading Layout**: The live score and human validation header stay pinned at the top while rubric criteria scroll independently. Toggle an optional side-by-side 4th column dedicated to Justification & Feedback (with resizable splitters), while the single-question AI Grading panel stays pinned and always visible at the bottom of the main column.
+- **Stale Feedback & Justification Tracking**: Manually adjusting criteria automatically flags existing AI justification and feedback as needing an update (persisted across copies), with a dedicated filter pill and one-click or bulk AI regeneration that keeps your selected criteria untouched.
+- **Auto-Advance on Human Validation & "To Validate" Filter**: Validating a copy automatically moves to the next copy in the list, and a new **To validate** filter isolates AI-graded copies still awaiting human validation for the active question.
+- **Smarter Copy Selection & Filtering**: Larger copy checkboxes with Shift+Click range selection, one-click selection inversion, per-question To Grade / Graded filters, and a multi-criteria filter popup.
+- **Natural Copy Sorting**: Copies like `copy_2` now sort before `copy_10`.
+- **Persistent Zoom in Matching**: Zoom in on student name areas during matching and keep the zoom level as you step through copies with the arrow keys.
+- **Duplicate Student Assignment Warnings**: Clear alerts and conflict resolution when multiple copies are assigned to the same student.
+
+### Dedicated Publication & Exports Tab
+- **New Publication & Exports Tab**: Manage the Online Web Portal and all file exports (Excel, Moodle, PDF ZIP, Static Web, Review Web) from one dedicated workspace, with updated contextual tips across all 7 workflow steps.
+- **Custom Student-Facing Exam Title**: Set a clear display title for published portals and exports without renaming your project folder.
+- **Optional Cohort Histograms**: Let students see how their score compares to the class distribution (overall and/or per question) in the Online Web Portal, static web export, and PDF reports.
+- **Global Export Score Scaling (Advanced Mode)**: Scale exported grades to a custom target maximum score across all export formats.
+
+### AI Workflow, Reliability & Seasonal Touch
+- **Quick AI Switcher & Favorites (Advanced Mode)**: Pin your favorite AI providers/models (including Python code execution preference) and switch between them in one click from the header or the Rubric Assistant.
+- **Intentional Score Cap Option**: For questions whose compatible criteria sum above the maximum score, an optional setting lets the AI check every genuinely met criterion factually while Gradaly automatically caps the final score without false overflow warnings.
+- **Batch Grading Recovery & Resume**: Interrupt a stalled batch run while saving already-completed sub-batches, then resume only the remaining ungraded questions. Batch mode is now an opt-in advanced setting supporting Gemini, OpenAI, and Anthropic Claude.
+- **Safer Rubric Assistant & Clearer Student Feedback**: Unapplied changes warning when closing the Rubric Assistant after chatting or editing criteria, a wider Rubric Assistant window with a taller global prompt editor, improved default feedback guidance explaining why points were missed, and customizable short labels for question pills.
+- **Universal `Esc` Shortcut & Subtle Holiday Theme**: Press `Esc` to close dialogs and popovers across the app, safer post-grading dialog actions, a stabilized histogram bin-count control, and a subtle seasonal holiday theme (Dec 15 – Jan 15) that can be toggled off in one click.
+
 ## [v7.0.0] - 2026-12-17
 
 ## What's New in Gradaly v7.0.0

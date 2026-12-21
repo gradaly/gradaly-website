@@ -54,7 +54,7 @@ const translations = {
         ui_mode_simple_badge: "Simple Mode",
         ui_mode_simple_tag: "Default for new users",
         ui_mode_simple_title: "Guided, distraction-free exam grading",
-        ui_mode_simple_desc: "A numbered step-by-step bar (Rubric → Copies → Students → Matching → Grading → Summary) showing both icons and labels, plus a free discovery AI trial with no API key required.",
+        ui_mode_simple_desc: "A numbered 7-step bar (Rubric → Copies → Students → Matching → Grading → Summary → Publication) showing both icons and labels, plus a free discovery AI trial with no API key required.",
         ui_mode_simple_b1: "3-step visual Question Wizard & interactive file checklist",
         ui_mode_simple_b2: "Essential exports highlighted: Excel, Moodle, Annotated PDFs & Web Portal",
         ui_mode_simple_b3: "Free built-in AI discovery trial (2 rubric designs + 2 graded copies)",
@@ -62,7 +62,7 @@ const translations = {
         ui_mode_adv_tag: "1-click switch anytime",
         ui_mode_adv_title: "Full toolkit on a compact single-row bar",
         ui_mode_adv_desc: "Unlocks every power-user feature while keeping the workspace spacious with compact icon-only tabs (with tooltips) matching the exact same order you learned in Simple Mode.",
-        ui_mode_adv_b1: "Practice QR mode, Comparison snapshots & general AI instructions",
+        ui_mode_adv_b1: "Quick AI favorites switcher, flexible 4-column grading & Practice QR mode",
         ui_mode_adv_b2: "Configurable AI image resolution (72 / 144 / 216 DPI) & Query Inspector",
         ui_mode_adv_b3: "Self-hosted HTML/ZIP exports, multi-model benchmarks & team merge",
 
@@ -759,6 +759,256 @@ document.addEventListener('alpine:init', () => {
             if (typeof document !== 'undefined' && document.documentElement) {
                 document.documentElement.lang = this.lang;
             }
+            if (typeof window !== 'undefined' && typeof window.__gradalyUpdateHolidayLang === 'function') {
+                window.__gradalyUpdateHolidayLang(this.lang);
+            }
         }
     }));
 });
+
+/* ============================================================================
+ * Subtle Seasonal Holiday Skin (Dec 15 – Jan 15, auto-disables Jan 16)
+ * Set `enabled: false` below to turn off immediately at any time.
+ * ========================================================================== */
+const GRADALY_HOLIDAY_CONFIG = {
+    enabled: true,
+    startMonth: 12,
+    startDay: 15,
+    endMonth: 1,
+    endDay: 15
+};
+
+(function initGradalyHolidaySkin() {
+    if (typeof window === 'undefined' || typeof document === 'undefined') return;
+    if (!GRADALY_HOLIDAY_CONFIG.enabled) return;
+
+    const now = new Date();
+    const month = now.getMonth() + 1;
+    const day = now.getDate();
+    let period = null;
+    try {
+        const forced = localStorage.getItem('gradaly_site_holiday_force');
+        if (forced === 'christmas' || forced === 'new_year') period = forced;
+        else if (forced === '1' || forced === 'true') period = 'christmas';
+    } catch (_) {}
+
+    if (!period) {
+        if (month === GRADALY_HOLIDAY_CONFIG.startMonth && day >= GRADALY_HOLIDAY_CONFIG.startDay) {
+            period = 'christmas';
+        } else if (month === GRADALY_HOLIDAY_CONFIG.endMonth && day <= GRADALY_HOLIDAY_CONFIG.endDay) {
+            period = 'new_year';
+        }
+    }
+    if (!period) return;
+
+    const targetYear = month === 12 ? now.getFullYear() + 1 : now.getFullYear();
+    const PREF_KEY = 'gradaly_site_holiday_enabled';
+    const isEnabled = () => {
+        try {
+            const raw = localStorage.getItem(PREF_KEY);
+            if (raw === 'false' || raw === '0') return false;
+        } catch (_) {}
+        return true;
+    };
+
+    const getGreeting = (langCode) => {
+        const l = (langCode || document.documentElement.lang || 'en').toLowerCase().slice(0, 2);
+        const byLang = {
+            fr: period === 'new_year'
+                ? `✨ Bonne année ${targetYear} & joyeuses corrections ! (Bon courage pour la session de janvier)`
+                : `❄️ Joyeuses fêtes & joyeuses corrections pour ${targetYear} ! (Moins de stylo rouge, plus de repos)`,
+            nl: period === 'new_year'
+                ? `✨ Gelukkig ${targetYear} & vlot nakijken! (Succes met de januari-examens)`
+                : `❄️ Fijne feestdagen & Happy Grading voor ${targetYear}! (Minder rode pen, meer rust)`,
+            de: period === 'new_year'
+                ? `✨ Frohes ${targetYear} & entspanntes Korrigieren! (Viel Erfolg bei den Januar-Prüfungen)`
+                : `❄️ Frohe Feiertage & Happy Grading für ${targetYear}! (Weniger Rotstift, mehr Erholung)`,
+            es: period === 'new_year'
+                ? `✨ ¡Feliz ${targetYear} y felices correcciones! (Ánimo con los exámenes de enero)`
+                : `❄️ ¡Felices fiestas y Happy Grading para ${targetYear}! (Menos bolígrafo rojo, más descanso)`,
+            it: period === 'new_year'
+                ? `✨ Buon ${targetYear} e buone correzioni! (In bocca al lupo per gli esami di gennaio)`
+                : `❄️ Buone feste e Happy Grading per il ${targetYear}! (Meno penna rossa, più relax)`,
+            tr: period === 'new_year'
+                ? `✨ Mutlu ${targetYear} ve keyifli notlandırmalar! (Ocak sınavlarında kolaylıklar)`
+                : `❄️ İyi tatiller ve ${targetYear} için Happy Grading! (Daha az kırmızı kalem, daha çok dinlenme)`,
+            zh: period === 'new_year'
+                ? `✨ ${targetYear} 新年快乐，批改轻松！（一月考试季加油）`
+                : `❄️ 节日快乐，祝 ${targetYear} 批改愉快！（少一点红笔，多一点休息）`,
+            ja: period === 'new_year'
+                ? `✨ ${targetYear}年も快適な採点を！（1月の試験シーズンも応援しています）`
+                : `❄️ 素敵なホリデーと${targetYear}年の Happy Grading を！（赤ペン控えめ、ゆっくり休息）`,
+            ko: period === 'new_year'
+                ? `✨ ${targetYear}년 새해 복 많이 받으시고 즐거운 채점 되세요!`
+                : `❄️ 즐거운 연말과 ${targetYear}년 Happy Grading! (빨간 펜은 줄이고 휴식은 넉넉히)`,
+            en: period === 'new_year'
+                ? `✨ Happy New Year & Happy Grading for ${targetYear}! (May your January exam stack fly by)`
+                : `❄️ Happy Holidays & Happy Grading for ${targetYear}! (Less red pen, more cheer)`
+        };
+        return byLang[l] || byLang.en;
+    };
+
+    const SANTA_HAT_SVG = `
+        <svg viewBox="0 0 36 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"
+             class="gradaly-holiday-hat" style="position:absolute;top:-10px;right:-8px;width:21px;height:21px;transform:rotate(16deg);pointer-events:none;filter:drop-shadow(0 1px 1.5px rgba(15,23,42,0.22));">
+            <path d="M5 23C6.5 12.5 14 5.5 23.5 6.5C27.5 7 30.5 9.5 31.5 13.5C28 11.8 24.5 12.2 22.8 14.5C21.5 16.2 21.8 19.5 22.2 23H5Z" fill="#DC2626"/>
+            <path d="M14 9.5C18.5 7 24.5 7.5 29.2 11.2C26.5 10.6 23.5 11.3 21.8 13.5C20.5 15.2 20.5 18.8 20.9 22.2H15.5C15.2 17.5 15.6 12.6 14 9.5Z" fill="#B91C1C" fill-opacity="0.32"/>
+            <rect x="3.5" y="21.5" width="20.5" height="5.2" rx="2.6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.7"/>
+            <circle cx="31.3" cy="14.2" r="3.2" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.7"/>
+        </svg>`;
+
+    const HOLIDAY_FAVICON_DATA_URI = 'data:image/svg+xml,' + encodeURIComponent(
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36">' +
+        '<rect x="2" y="6" width="28" height="28" rx="7" fill="#4F46E5"/>' +
+        '<text x="16" y="25.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="700" font-size="17" fill="#FFFFFF">G</text>' +
+        '<g transform="translate(13,-1) rotate(14) scale(0.66)">' +
+        '<path d="M5 23C6.5 12.5 14 5.5 23.5 6.5C27.5 7 30.5 9.5 31.5 13.5C28 11.8 24.5 12.2 22.8 14.5C21.5 16.2 21.8 19.5 22.2 23H5Z" fill="#DC2626"/>' +
+        '<rect x="3.5" y="21.5" width="20.5" height="5.2" rx="2.6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>' +
+        '<circle cx="31.3" cy="14.2" r="3.2" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>' +
+        '</g></svg>'
+    );
+
+    const styleEl = document.createElement('style');
+    styleEl.textContent = `
+        @keyframes gradaly-web-snowfall {
+            0% { transform: translate3d(0, -10px, 0); }
+            50% { transform: translate3d(var(--snow-drift, 14px), 260px, 0); }
+            100% { transform: translate3d(calc(var(--snow-drift, 14px) * -0.5), 540px, 0); }
+        }
+        .gradaly-web-snowflake {
+            position: absolute;
+            top: -10px;
+            border-radius: 9999px;
+            background: radial-gradient(circle, rgba(147,197,253,0.9) 0%, rgba(129,140,248,0.35) 70%, transparent 100%);
+            animation: gradaly-web-snowfall linear infinite;
+            pointer-events: none;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .gradaly-web-snow-layer { display: none !important; }
+        }
+        html.gradaly-holiday-off .gradaly-holiday-decor { display: none !important; }
+    `;
+    document.head.appendChild(styleEl);
+
+    const originalFaviconLink = document.querySelector('link[rel="icon"]');
+    const originalFaviconHref = originalFaviconLink ? originalFaviconLink.getAttribute('href') : 'favicon.svg';
+
+    const syncFavicon = (active) => {
+        if (!originalFaviconLink) return;
+        originalFaviconLink.setAttribute('href', active ? HOLIDAY_FAVICON_DATA_URI : originalFaviconHref);
+    };
+
+    const mount = () => {
+        const active = isEnabled();
+        document.documentElement.classList.toggle('gradaly-holiday-off', !active);
+        syncFavicon(active);
+
+        const nav = document.querySelector('nav');
+        if (nav) {
+            // Subtle festive top accent line on navbar
+            const strip = document.createElement('div');
+            strip.className = 'gradaly-holiday-decor';
+            strip.setAttribute('aria-hidden', 'true');
+            strip.style.cssText = 'position:absolute;top:0;left:0;right:0;height:2px;pointer-events:none;background:linear-gradient(90deg,rgba(16,185,129,0.75),rgba(251,191,36,0.85),rgba(244,63,94,0.75));';
+            nav.appendChild(strip);
+
+            // Santa hat on the "G" logo badge
+            const logoBox = nav.querySelector('a > div.bg-indigo-600');
+            if (logoBox) {
+                logoBox.style.position = 'relative';
+                const hatWrap = document.createElement('span');
+                hatWrap.className = 'gradaly-holiday-decor';
+                hatWrap.innerHTML = SANTA_HAT_SVG;
+                logoBox.appendChild(hatWrap);
+            }
+
+            // Discreet snowflake toggle button in navbar right controls
+            const rightControls = nav.querySelector('.flex.items-center.space-x-4, .flex.items-center.gap-3');
+            if (rightControls) {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.id = 'gradaly-holiday-toggle-btn';
+                const updateBtnStyle = (on) => {
+                    btn.className = on
+                        ? 'inline-flex items-center justify-center w-8 h-8 rounded-lg bg-sky-50 text-sky-600 border border-sky-200 hover:bg-sky-100 transition cursor-pointer text-xs'
+                        : 'inline-flex items-center justify-center w-8 h-8 rounded-lg bg-white text-slate-400 border border-slate-200 hover:text-sky-600 hover:bg-slate-50 transition cursor-pointer text-xs';
+                    const l = (document.documentElement.lang || 'en').toLowerCase().slice(0, 2);
+                    btn.title = l === 'fr'
+                        ? (on ? 'Habillage Fêtes actif — Cliquer pour désactiver' : "Activer l'habillage Fêtes de fin d'année")
+                        : (on ? 'Holiday theme active — Click to disable' : 'Enable holiday theme');
+                    btn.setAttribute('aria-label', btn.title);
+                };
+                btn.innerHTML = '<i class="fas fa-snowflake"></i>';
+                updateBtnStyle(active);
+                btn.addEventListener('click', () => {
+                    const next = !isEnabled();
+                    try { localStorage.setItem(PREF_KEY, next ? 'true' : 'false'); } catch (_) {}
+                    document.documentElement.classList.toggle('gradaly-holiday-off', !next);
+                    syncFavicon(next);
+                    updateBtnStyle(next);
+                });
+                rightControls.appendChild(btn);
+            }
+        }
+
+        // Gentle Hero snowfall & greeting pill on home page
+        const hero = document.querySelector('body > div.relative.overflow-hidden');
+        if (hero) {
+            const snowLayer = document.createElement('div');
+            snowLayer.className = 'gradaly-holiday-decor gradaly-web-snow-layer';
+            snowLayer.setAttribute('aria-hidden', 'true');
+            snowLayer.style.cssText = 'position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;';
+            const flakes = [
+                { left: '6%', size: 5, dur: 14, delay: -2, op: 0.45, drift: 16 },
+                { left: '15%', size: 4, dur: 18, delay: -8, op: 0.35, drift: -14 },
+                { left: '25%', size: 6, dur: 16, delay: -4, op: 0.4, drift: 20 },
+                { left: '38%', size: 4, dur: 19, delay: -11, op: 0.35, drift: -12 },
+                { left: '52%', size: 5, dur: 15, delay: -6, op: 0.42, drift: 14 },
+                { left: '66%', size: 6, dur: 20, delay: -13, op: 0.34, drift: -18 },
+                { left: '78%', size: 4, dur: 14, delay: -3, op: 0.44, drift: 16 },
+                { left: '89%', size: 5, dur: 17, delay: -9, op: 0.38, drift: -14 }
+            ];
+            flakes.forEach((f) => {
+                const s = document.createElement('span');
+                s.className = 'gradaly-web-snowflake';
+                s.style.cssText = `left:${f.left};width:${f.size}px;height:${f.size}px;opacity:${f.op};animation-duration:${f.dur}s;animation-delay:${f.delay}s;--snow-drift:${f.drift}px;`;
+                snowLayer.appendChild(s);
+            });
+            hero.insertBefore(snowLayer, hero.firstChild);
+
+            const heroInner = hero.querySelector('.max-w-6xl');
+            if (heroInner) {
+                heroInner.style.position = 'relative';
+                heroInner.style.zIndex = '1';
+                const pillWrap = document.createElement('div');
+                pillWrap.className = 'gradaly-holiday-decor mb-3';
+                const pill = document.createElement('span');
+                pill.id = 'gradaly-holiday-greeting-pill';
+                pill.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-sky-50/90 text-slate-700 border border-sky-200/80 shadow-2xs';
+                pill.textContent = getGreeting(document.documentElement.lang);
+                pillWrap.appendChild(pill);
+                heroInner.insertBefore(pillWrap, heroInner.firstChild);
+            }
+        }
+    };
+
+    window.__gradalyUpdateHolidayLang = (langCode) => {
+        const pill = document.getElementById('gradaly-holiday-greeting-pill');
+        if (pill) pill.textContent = getGreeting(langCode);
+        const btn = document.getElementById('gradaly-holiday-toggle-btn');
+        if (btn) {
+            const on = isEnabled();
+            const l = (langCode || 'en').toLowerCase().slice(0, 2);
+            btn.title = l === 'fr'
+                ? (on ? 'Habillage Fêtes actif — Cliquer pour désactiver' : "Activer l'habillage Fêtes de fin d'année")
+                : (on ? 'Holiday theme active — Click to disable' : 'Enable holiday theme');
+            btn.setAttribute('aria-label', btn.title);
+        }
+    };
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', mount);
+    } else {
+        mount();
+    }
+})();
